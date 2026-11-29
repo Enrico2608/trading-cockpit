@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-27T22:31:14+01:00",
+ "stand": "2026-11-29T17:27:34+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -19,16 +19,7 @@
    "weitere": [
     "S&P Global PMI der Dienstleister"
    ],
-   "ff": [
-    {
-     "titel": "German Flash Manufacturing PMI",
-     "wichtig": "mittel"
-    },
-    {
-     "titel": "German Flash Services PMI",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "Deutschland",
    "maerkte": [
     "GOLD",
@@ -41,10 +32,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/germany/markit-manufacturing-pmi"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/266-ge-flash-manufacturing-pmi"
     }
    ],
    "kalender": true
@@ -96,37 +83,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "ff-2026-11-23-1545-552",
-   "datum": "2026-11-23",
-   "zeit": "15:45",
-   "zeitart": "",
-   "titel": "Flash Manufacturing PMI",
-   "weitere": [
-    "Flash Services PMI"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "ForexFactory",
-   "url": "https://www.forexfactory.com/calendar/552-us-flash-manufacturing-pmi",
-   "links": [
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/552-us-flash-manufacturing-pmi"
     }
    ],
    "kalender": true
@@ -225,12 +181,7 @@
    "zeitart": "",
    "titel": "CB Verbrauchervertrauensindex",
    "weitere": [],
-   "ff": [
-    {
-     "titel": "CB Consumer Confidence",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -248,10 +199,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/consumer-confidence-index"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/208-us-cb-consumer-confidence"
     }
    ],
    "kalender": true
@@ -407,20 +354,7 @@
     "Kern, Auftragseingänge langlebiger Güter m/m",
     "Folgeanträge auf Arbeitslosenhilfe"
    ],
-   "ff": [
-    {
-     "titel": "Core PCE Price Index m/m",
-     "wichtig": "hoch"
-    },
-    {
-     "titel": "Prelim GDP q/q",
-     "wichtig": "hoch"
-    },
-    {
-     "titel": "Prelim GDP Price Index q/q",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -438,10 +372,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/core-pce-price-index-mm"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm"
     }
    ],
    "kalender": true
@@ -796,14 +726,12 @@
    "kalender": true
   },
   {
-   "id": "ff-2026-11-29-tag-149583",
+   "id": "ff-2026-11-29-1115-798",
    "datum": "2026-11-29",
-   "zeit": null,
-   "zeitart": "ganztägig",
+   "zeit": "11:15",
+   "zeitart": "",
    "titel": "OPEC-JMMC Meetings",
-   "weitere": [
-    "OPEC Meetings"
-   ],
+   "weitere": [],
    "ff": [],
    "land": "Welt",
    "maerkte": [
@@ -821,25 +749,24 @@
    "kalender": true
   },
   {
-   "id": "ff-2026-11-30-tag-151212",
-   "datum": "2026-11-30",
-   "zeit": null,
-   "zeitart": "ganztägig",
-   "titel": "German Prelim CPI m/m",
+   "id": "ff-2026-11-29-1215-437",
+   "datum": "2026-11-29",
+   "zeit": "12:15",
+   "zeitart": "",
+   "titel": "OPEC Meetings",
    "weitere": [],
    "ff": [],
-   "land": "Deutschland",
+   "land": "Welt",
    "maerkte": [
-    "GOLD",
-    "SILBER"
+    "USOIL"
    ],
    "wichtig": "mittel",
    "quelle": "ForexFactory",
-   "url": "https://www.forexfactory.com/calendar/169-ge-prelim-cpi-mm",
+   "url": "https://www.forexfactory.com/calendar/437-opec-meetings",
    "links": [
     {
      "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/169-ge-prelim-cpi-mm"
+     "url": "https://www.forexfactory.com/calendar/437-opec-meetings"
     }
    ],
    "kalender": true
@@ -864,6 +791,30 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/germany/retail-sales-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "ff-2026-11-30-0829-169",
+   "datum": "2026-11-30",
+   "zeit": "08:29",
+   "zeitart": "",
+   "titel": "German Prelim CPI m/m",
+   "weitere": [],
+   "ff": [],
+   "land": "Deutschland",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "ForexFactory",
+   "url": "https://www.forexfactory.com/calendar/169-ge-prelim-cpi-mm",
+   "links": [
+    {
+     "text": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar/169-ge-prelim-cpi-mm"
     }
    ],
    "kalender": true
@@ -895,22 +846,31 @@
    "kalender": true
   },
   {
-   "id": "ff-2026-11-30-1530-157101",
+   "id": "td-330952",
    "datum": "2026-11-30",
    "zeit": "15:30",
    "zeitart": "",
-   "titel": "ECB President Lagarde Speaks",
+   "titel": "EZB Präsident Lagarde spricht",
    "weitere": [],
-   "ff": [],
+   "ff": [
+    {
+     "titel": "ECB President Lagarde Speaks",
+     "wichtig": "mittel"
+    }
+   ],
    "land": "Eurozone",
    "maerkte": [
     "GOLD",
     "SILBER"
    ],
-   "wichtig": "mittel",
-   "quelle": "ForexFactory",
-   "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks",
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech",
    "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
+    },
     {
      "text": "ForexFactory",
      "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks"
@@ -948,22 +908,31 @@
    "kalender": true
   },
   {
-   "id": "ff-2026-11-30-1730-157102",
+   "id": "td-330953",
    "datum": "2026-11-30",
    "zeit": "17:30",
    "zeitart": "",
-   "titel": "ECB President Lagarde Speaks",
+   "titel": "EZB Präsident Lagarde spricht",
    "weitere": [],
-   "ff": [],
+   "ff": [
+    {
+     "titel": "ECB President Lagarde Speaks",
+     "wichtig": "mittel"
+    }
+   ],
    "land": "Eurozone",
    "maerkte": [
     "GOLD",
     "SILBER"
    ],
-   "wichtig": "mittel",
-   "quelle": "ForexFactory",
-   "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks",
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech",
    "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
+    },
     {
      "text": "ForexFactory",
      "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks"
@@ -1192,11 +1161,11 @@
    "kalender": true
   },
   {
-   "id": "ff-2026-12-02-0940-157092",
-   "datum": "2026-12-02",
-   "zeit": "09:40",
+   "id": "td-330947",
+   "datum": "2026-12-01",
+   "zeit": "16:45",
    "zeitart": "",
-   "titel": "ECB President Lagarde Speaks",
+   "titel": "ECB Vorstandsmitglied Lane spricht",
    "weitere": [],
    "ff": [],
    "land": "Eurozone",
@@ -1205,9 +1174,66 @@
     "SILBER"
    ],
    "wichtig": "mittel",
-   "quelle": "ForexFactory",
-   "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech",
    "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-330948",
+   "datum": "2026-12-01",
+   "zeit": "19:00",
+   "zeitart": "",
+   "titel": "ECB Vorstandsmitglied Lane spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-330954",
+   "datum": "2026-12-02",
+   "zeit": "09:40",
+   "zeitart": "",
+   "titel": "EZB Präsident Lagarde spricht",
+   "weitere": [],
+   "ff": [
+    {
+     "titel": "ECB President Lagarde Speaks",
+     "wichtig": "mittel"
+    }
+   ],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
+    },
     {
      "text": "ForexFactory",
      "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks"
@@ -1235,6 +1261,30 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/unemployment-rate"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-330957",
+   "datum": "2026-12-02",
+   "zeit": "11:20",
+   "zeitart": "",
+   "titel": "Das EZB-Aufsichtsratsmitglied Tuominen spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-supervisory-board-member-tuominen-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-supervisory-board-member-tuominen-speech"
     }
    ],
    "kalender": true
@@ -1269,6 +1319,30 @@
    "kalender": true
   },
   {
+   "id": "td-330949",
+   "datum": "2026-12-02",
+   "zeit": "16:00",
+   "zeitart": "",
+   "titel": "ECB Vorstandsmitglied Lane spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-321726",
    "datum": "2026-12-02",
    "zeit": "16:30",
@@ -1289,6 +1363,30 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/eia-crude-oil-stocks-change"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-330956",
+   "datum": "2026-12-02",
+   "zeit": "17:30",
+   "zeitart": "",
+   "titel": "Das EZB-Direktoriumsmitglied Schnabel spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-schnabel-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-schnabel-speech"
     }
    ],
    "kalender": true
@@ -1318,12 +1416,13 @@
    "kalender": true
   },
   {
-   "id": "td-326392",
+   "id": "td-330955",
    "datum": "2026-12-03",
    "zeit": "10:00",
    "zeitart": "",
-   "titel": "S&P Global PMI der Dienstleister",
+   "titel": "EZB Präsident Lagarde spricht",
    "weitere": [
+    "S&P Global PMI der Dienstleister",
     "S&P Global zusammengesetzter Einkaufsmanagerindex (PMI)"
    ],
    "ff": [
@@ -1337,13 +1436,13 @@
     "GOLD",
     "SILBER"
    ],
-   "wichtig": "mittel",
+   "wichtig": "hoch",
    "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-services-pmi",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech",
    "links": [
     {
      "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-services-pmi"
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
     },
     {
      "text": "ForexFactory",
@@ -1445,6 +1544,30 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-construction-pmi"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-330950",
+   "datum": "2026-12-04",
+   "zeit": "14:00",
+   "zeitart": "",
+   "titel": "ECB Vorstandsmitglied Lane spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
     }
    ],
    "kalender": true
@@ -1622,6 +1745,30 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/cftc-eur-non-commercial-net-positions"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-330951",
+   "datum": "2026-12-05",
+   "zeit": "17:00",
+   "zeitart": "",
+   "titel": "ECB Vorstandsmitglied Lane spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
     }
    ],
    "kalender": true
@@ -1943,7 +2090,20 @@
     "FOMC-Kommuniqué",
     "FOMC wirtschaftlicher Ausblick"
    ],
-   "ff": [],
+   "ff": [
+    {
+     "titel": "Federal Funds Rate",
+     "wichtig": "hoch"
+    },
+    {
+     "titel": "FOMC Economic Projections",
+     "wichtig": "hoch"
+    },
+    {
+     "titel": "FOMC Statement",
+     "wichtig": "hoch"
+    }
+   ],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -1962,6 +2122,10 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-interest-rate-decision"
+    },
+    {
+     "text": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar/1-us-federal-funds-rate"
     }
    ],
    "kalender": true
@@ -1973,7 +2137,12 @@
    "zeitart": "",
    "titel": "FOMC Pressekonferenz",
    "weitere": [],
-   "ff": [],
+   "ff": [
+    {
+     "titel": "FOMC Press Conference",
+     "wichtig": "hoch"
+    }
+   ],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -1992,6 +2161,10 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/fomc-press-conference"
+    },
+    {
+     "text": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar/512-us-fomc-press-conference"
     }
    ],
    "kalender": true
@@ -2035,7 +2208,28 @@
     "CPI",
     "Kern CPI y/y"
    ],
-   "ff": [],
+   "ff": [
+    {
+     "titel": "Core CPI m/m",
+     "wichtig": "hoch"
+    },
+    {
+     "titel": "Core CPI y/y",
+     "wichtig": "hoch"
+    },
+    {
+     "titel": "CPI m/m",
+     "wichtig": "hoch"
+    },
+    {
+     "titel": "CPI y/y",
+     "wichtig": "hoch"
+    },
+    {
+     "titel": "Unemployment Claims",
+     "wichtig": "mittel"
+    }
+   ],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -2053,6 +2247,10 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/consumer-price-index-mm"
+    },
+    {
+     "text": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar/79-us-core-cpi-mm"
     }
    ],
    "kalender": true
@@ -3793,285 +3991,39 @@
   }
  ],
  "ff_naechste": {
-  "stand": "2026-11-27T22:31:14+01:00",
+  "stand": "2026-11-29T17:27:34+01:00",
   "meldungen": [
    {
     "quelle": "ForexFactory",
-    "datum": "2026-11-29",
-    "zeit": null,
-    "modus": "ganztägig",
-    "land": "Welt",
-    "titel": "OPEC-JMMC Meetings",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/798-opec-jmmc-meetings",
-    "maerkte": [
-     "USOIL"
-    ],
-    "id": "ff-2026-11-29-tag-149583",
-    "n": 1000
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-11-29",
-    "zeit": null,
-    "modus": "ganztägig",
-    "land": "Welt",
-    "titel": "OPEC Meetings",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/437-opec-meetings",
-    "maerkte": [
-     "USOIL"
-    ],
-    "id": "ff-2026-11-29-tag-149590",
-    "n": 1001
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-11-30",
-    "zeit": null,
-    "modus": "ganztägig",
-    "land": "Deutschland",
-    "titel": "German Prelim CPI m/m",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/169-ge-prelim-cpi-mm",
-    "maerkte": [
-     "GOLD",
-     "SILBER"
-    ],
-    "id": "ff-2026-11-30-tag-151212",
-    "n": 1002
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-11-30",
-    "zeit": "15:30",
-    "modus": "",
-    "land": "Eurozone",
-    "titel": "ECB President Lagarde Speaks",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks",
-    "maerkte": [
-     "GOLD",
-     "SILBER"
-    ],
-    "id": "ff-2026-11-30-1530-157101",
-    "n": 1010
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-11-30",
-    "zeit": "17:30",
-    "modus": "",
-    "land": "Eurozone",
-    "titel": "ECB President Lagarde Speaks",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks",
-    "maerkte": [
-     "GOLD",
-     "SILBER"
-    ],
-    "id": "ff-2026-11-30-1730-157102",
-    "n": 1012
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-01",
-    "zeit": "11:00",
-    "modus": "",
-    "land": "Eurozone",
-    "titel": "Core CPI Flash Estimate y/y",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/593-ez-core-cpi-flash-estimate-yy",
-    "maerkte": [
-     "GOLD",
-     "SILBER"
-    ],
-    "id": "ff-2026-12-01-1100-151334",
-    "n": 1011
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-01",
-    "zeit": "11:00",
-    "modus": "",
-    "land": "Eurozone",
-    "titel": "CPI Flash Estimate y/y",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/168-ez-cpi-flash-estimate-yy",
-    "maerkte": [
-     "GOLD",
-     "SILBER"
-    ],
-    "id": "ff-2026-12-01-1100-151333",
-    "n": 1012
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-01",
-    "zeit": "16:00",
+    "datum": "2026-12-09",
+    "zeit": "20:00",
     "modus": "",
     "land": "USA",
-    "titel": "ISM Manufacturing PMI",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/252-us-ism-manufacturing-pmi",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-01-1600-146586",
-    "n": 1016
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-01",
-    "zeit": "16:00",
-    "modus": "",
-    "land": "USA",
-    "titel": "JOLTS Job Openings",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/578-us-jolts-job-openings",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-01-1600-149799",
-    "n": 1017
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-02",
-    "zeit": "09:40",
-    "modus": "",
-    "land": "Eurozone",
-    "titel": "ECB President Lagarde Speaks",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks",
-    "maerkte": [
-     "GOLD",
-     "SILBER"
-    ],
-    "id": "ff-2026-12-02-0940-157092",
-    "n": 1003
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-03",
-    "zeit": "10:00",
-    "modus": "",
-    "land": "Eurozone",
-    "titel": "ECB President Lagarde Speaks",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks",
-    "maerkte": [
-     "GOLD",
-     "SILBER"
-    ],
-    "id": "ff-2026-12-03-1000-157103",
-    "n": 1004
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-03",
-    "zeit": "16:00",
-    "modus": "",
-    "land": "USA",
-    "titel": "ISM Services PMI",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/253-us-ism-services-pmi",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-03-1600-146610",
-    "n": 1013
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-04",
-    "zeit": "14:30",
-    "modus": "",
-    "land": "USA",
-    "titel": "Average Hourly Earnings m/m",
+    "titel": "Federal Funds Rate",
     "wichtig": "hoch",
-    "url": "https://www.forexfactory.com/calendar/159-us-average-hourly-earnings-mm",
+    "url": "https://www.forexfactory.com/calendar/1-us-federal-funds-rate",
     "maerkte": [
      "GOLD",
      "SILBER",
+     "USOIL",
      "BTC",
      "HYPE",
      "NASDAQ",
      "SP500",
      "DOW"
     ],
-    "id": "ff-2026-12-04-1430-146938",
-    "n": 1006
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-04",
-    "zeit": "14:30",
-    "modus": "",
-    "land": "USA",
-    "titel": "Non-Farm Employment Change",
-    "wichtig": "hoch",
-    "url": "https://www.forexfactory.com/calendar/66-us-non-farm-employment-change",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-04-1430-146913",
-    "n": 1007
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-04",
-    "zeit": "14:30",
-    "modus": "",
-    "land": "USA",
-    "titel": "Unemployment Rate",
-    "wichtig": "hoch",
-    "url": "https://www.forexfactory.com/calendar/56-us-unemployment-rate",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-04-1430-146926",
+    "id": "ff-2026-12-09-2000-146501",
     "n": 1008
    },
    {
     "quelle": "ForexFactory",
-    "datum": "2026-12-04",
-    "zeit": "16:00",
+    "datum": "2026-12-09",
+    "zeit": "20:00",
     "modus": "",
     "land": "USA",
-    "titel": "Prelim UoM Consumer Sentiment",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/53-us-prelim-uom-consumer-sentiment",
+    "titel": "FOMC Economic Projections",
+    "wichtig": "hoch",
+    "url": "https://www.forexfactory.com/calendar/527-us-fomc-economic-projections",
     "maerkte": [
      "GOLD",
      "SILBER",
@@ -4081,18 +4033,62 @@
      "SP500",
      "DOW"
     ],
-    "id": "ff-2026-12-04-1600-148581",
+    "id": "ff-2026-12-09-2000-146513",
+    "n": 1009
+   },
+   {
+    "quelle": "ForexFactory",
+    "datum": "2026-12-09",
+    "zeit": "20:00",
+    "modus": "",
+    "land": "USA",
+    "titel": "FOMC Statement",
+    "wichtig": "hoch",
+    "url": "https://www.forexfactory.com/calendar/4-us-fomc-statement",
+    "maerkte": [
+     "GOLD",
+     "SILBER",
+     "USOIL",
+     "BTC",
+     "HYPE",
+     "NASDAQ",
+     "SP500",
+     "DOW"
+    ],
+    "id": "ff-2026-12-09-2000-146509",
     "n": 1010
    },
    {
     "quelle": "ForexFactory",
-    "datum": "2026-12-04",
-    "zeit": "16:00",
+    "datum": "2026-12-09",
+    "zeit": "20:30",
     "modus": "",
     "land": "USA",
-    "titel": "Prelim UoM Inflation Expectations",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/236-us-prelim-uom-inflation-expectations",
+    "titel": "FOMC Press Conference",
+    "wichtig": "hoch",
+    "url": "https://www.forexfactory.com/calendar/512-us-fomc-press-conference",
+    "maerkte": [
+     "GOLD",
+     "SILBER",
+     "USOIL",
+     "BTC",
+     "HYPE",
+     "NASDAQ",
+     "SP500",
+     "DOW"
+    ],
+    "id": "ff-2026-12-09-2030-146521",
+    "n": 1011
+   },
+   {
+    "quelle": "ForexFactory",
+    "datum": "2026-12-10",
+    "zeit": "14:30",
+    "modus": "",
+    "land": "USA",
+    "titel": "Core CPI m/m",
+    "wichtig": "hoch",
+    "url": "https://www.forexfactory.com/calendar/79-us-core-cpi-mm",
     "maerkte": [
      "GOLD",
      "SILBER",
@@ -4102,8 +4098,92 @@
      "SP500",
      "DOW"
     ],
-    "id": "ff-2026-12-04-1600-148593",
+    "id": "ff-2026-12-10-1430-148370",
+    "n": 1008
+   },
+   {
+    "quelle": "ForexFactory",
+    "datum": "2026-12-10",
+    "zeit": "14:30",
+    "modus": "",
+    "land": "USA",
+    "titel": "Core CPI y/y",
+    "wichtig": "hoch",
+    "url": "https://www.forexfactory.com/calendar/933-us-core-cpi-yy",
+    "maerkte": [
+     "GOLD",
+     "SILBER",
+     "BTC",
+     "HYPE",
+     "NASDAQ",
+     "SP500",
+     "DOW"
+    ],
+    "id": "ff-2026-12-10-1430-153059",
+    "n": 1009
+   },
+   {
+    "quelle": "ForexFactory",
+    "datum": "2026-12-10",
+    "zeit": "14:30",
+    "modus": "",
+    "land": "USA",
+    "titel": "CPI m/m",
+    "wichtig": "hoch",
+    "url": "https://www.forexfactory.com/calendar/78-us-cpi-mm",
+    "maerkte": [
+     "GOLD",
+     "SILBER",
+     "BTC",
+     "HYPE",
+     "NASDAQ",
+     "SP500",
+     "DOW"
+    ],
+    "id": "ff-2026-12-10-1430-148341",
+    "n": 1010
+   },
+   {
+    "quelle": "ForexFactory",
+    "datum": "2026-12-10",
+    "zeit": "14:30",
+    "modus": "",
+    "land": "USA",
+    "titel": "CPI y/y",
+    "wichtig": "hoch",
+    "url": "https://www.forexfactory.com/calendar/884-us-cpi-yy",
+    "maerkte": [
+     "GOLD",
+     "SILBER",
+     "BTC",
+     "HYPE",
+     "NASDAQ",
+     "SP500",
+     "DOW"
+    ],
+    "id": "ff-2026-12-10-1430-148355",
     "n": 1011
+   },
+   {
+    "quelle": "ForexFactory",
+    "datum": "2026-12-10",
+    "zeit": "14:30",
+    "modus": "",
+    "land": "USA",
+    "titel": "Unemployment Claims",
+    "wichtig": "mittel",
+    "url": "https://www.forexfactory.com/calendar/11-us-unemployment-claims",
+    "maerkte": [
+     "GOLD",
+     "SILBER",
+     "BTC",
+     "HYPE",
+     "NASDAQ",
+     "SP500",
+     "DOW"
+    ],
+    "id": "ff-2026-12-10-1430-147027",
+    "n": 1012
    }
   ]
  }
