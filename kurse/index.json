@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T06:36:17+00:00",
+ "stand": "2026-11-30T06:40:43+00:00",
  "quelle_url": {
   "Dukascopy": "https://www.dukascopy.com/swiss/english/marketwatch/historical/",
   "Coinbase": "https://www.coinbase.com/"
@@ -39,7 +39,7 @@
    "quelle": "Dukascopy XAG/USD (Spot, Bid)",
    "nk": 3,
    "von": 1420153200,
-   "bis": 1795806000,
+   "bis": 1795993200,
    "dateien": [
     "2015",
     "2016",
