@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T14:58:32+01:00",
+ "stand": "2026-11-30T22:30:38+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -3565,7 +3565,7 @@
   }
  ],
  "ff_naechste": {
-  "stand": "2026-11-30T14:58:32+01:00",
+  "stand": "2026-11-30T22:30:38+01:00",
   "meldungen": [
    {
     "quelle": "ForexFactory",
