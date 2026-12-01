@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T07:51:07+01:00",
+ "stand": "2026-12-01T12:02:53+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -3037,6 +3037,35 @@
    "kalender": true
   },
   {
+   "id": "td-332170",
+   "datum": "2027-01-05",
+   "zeit": "16:00",
+   "zeitart": "",
+   "titel": "JOLTS Stellenangebote",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/jolts-job-openings",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/jolts-job-openings"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-326313",
    "datum": "2027-01-06",
    "zeit": "16:30",
@@ -3166,6 +3195,41 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/germany/trade-balance"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332098",
+   "datum": "2027-01-08",
+   "zeit": "14:30",
+   "zeitart": "",
+   "titel": "Arbeitslosenrate",
+   "weitere": [
+    "Beschäftigung außerhalb der Landwirtschaft",
+    "Durchschnittliche Stundenlöhne m/m",
+    "Erwerbsquote",
+    "Durchschnittlicher Wochenverdienst y/y",
+    "U6 Arbeitslosenrate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/unemployment-rate",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/unemployment-rate"
     }
    ],
    "kalender": true
@@ -3342,6 +3406,41 @@
    "kalender": true
   },
   {
+   "id": "td-331978",
+   "datum": "2027-01-13",
+   "zeit": "14:30",
+   "zeitart": "",
+   "titel": "CPI m/m",
+   "weitere": [
+    "Kern-CPI m/m",
+    "CPI y/y",
+    "Kern-VPI n.s.b. m/m",
+    "CPI",
+    "Kern CPI y/y"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/consumer-price-index-mm",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/consumer-price-index-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-327252",
    "datum": "2027-01-13",
    "zeit": "16:30",
@@ -3449,6 +3548,37 @@
    "kalender": true
   },
   {
+   "id": "td-331930",
+   "datum": "2027-01-14",
+   "zeit": "14:30",
+   "zeitart": "",
+   "titel": "PPI m/m",
+   "weitere": [
+    "Kern PPI m/m"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/producer-price-index-mm",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/producer-price-index-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-319694",
    "datum": "2027-01-15",
    "zeit": "08:00",
@@ -3482,7 +3612,9 @@
    "titel": "Einzelhandelsumsatz m/m",
    "weitere": [
     "Kern-Einzelhandelsumsatz (ohne Autos) m/m",
-    "Einzelhandel Kontrollgruppe m/m"
+    "Einzelhandel Kontrollgruppe m/m",
+    "Import Preisindex m/m",
+    "Export Preisindex m/m"
    ],
    "ff": [],
    "land": "USA",
