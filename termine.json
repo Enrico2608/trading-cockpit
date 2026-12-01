@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T12:02:53+01:00",
+ "stand": "2026-12-01T15:44:33+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -3697,7 +3697,7 @@
   }
  ],
  "ff_naechste": {
-  "stand": "2026-12-01T07:51:07+01:00",
+  "stand": "2026-12-01T15:44:33+01:00",
   "meldungen": [
    {
     "quelle": "ForexFactory",
@@ -3719,7 +3719,7 @@
      "DOW"
     ],
     "id": "ff-2026-12-09-2000-146501",
-    "n": 1007
+    "n": 1008
    },
    {
     "quelle": "ForexFactory",
@@ -3740,7 +3740,7 @@
      "DOW"
     ],
     "id": "ff-2026-12-09-2000-146513",
-    "n": 1008
+    "n": 1009
    },
    {
     "quelle": "ForexFactory",
@@ -3762,7 +3762,7 @@
      "DOW"
     ],
     "id": "ff-2026-12-09-2000-146509",
-    "n": 1009
+    "n": 1010
    },
    {
     "quelle": "ForexFactory",
@@ -3784,7 +3784,7 @@
      "DOW"
     ],
     "id": "ff-2026-12-09-2030-146521",
-    "n": 1010
+    "n": 1011
    },
    {
     "quelle": "ForexFactory",
