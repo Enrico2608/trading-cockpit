@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T07:46:08+01:00",
+ "stand": "2026-12-02T11:58:48+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -3341,6 +3341,37 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/3-year-note-auction"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332485",
+   "datum": "2027-01-12",
+   "zeit": "16:00",
+   "zeitart": "",
+   "titel": "Tatsächliche Hausverkäufe",
+   "weitere": [
+    "Tatsächliche Hausverkäufe m/m"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/existing-home-sales",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/existing-home-sales"
     }
    ],
    "kalender": true
