@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03T16:00:02+01:00",
+ "stand": "2026-12-03T19:35:27+01:00",
  "quelle": "Google News",
  "hinweis": "Schlagzeilen der letzten 48 Stunden aus Google News (deutsch) je Markt – nur Überschrift, Quelle und Link. Wird werktags alle 2 Stunden automatisch aktualisiert.",
  "gruppen": [
@@ -17,28 +17,28 @@
      ],
      "meldungen": [
       {
-       "titel": "Ethereum: Verschlüsselungsstreit erreicht Wall Street",
-       "quelle": "AktienCheck.de",
-       "zeit": "2026-12-03T15:37+01:00",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2t0allERE56LWkzTVNWOFM4MmJYeF8zalI4TkxjQk5NRXJ6cEsxb1dUMUw4bnV1M2k0UzI4NjdaZmZrRU1taERWX0stWHFOcVRrR0I0a25sZnBSUE45YldWZG5jVDZDYzJSWFBqUG54cDVrVUJfQXI3SURPYVZUYUxudjcwNmNHb3pESQ?oc=5"
-      },
-      {
-       "titel": "Wall Street eröffnet schwächer - Senatsanhörung von Nvidia-Chef Huang rückt näher",
+       "titel": "Tesla baut seine Service- und Auslieferungszentren in Austin um, um laut Wall Street Journal große Cybercab-Flotten zu reparieren und aufzuladen",
        "quelle": "MarketScreener Schweiz",
-       "zeit": "2026-12-03T15:34+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLVYtRjBHT1Z3VXhZZkZJRFpOU1JBOHRubWxTV192QlNkNV9wT0labG94SzVxRjg5VlJZWVFfVGl6VUY0bERRV2tjTXBkVXM4VkpGaVRTNHZ1UE12ZFU1U0tBa0FoTFNqQXgwTWRySEUzOU43QUdXc2ZCNmNUbmtqdWdGOEUxM3Y2SGhkdWpCMmIzemZmaHZDUEpLd0doQjEzeXNVRHd3NTJxVkg5VWhLTEpoekllX0t0LUhBQVlGRnZaeWYxN0t5dnpUUm5LcVhFYmw1aFlrelBtQ2tHZnU3VFd1Mm0?oc=5"
+       "zeit": "2026-12-03T19:26+01:00",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPanFzaTJrV1QyVWE0RGF1Z2xGZ2VvN1FRSzRVSWIyWnB0cGY4V1BxZHNaQ3RDRGg3VVhhT0VyYXVGNzYwWVcyUk5PUkVYU2lxSEREc3BvTml6c2xuYkJkeS1wcXpGLXIzb3EtQ3J2TXNEdFUxZmtuNDBHSUttaTFWaUFwRkRFcG84NU9LNGtzdmllaWFkc3c4N0tCMXNkcTdFX19GcjdWTXplUDhRSWl6ZHhpdHZuV09pOFZWV1JCeERDZ1pfT19FXzU3b2d5TjFSdmMzcmc1R1dCbktJS05xQWRpQTBiUHA1blphVHBtMWF1cVFlSldsVQ?oc=5"
       },
       {
-       "titel": "Die Wall Street eröffnet schwächer, da die Anhörung von Nvidia-Chef Huang vor dem Senat bevorsteht",
-       "quelle": "TradingView",
-       "zeit": "2026-12-03T15:32+01:00",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TNi1mR2dlVU5Iamt6TnFRaDhGOWtzNW01OWxYZi1EQWtEcDZEVVF4Sm9VUlZvODd4QnVQTVdDaGIycWZfeWdvemxseURBcDhfMGNkN2J3REpRQ3o4c3k3NkJxcDFxRFFpOWR5cElqMlFFSERNTmNN?oc=5"
+       "titel": "Victoria's Secret & Company: Auf Kursplus folgt massiver Einbruch",
+       "quelle": "wallstreetONLINE",
+       "zeit": "2026-12-03T19:00+01:00",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaGx4b0FtOTR2Q0l1TkkwM0UycWNFSGlQOWU5TjNHZ09MdGJqQVlvOF93Rk1NS1g1bE9YbUNZd1pzb1E5YnQ3QzFkVTluMm04dXA1U1hZbjNvalhBVzRDUXZqRlQ2LWw5SjB6WmctRUxoeUtlUjhNNWtBOWVUTlFhMGhzREMybVVTckVTU1BEUkFXbnRjYW4xOUozMU9yd2daUkVDalBRTm1uaFdqNHEtbkcxLUI4aVhmdl9SbWFn?oc=5"
       },
       {
-       "titel": "Deutsche Börse-News: Die Gewinner abseits der Wall Street Von dpa-AFX",
-       "quelle": "Investing.com Deutsch",
-       "zeit": "2026-12-03T15:25+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlV3LTVhc0NBdkluYkw1RThLWTZfSEpCVEtFWEVXM1R5end1VURUZFpUQTlXUDhzdF9JV0ZDYU5OaGV3Q0ZJOXExbHJrNGZLV2JVbk5wQV9zdC00cFZFV0hZZWM2MVZGdFBEbXk5ZUkydEstamFSMU9HUnpYWTlxUEg0M0w5QkN1YVFjakV5UzY4RnNTa2FIVFNxcXN5blZsRHZWLTdvZ2VHQQ?oc=5"
+       "titel": "Die Fed könnte die \"Mutter aller Finanzkrisen\" auslösen",
+       "quelle": "wallstreetONLINE",
+       "zeit": "2026-12-03T18:59+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmtwekFwVzdVYUlVY0xoOWw4SzNWQi1JZktFRThaVFI5ZDIwWFp6RUJsVlp3eWtDOFdCRDhIMzRsUzVxSFJRa3RhQXJ2ZTVrdHF1b2hWM2RIQ3NKYmc3aTI0NWVGd0R4TFEtb1VtZVI3WWJ2Z0h5T09HdzNpLWM3SXVCemtjQ2lmTDRYZEh0bnZpU2lzQlpMdmx0NnFRYTIwbE1xamdGcHg0QQ?oc=5"
+      },
+      {
+       "titel": "Bitcoin steigt zum Wall-Street-Start, Krypto-CEOs nehmen Verschlüsselungsängste",
+       "quelle": "Yahoo Finanzen Deutschland",
+       "zeit": "2026-12-03T18:29+01:00",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdjZYeHVfVkpucGtZdlVzZzhobkxpS0s1TS1Qc1NkeXMxVUs4STNWMkU1VHNlVjA2Sml1M0Yzempuamp3QUtyOEt1SU91M0p5THJRWHpKay11MVF3ZkY0UnlKeTJZN3ZnTU5kLXoyeUY4OUNycmN5Vm5DUXNwUldHbjhkUVNOTHNzbXV2MjRYd0VJdw?oc=5"
       }
      ]
     },
@@ -50,28 +50,28 @@
      ],
      "meldungen": [
       {
-       "titel": "Nvidia: Jensen Huang im Livestream zu China-Chips und Alice Huang",
-       "quelle": "Spiegel",
-       "zeit": "2026-12-03T15:57+01:00",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHRmeFpwVFhPeVJZc0ZGWTJzUEJIcy1QbzRQblRZQllsUzBQWmVkR2pWR3Fzenc2blg3OS11NXN1NUxGUjJGdExGOXhZV2plbUctc0d6NnhYNUc3N0ZKOHZoakw4NEwxblpfTjR6THVSVG1uQTJUQ1BkdDNqYnpzMWxZX1hlRklfQ0ZtdHRaNE16azlreldKRkN2N1c2NHlib18zLTIwbWZWMmlYWHdtV1VyVENpR1pweVNRZ3c5TGVaMHdMMFVjM0RHS0FjRDQ?oc=5"
+       "titel": "Kritische Fragen für Huang: Nvidia-Chef musste vor US-Senat aussagen",
+       "quelle": "ZDFheute",
+       "zeit": "2026-12-03T19:30+01:00",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaThlUGgxYm1TbmdkZFl0NnN2T3p3emNrZ1JaeDQtN0tQMDZKUHNEWWhraUxYTHRibUk3WTduUHcybVEwWFhTWklJVDNUSVhBbWVtSTBySjZsYlJ4ZTFMYTlrWThRMlRUaGx4cEFRRjBkUVQwdVNMTHlZNXRBYVY5Wg?oc=5"
       },
       {
-       "titel": "Senatorin Warren will wissen, wie Nvidia-Chips im Wert von Mrd. USD nach China und zum chinesischen Militär gelangten",
+       "titel": "Aktien im Tagesverlauf uneinheitlich - Senatsanhörung von Nvidia-Chef Huang im Fokus",
        "quelle": "MarketScreener Deutschland",
-       "zeit": "2026-12-03T15:54+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNTg3M0JpSG11NWhoVnIwWjRlWDd5VmVDNVB1ei0wU2FXUVdaSWxkZEZETWh3QlBib0xEeE96MHhsNzA3YUxvTUVLcW14aWJKOG9sbVZOUUlLYUtZV01TYmRBVkNXYUxQNkQxMFNIWUhhYVEzRDBoaGN1cE5OLXNjTGJmUi0tekVHd0dhZHYxWGh5WHBzbGhPVHZIWDhrWEg1Z0VVZ2F6aXlIWTZ6YlZ6UWMyazlEcjU3cmJidlNlTS03TTNYS3ZVYWZ0ZFQ2RW9LZlZDal9BeW5xOTdlaWZNVndBeXJDQ21kS3I5OWRlRDJXYjUwTXc?oc=5"
+       "zeit": "2026-12-03T19:29+01:00",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNE1oajhHbzdXUzUxNlpybU93UmI3MzNTR0FNS3BkcnZJcXpIazhmaTFlY3FKZURDMU41OE5WUXo5ZmM4SE4yclEtS2hJNnIzbjlBUm1XTTRmNXVndHppU2xnTEk0YzdMSDVTemJuR3B0ZXpLSlp6YmVWOFU5UkZYbG91SnB2MXZZd3ZnWU5Sd0g0X1FFcEs3Z0xMLWt0aFV4dkVfRjVVSDhNZjBEa3dIOWpRcmRWWWZXM0ZBcVhSamVlc3NNREloTVJ3MVhHV0Y2Y25GSDNZdGc0U2JJSTBVUDNWQQ?oc=5"
       },
       {
-       "titel": "Aktien fallen, da Nvidia sinkt und Bedenken bezüglich der KI-Verschlüsselung belasten.",
-       "quelle": "de.qz.com",
-       "zeit": "2026-12-03T15:54+01:00",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sMVk2TnVoNGUwTGE0NzU5ZW82WFgycTc0VU1EeTEtdHFxcDNWUHlyM3VtcERUaUJXX2dDZVRmeHJOaEFEYzAzd1h3OEt4V0lHdUFkVnE0dzFicHVjM2F4WUU3RklDTk9NSVBSVjFpWS16UnA4c1c2dQ?oc=5"
+       "titel": "Jensen Huang vor US-Senat: Nvidia-Chef räumt geopolitische Fehleinschätzung ein",
+       "quelle": "FAZ",
+       "zeit": "2026-12-03T19:21+01:00",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPR3I4eWJJbk56WUNmcGNOem92VEFfT28wLU1RWFdCWE1LRWRGLWJ4d3QzTXZ1RGphUjFfZDdHYW9iWkJoSmhVOXZhU0kzQXdqckxhR2g2ZkdGQ29CMC1YVndCODFmMGNSTTRJNURKSEdQYTg1X2pUemNZRlItdzh6RlNYekw0WHZjdWRVWl9ES0VmeGl6am9mSll2SnZUME5MMnFOV3BiYkpBUzBsZUR4S09zZDJrOVluSFNiRHVSaXZPUDhXYzlEZmV0WHg2UHlaNlc1cDQ5M0JQTnVIOXZz?oc=5"
       },
       {
-       "titel": "Nvidia-Führungskraft Kimberly Powell nach Affäre mit Huang beurlaubt",
-       "quelle": "aktien.news",
-       "zeit": "2026-12-03T15:52+01:00",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQkFpRFc2S3IwWEJsWEVSQnZnZXJxMGNBcXJlZkxMTjRDY2ctci1ZTTVGN0NZbjV6SjhMRVlNZG1VOHE2YlBDakY5V0ZHSFhpcmNkaEl6TnE3bWx4ZGJrcHFvc2dMWS1FQnlteTU0TmZPLVRjR1BqVVROVDdtLXVuanNvOXZCUGc3QktGOW5NZHZVZ1ZuaXRV?oc=5"
+       "titel": "Nvidia-Aktie nach Huangs Senats-Auftritt – zwischen Strafbank und Erholung",
+       "quelle": "AktienCheck.de",
+       "zeit": "2026-12-03T19:10+01:00",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWU5GMjdzVXQ1MENfY3ZzWDdSX185SXh6VVo4TnBrbFA1dTRJX213NmpyUEU1S1hLdVUyTGZZdHJyRUxLSl8tV3NpUHp5R0swTzl5TzhLVmlxR2ZDc05iQ3R2VU5USDY3SjlZWWJWLXdyR2k2ZWVYQ0ktRGtGY3dKQkJSYW1ISzRlVmRYSmN0LVlfQndPQ0FyRzRqaVlGbzN4ZjlXYTVB?oc=5"
       }
      ]
     }
@@ -89,28 +89,28 @@
      ],
      "meldungen": [
       {
-       "titel": "Bitcoin: Bitcoin bricht wegen Sicherheitsbedenken nach KI-Fortschritten ein",
-       "quelle": "DIE ZEIT",
-       "zeit": "2026-12-03T15:55+01:00",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1RQYWNCLXpScV9uWjN3aWxwbC1ibThvN3Y3Ny0zLUJBODc1X201RjRQT1JvXzFyYkUxNFBjSEt4R29fUUhad1JudUJMVlgxR0FsXzdBLXc2ZjhTV1FUclp1aTNDNWhzMzh0UUZtdmQxU3ViVkt0MVFuQ0dIdE8wZXF2eHA?oc=5"
-      },
-      {
-       "titel": "Strategy Inc Aktie: Quanten-Angst drückt Bitcoin",
-       "quelle": "Börse Global",
-       "zeit": "2026-12-03T15:54+01:00",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTURycklTYW02MmVTSEZ5MGJ0ZndHaE1kYmtrWG8xMkJPaVlhQWZPOFFZUU9HMTcwY1BTQlIya3dQd3VTQnhTeDFQVVZqRnVvdldUZ0hIc2ZlQ2pBM0V3WGk1blBTR2tfY3Z0Wnc4eXFxTWxlSFFSZVdBR19BSXhlcFJoQkFWWlBFbFdVZw?oc=5"
-      },
-      {
-       "titel": "Bitcoin fällt unter 52.000 Dollar nach NSA-Warnung zu Krypto-Sicherheit",
-       "quelle": "aktien.news",
-       "zeit": "2026-12-03T15:54+01:00",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmRBVncxZHVGcEtXZ2ZzRTl0Qmg1RG5iclBtWWlmYVFucFdfVk53T0trRE1wbXBKUkREek5xbU9KdkhnQUpKU3RPOWJBVVNoelRHNFFPRTRCVFpqa2tuNG9JR0pBUEtQMUxYNm5FbkxQNE1pUXNLbl9Tb0xnT0JoNlZiVFc4S2ZmeDBRblBMV1J6VVpfdGRxaTlB?oc=5"
-      },
-      {
-       "titel": "Bitcoin stürzt auf 52.000 Dollar - Tief seit August 2024",
+       "titel": "Bitcoin-Crash Richtung 50.000 Dollar: Jetzt geht es um mehr als den nächsten Boden",
        "quelle": "Finanzen.net",
-       "zeit": "2026-12-03T15:52+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLXU2MDNqYTlTMGRNZEppaS1WalpDNlJ6MGNfTWxDWVg5VVUxNEs0cFRTVm9rOXlqa3oxcVdWSEdsYnduZ1RURXEtRk44WFV2dGNFUF82MWF3UnNrSVN1NjE0QlJLY21yLTJTWWZLbmpVbzIxdkFBcU9NbUlGWFlVbkttRXpHLWRVRzB6SXMweU54LWFUN3AwRko2dVB4RFBrOXpXN0hTdnBvZ2J0UGtTX3B6blZsVHZRUmZxOVFBaGdoZzR3bzZHWi1ZTHNLSWxGMFJzcA?oc=5"
+       "zeit": "2026-12-03T19:12+01:00",
+       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZExOdXU1bXhvbXZhdHVJY0VyUDdOWkFiaWZNNnoySl9fSVBqS0xwZGJfbkZWWWlNaldpaFRVc2UzbHJHRjU5VWo2emtRQ3NTRFZZYXIycUZERXotMXRNLUM4bFJnMDhKaDhwUWlyNGtBTXd0eU5xbDlDTnZINU80UzBrQ2hsOGlZWWVxS29sRGczU2tHUEZrbXQ3VG03bFBOVTFMMW51LXY5RE5RVExQZzRNTGh3dkJqRmplZm40U0ZGaTBvN0JzVU81R3F4emVnWnNHQUFYTDRiYTBzSTBXUzl4amVjWDZRWk9LUXB6cjBzVm8?oc=5"
+      },
+      {
+       "titel": "Deutsche-Börse-Aktie im Bitcoin-Strudel: Cyber-Angst schickt den Börsenbetreiber ans Indexende – Eurostoxx50 Verlierer des Tages",
+       "quelle": "AktienCheck.de",
+       "zeit": "2026-12-03T19:10+01:00",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbnZJcExjUlBheHJuTU5COGh3MUVZazEzLWhETFFBbWRPQXE4eDhlNEFJajV0bm0xalBWUGc4RFhRWExJc2VGa1lQNm1vWkk0SlpoUHVQcnM3MkZFamsxZVNZWW5CQTZ0dGVfU0pzWElkT1JEVm1aYVI0ZkIxbG1rUFdKRDJySDRIMDJlRFI5QlRQY2FCN1lFZHE2TQ?oc=5"
+      },
+      {
+       "titel": "Bitcoin-Crash: Gefährdet KI die Sicherheit des Netzwerks? Das sagen Experten",
+       "quelle": "BTC-ECHO",
+       "zeit": "2026-12-03T19:00+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3kxQmI4TWx2Rlk4UDlaZngxZTNRYzgzbzF0anE4ZEF4UDV2MzZ4SWpvVklVT2l2QTl3akZLLXM5dnVFQXp5eE1wZG1hbGZYX1dYeFRXaFZuYmUxeENtSTcxSmw0akZOMUtiYzNLSlN2NDFvRUFYZHVQTWNpOG9UX2ZzTUwxa2xOVVpSNlBvV3k5Z3ZrenJkSzJWYm9uVkYwWWJj?oc=5"
+      },
+      {
+       "titel": "\"Ignorieren Sie das nicht\": Bitcoin: Anthropic & Google warnen - für Anleger könnte es um alles gehen!",
+       "quelle": "FinanzNachrichten.de",
+       "zeit": "2026-12-03T18:53+01:00",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcXBRVExXUmI3TnRvMmZLTmcxQ01iRjFwM1lGS3ZEMWs1OHc0czZzcEJkeUp6NW1FTDIxdUdBbkVmUnI3dm9YSVZvNHBOQUlsQW1oRWZGNnNnbmh0dHh3WDhUdkloVEpMVEJfMVVoUUd5akFtUTczcU1ZSTJHY2Z0TTYyaTdUdTBZWHJzQjZ5TXQ3TGZ5N1plaXRSTHV6SG5sRVh2Nl9OWlA5ZUZFRFBfcE8xZGdid0F6TG91bzhfV3IyU1UxdEpoN19TYlkzZ0JlZjZRdE1neXp0d19OTm5hOE1tZzI4Tk9oRzBqaGh2Tl9FYzBlbzJUOQ?oc=5"
       }
      ]
     },
@@ -128,22 +128,22 @@
        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GbGZTLVdhdWQ2ZTdpLVFXQ21tS0w0WmJPU1R0WF9hclN0YzYtbHpYSGlrc0tGMUJ0OUw4NV85MDA2TGlWaVlBeVNoakpIUjBZNk9lTVFRVlVTclBBZjJz?oc=5"
       },
       {
+       "titel": "ZEC-News: Zcash-Entwickler bereiten quantenresistente Upgrades vor – NSA drängt auf schnelleren Umstieg",
+       "quelle": "CoinDesk",
+       "zeit": "2026-12-03T13:13+01:00",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0FFb1NKTmI2YUw0TnB6azNfdXZzOXl2WkRJUzZIZ0J2VXVlXy1ZaU54RnlCZU9sUHJWMm5SSktkc2dTZzdlV2V5Z0lZaV9tX01TVUkwbkM2dEtybk1PdzlYbWtsSkVoemlZMUU1ZkhqdVhOYzhvaXo5OTVIODgyRkd1OUlMUGxsTjY5elktN1pDU0ZiemdJN1lFQ2QwNGg3SjJYRkFnYlBIejZUdGx6Sk5kSmtGbkgxMFlNZFB3?oc=5"
+      },
+      {
        "titel": "Südkorea verschiebt Steuer auf Krypto-Einkünfte zum vierten Mal",
        "quelle": "CoinDesk",
        "zeit": "2026-12-03T12:18+01:00",
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLTJGT05Fc3JEbF9nYktWVjhRWUZPVzYyVUh1S19LZFZIVWR2UlpRSEtjdUozNHlTMS1acWFpcEQyRnJDbV9PSzRoM0xQb3BpYnZLQ2szVUxLNzFrNkdGVzFGVlNhZzZQdVNKWGFTSGJtTXotYXJGUlNpLUlBUjdsQThFUTNKODVOYUFHdERaS0V5OWZKbWFHMjJycUxBcUpKVFE?oc=5"
       },
       {
-       "titel": "Hyperliquid Strategies Inc-Aktie unter 20-Tage-Linie",
-       "quelle": "boerse.de",
-       "zeit": "2026-12-03T08:52+01:00",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPamFMUXhoSDhfcHdmVG1ac3VhOGpaY0RwUVB4OGtTNGxXeDh4bkZfejY4NWFWRExhMzZoY19GSVZzdGhMblN6XzBBN0hZdjlkbUpQMG9SVmhSblI3TG1FdG1WMzFVcVRMZktxMU15SnRwVl80eV9uc0hhc2lVNEZPSUlfbzJTRXpMUFUxeVVPZ0ZXZW00YUMwdEFfTQ?oc=5"
-      },
-      {
-       "titel": "Zcash- und Hyperliquid-Kursprognose: Wie geht es für ZEC und HYPE weiter?",
-       "quelle": "DE.COM",
-       "zeit": "2026-12-03T08:48+01:00",
-       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUzF1MnhLQXdEaTQwcUlZX05iZVBMZWxpT2g0aFJ3cFMzN2M0TzEwMHZybDhlSTJjUmVDVVF4c0Z6UloxNzd1SWVublQwQ21iV3A0eU9WYzNMdldEUGJ5a1dPajgzVGpfWC1sOEktOUpDTE1MTnhsQ0Rlc0QxeWZYMEFCa3NRc2lZUXFQbmFMYXlKd0M1NkxLUG1uaVdpQjhhREthTkZlRDJmRnQyMnR4SEtFUG9ycjV5YjVFdnF2aFpURmpZNzZZVHVFd1B3cU52OEpfUHRSdFBleVl6MHhfQk9UczI1N3hESmlBRUtlWm9zY21jc29uWGtpa3dncTVUOVBuTEJB?oc=5"
+       "titel": "Hyperliquid: Hält die 60-$-Marke trotz Krypto-Liquidationen in Höhe von 800 Mio. $?",
+       "quelle": "Traders Union",
+       "zeit": "2026-12-03T09:34+01:00",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUlE4OWdMcjRGNDVMZ1NkeFB3WFpIQ3pob2ZnZV9KU2RxY1BYUnZaWU1ia20zV3RBNmhSclRFSkg1ejczVmVoVzRyUUh6bFdNUldveXZiZThuTF85X3QzTERLb2VGdm9OLU5CTjh2Wm8wMktQRXA4UFV3QVh4WlNZNGhweVAzSUVRei1WckdfZzRlOEx3Z0xmOWNlRQ?oc=5"
       }
      ]
     },
@@ -153,28 +153,28 @@
      "maerkte": [],
      "meldungen": [
       {
-       "titel": "Binance soll Gerichtshinweise per Bitcoin an 23.444 Adressen gesendet haben",
-       "quelle": "NeoTeo",
-       "zeit": "2026-12-03T15:05+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1ZFT1VhSmZHRk50TmR6Qk40MFBPQkNjOFc3c3JSYWpRSU1aT2twdkE5VjEzd1RraTlhbjVQYjRyT3pYSGdpbk1haEZNWnVkTG9ySEgyay1wU01POGFfUy1tZVQ2ZVdpb3psUjYxU1RETy0xRks4TE9WUEhTblJFXzljdHdmVEZaOEFKUUEyRnIyeE1wcXdBVHRBcjR4SjM3Rmc?oc=5"
-      },
-      {
-       "titel": "Coinbase Aktie: Nähe zum Jahrestief",
-       "quelle": "Börse Global",
-       "zeit": "2026-12-03T14:58+01:00",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zbThwUi1iNk51eW5YcFVPa0pwUjBCdW1adDZjT2lKVUdxOUlZWWYyRi1qOXo3YlIyM21VbFoxaUljSENsd2cwdmVHaXFsaWV6NWNXbF9QcVhqdHFrbFhoY2xTUmxMSFdxRzFaLVJscXhKUEQydEFneHhDTQ?oc=5"
-      },
-      {
-       "titel": "NHL: Seattle Kraken empfangen Dallas Stars",
-       "quelle": "News.de",
-       "zeit": "2026-12-03T14:02+01:00",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmprQVNjM2F4VEVsNXRMNVFjZk9ZVktSWElQSEFiS2FsUldmSjZZQlNPYU5Db25WX3JUWDhJZDlJUmR4ZTMzUWdkYlN1S0FZVGFmZXZocm4wZC1rZnJEYzhRWU5MQ0dfRXRVRE1SbHdYRUVXenpUbTJjNDlrRl9xajRkWjU2VGR3dnYxNlpiei03OXc2TW1ZLWRQRWx5Q3paQ3RFVF9CVFBhOGpxVFE?oc=5"
-      },
-      {
-       "titel": "Coinbase Aktie: 96 Dollar vorbörslich, nur 1 Dollar über dem 52-Wochen-Tief – wie viel Boden hat die Krypto-Börse noch?",
+       "titel": "Coinbase Aktie: Unter dem 52-Wochen-Tief – wie abhängig ist die Handelsplattform vom Bitcoin Kurs?",
        "quelle": "AktienCheck.de",
-       "zeit": "2026-12-03T12:17+01:00",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnlVNnZtU0MxSkxic0lBdm1fRTFoUG8wTlZheVJ4b3dNd3JBZXh0eDlFVjM4My1IZVRubFZEWnpnc1h2dzZNTU1QN3BrM0JnTTVEaGZpNmlhbTZ1cjNaX0dPTzJ2b3BpSVVkWjJZVDBYV1ZvTm1tVElvV0M3UU9CYks4NG81OTBEY1VuVnNqVmZtVTVjc0pTbDdvc2t2alFNb3hRQWNWMGJyRDQ2NEow?oc=5"
+       "zeit": "2026-12-03T19:09+01:00",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdF9zWDJqUGU4Y3ZhZ1dWVXo4RU5FMmZseXhObjJLM0F4R3FzdEk1WHJNTU5QckgtNER3ZzRHVVl2enh4cS10X0lXQmVlY2ZHQ25EdDBFS2F6Rmg5Y1FSRk5jOEx5N1VUNExWWnJSYjZUa1NlTTdhNngyRjdaakQ3d2lOLVVuZFM2cnpHaXpyZFBRYWJ1bmJzSzZTd2hTbkZVUmFpNGpKVlgxdktfUlE?oc=5"
+      },
+      {
+       "titel": "Blutbad bei Bitcoin und Strategy: “Diesmal war es doch nicht anders”",
+       "quelle": "BTC-ECHO",
+       "zeit": "2026-12-03T17:46+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeC0za2EtUHVzeGFINkNCejdueEZJVi1LLTdmNVVQMmM5TjlPbk9PblQ1cXpXLTRteVRFV1k3R1NVMXJXeXlNYlZlRGpLZEF0RXRJWjlCMFhaNXFRdGpjbmlsZGJqX3A1VFVtdmtWVkhTRFJtZWZFczlnb1I4c21VMEpxSVFkVGxFWFJDZWhKYjZzR3lEVnBrbXRuRGM0YlZWU0RMRk9nMFllMzQ?oc=5"
+      },
+      {
+       "titel": "Coinbase Aktie: Bitcoin fällt auf Realized Price",
+       "quelle": "Kapitalmarktexperten",
+       "zeit": "2026-12-03T17:15+01:00",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSmxrcWFZV09hRm4xeVJoSkRvMjl0UFZrMTk5R0ZacVExSzF4c21IMmpXOV9VLU5MZFhFSnYwUm1SX0gyNFVlUFJHMXZuWVZLTEZ2RXktU1RiUVNGeUFJTDNoY3VCa3N4NTZHRzJuOTI1UTlTcWt5Sy1CSGswY2ROdjdfQjMzb2cxcEJVOU9B?oc=5"
+      },
+      {
+       "titel": "Coinbase-Aktie nahe 52-Wochen-Tief: Bullen und Bären liefern sich ein Duell",
+       "quelle": "aktien.news",
+       "zeit": "2026-12-03T16:52+01:00",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdENzVFI3VnVJZ1FhLWhkREFpRDk3dTFVdWtpRjk4dmplcjAyWGI5OWRieEtHelZtaDZUbXJRSzZ1Y25GZDFXOFhWNDNZVXJNLTVTZ2JXaXNVcGdBV01GNzNRcEdVNlV4dG5WeElsYzNpTHc2aHRjRWUwd0tYNFBFaUliVkxTY2I1RXBMMkpPVmNvWDhEYUp3dmd4Tk1tbWs?oc=5"
       }
      ]
     }
@@ -192,28 +192,28 @@
      ],
      "meldungen": [
       {
-       "titel": "Goldminen-Aktien legen vorbörslich zu – Goldpreis klettert auf Zwei-Wochen-Hoch",
-       "quelle": "Investing.com Deutsch",
-       "zeit": "2026-12-03T15:23+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZlJyRVBXSEttTjNQZ1B2M0dxWWszRjFON1BsT0hDM211SGhPYVYwOXFjem1MRW55S05BY0NBN0RwYjh0aWRtMUlFY3ZzY1NlVVJNWGhJMTR0ZnhpQmp0aHV3QXNFd3p5bU52dUNmWkhDNG81aldHaWlCRVpDa2ZMdndiWlV2emxtTm85YUdvRFR4YjEzb1pHbVdTaTJQQjJnMVFIbXdOOHYzbkJ3ZzBNWHcwZGdFdUI5aTBkMDBWY3JHUTdtRHJzbl9iSnJEdTIweUE?oc=5"
+       "titel": "Goldpreis springt über 3.700 Dollar vor dem US-Arbeitsmarktbericht",
+       "quelle": "Around Prague",
+       "zeit": "2026-12-03T18:46+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZVlJZ19Sb1VzUWF2SlR6OUJZRjBvUWhCbllFMTl3MVdVTEFRLVQwREVwLWx4MWllYlpibEJ5azEza2lUZmtFaFN3WXNSVkVKXzNvMGtMYWhvc0FqN1IyS2ExaU1wX3dFMXpOODdUcVZYeUtBRVp3T1piMjNTZDNmeWdCVVF0SG9xbFZTMk1NcGdXX3Jzc0VqZEhCU2xqVFRfOWo1aC1SYlNZQQ?oc=5"
       },
       {
-       "titel": "Barrick Mining: Goldpreis-Rally und Nevada-Optimismus treiben die Aktie an",
-       "quelle": "Investing.com Deutsch",
-       "zeit": "2026-12-03T14:47+01:00",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeEJNWGltMm1qengwRDQ4STNnTWpZN0kwZkJuYkUwOUNmbmV4RWxsTlQzRUxXeDJVeml1Zm1acjczdHlDVXQya0h2VGV1N05jQjhxUXlBWWxZb3hkMnZrY1YyWm5ZZkdPOERpSmNORVBhdWYtMXhDUHJteUNDeU1OcFQwSC1RdG9iNHhkWW1vbFFzSE5QdzhlVHFoQ3MwcWxsaDUwVUQ3ak5qeWNISzRkNUZaNjRrSTJuWmlLLWc0TTNDOHFfQllyMl9XeW0?oc=5"
+       "titel": "Goldpreis, Silberpreis, Ölpreis aktuell – Rohstoffe am 03.12.2026",
+       "quelle": "wallstreetONLINE",
+       "zeit": "2026-12-03T17:30+01:00",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcjFQRnBzcVR2TmNmSXZEbEM1aXd0UGhOcmN3X2hWUURSWXNVOGk2aHpjM21yMU51bWVFSTBwaTQzaVVNY1VlSmlFVThPN2RVUkVxVnlSaUJ0WXNtel8wcmNyc3FlaWhCR1gta3NxRjJmNjBydktPNzh1ZEZFYlczdUZmdGVkNEctaUxWakppa1htelBfa3BJMGRlMmVWZ0laZ3JYczRnTU5feHR0U2lpWExVV2tuRkVUbnNaUzBqZUZrb3BydWlxUzFScVZZUkdRUjF3?oc=5"
       },
       {
-       "titel": "Edelmetallspezialist mit neuen Gold- und Silber-Prognosen für 2027",
-       "quelle": "Börse Online",
-       "zeit": "2026-12-03T13:58+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSTRWbEdqNVNuVklMR1c1bGcyc2xGZVU3Mkc1VEFNS2d2eE9RUlhOSV81Vjg3MnFUaVY1NEVmVmlNYzNFMmU3MVJNWDRWamoxaFFYVXBCWUJqbnJCblhhU09tLW1NSmE3Z0JsZWZxNU0wM0VTT01JTTJTMEdaTFNkNXY3T0tkdjhWZzFVcmZWZk9QaFVGM1JNYmpCUk5vT0xxZ2NfeEJBYzhmXzAwQzhCelNjcnpFRnF1YnhIdGk0RVpoZkRzYkxEWUR2TQ?oc=5"
+       "titel": "Goldpreis hoch: Verkäufer bekommen oft deutlich weniger als möglich",
+       "quelle": "aktien.news",
+       "zeit": "2026-12-03T17:08+01:00",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWtaMWxpQkl2cmFQU0FkaEhfT3hEUjN1MzZNXzlyYW1HZ2pMZklyT0EwR29XT2xKRU0wdjAtR1dlclJneVdWb3lsVW9GcmxIbWtsbXlzbm92d0wtbUxkQnRxa3ZvZzZJNVNfRzNzM3F2bW0zTko3eU9rbnp1TXhtZUVKbGItRkpMYnJIS3ZVUkhWTEY2?oc=5"
       },
       {
-       "titel": "Goldpreis Prognose: Fällt der Kurs jetzt nochmal deutlich?",
-       "quelle": "Börse Online",
-       "zeit": "2026-12-03T13:13+01:00",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPREFIYUR6R0FaY0F2YkxRcGpBQ21WWVNwZHlZZGVVWXdwVGxNQ3A0RW1pNzdyMEJ0ZmwzUTJWN3p1aUFpT2pZV2VBOXJuVndkdENrc0tOWEdHdDA2LWFQcXNPX3FCWkNQTlo5M0FsTFNpekluSjctd0dncU85MzRxWUVVblN5aWJYMmN6Vnk0QmZXcU1IUmwxcjVpdnlvYkthM0o5aE43UGhPYTNuVC0zNURUUGxOQmdVUWh5TC0xcw?oc=5"
+       "titel": "Goldpreis nach November-Rücksetzer: Gelingt die Trendwende?",
+       "quelle": "Investor-Verlag",
+       "zeit": "2026-12-03T17:06+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDhkRUhVcjR3eEpLWEtMTFBsajMwZE5jUW5HaklXa25zZXlURXVjV3o4MzVycG85TklfMlVXVVZoaTNYb1RsR0MtU2dMS25heWcwd2prUmJLYWNlNXk0dHRKam1ZV0RtZTFLS29jSXYxWkdEVnRVSFQxY00zMjNjQlFpZXpjMVZDZzhTcWprX2EtQ1FkWkktQkZuVmotTktJZ3FSWHRhUkI?oc=5"
       }
      ]
     },
@@ -227,8 +227,14 @@
       {
        "titel": "Silber Preis: Freitag entscheidet?",
        "quelle": "Kapitalmarktexperten",
-       "zeit": "2026-12-03T15:04+01:00",
+       "zeit": "2026-12-03T18:20+01:00",
        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXZlpKVmh2UE8yd3NLMnZyLUs0d0hGRDV0bkktY3p5cVU2YjF0ZTg4UVdEeFdfbHEyc21kRmxhMjZBaUFWd040V3M0ZkluWDZKeWp5WXZxdmdfSERSd2VIbTgwWVI0VGV0a1c0Q2d3NnVaX3BtR0lVbQ?oc=5"
+      },
+      {
+       "titel": "Silberpreis: Defizit oder Überschuss? Das Silver Institute sieht 35 Millionen Unzen Lücke, UBS nicht – wer hat bei 45 Dollar recht?",
+       "quelle": "AktienCheck.de",
+       "zeit": "2026-12-03T18:13+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODJaeVRrODhlZHBwMHZXeVBGajk3eFpIMXdOY0g0Tm9ZNmczWmVraXVWMEhMdVRqa0I1RHZBc244OTJ5a3lXZW8tbWVReUlrNkZCTEh6U2VJVy16SHhBSXhTdUVUbUxrcUxXbFB3YWFYaHNKVFFUU0Q3WUNfWXItNEhBamtFZlFHWjctclhwWGRMb2tld093R2pYTDdaenF4T0hWMmltMTVxOHM?oc=5"
       },
       {
        "titel": "Endeavour Silver: Starke Bohrergebnisse auf Terronera und Silberpreis-Rally treiben Aktie vorbörslich an",
@@ -241,12 +247,6 @@
        "quelle": "Börse Online",
        "zeit": "2026-12-03T13:00+01:00",
        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUlVKQTRDVXpCN1FwWXdkOXUwQ1ZsNEZjQzFsMDVIVnZSblJROV9mb0FjamlacFFacm1WTmgzRFQ3dS0tLXpuV2dqTzVQU1dLd0t1V0VUVjg3SzF1WVpGeWJuMjNJeFFjdkhvRTRWZ0l3V3JUUk5aMDk5WTV2TURCLUlmTThwMThSdXhlVGM3WnBWenRWZGRMTUxEcl9xTkJPcHhpenBkaHUzbWZadWxmbm9TY2tqQ0NJdTBTRWEwU1FkS1Q3ZlhKRTJpSmZGWE9oVkxkUi03NTN6UHZjU0xZcURNMzNkV2NE?oc=5"
-      },
-      {
-       "titel": "Silberpreis nach dem Absturz: Bodenbildung oder weiterer Druck?",
-       "quelle": "Admirals",
-       "zeit": "2026-12-03T12:41+01:00",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOXMzNFlra2pNN1hDR0U1UDN5di0yZk1nemZFa2NaMl94RWlfbGdCR28xdTJ5YWRzNUljZ3dkbWZCNHV5QWJkQWZkMHlYaldvVTItdkF0VDd0VHU0Y2RmM0JXMkdBZTdBUFJ5RzdnczRGSmoxSTRuMnkyVnpEN1g3Z3dDLVduQ0U?oc=5"
       }
      ]
     },
@@ -258,28 +258,28 @@
      ],
      "meldungen": [
       {
-       "titel": "Russland Öl und Gas: Staat kassiert im November fast 45 Prozent mehr – profitiert Moskau vom Iran-Krieg, und was heißt das für den Ölpreis?",
+       "titel": "Heidelberg Materials Aktie DAX Gewinner des Tages: Sinkender Ölpreis, steigender Kurs – Zementriese baut sein Plus aus",
        "quelle": "AktienCheck.de",
-       "zeit": "2026-12-03T15:18+01:00",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0lwdTREcmlSaXBqNFZCNlVPSjZ4by1LVGtNUWo2NTNTelBxdVlmcURETm1uc1dtb01fdmdEZU11VGw5Wmp0eGhQdnQ0RWZRcHN4LTd5amZBOG11eFpiUEtTaWtZcUU5UWFRa2RIdTR4MXAwVDRzZWVybmw4RmtncEFNUWltckZRckJTMDFKLXRJb19uc094RnBLeVQ3Q3ZRbkV0QWhwN1FFc3IwRFFn?oc=5"
+       "zeit": "2026-12-03T18:03+01:00",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcTAtd3VvRGhFLUloV0t5WmZMeXdmZDVieXgzaG9jLS1HdGN5eG12X0JTQWdjWUJ1Wm9VTzFhTzd0LWh4dFNHYXk4bThDMjgtMHlJdmlpTnVIYjVpRnh0S0d6ejdUcnFiRloxWGRHRUdweDJMOWJlUGY4YXZidlJJQTY3c1lEcWhuSGU5bHhkRUpGSl94TjhBZ2paZnE5RlpKaEFuMEdDTWpkbW5saWFv?oc=5"
       },
       {
-       "titel": "Ölpreise geben jüngste Gewinne ab - die Gründe",
-       "quelle": "finanzen.at",
-       "zeit": "2026-12-03T15:13+01:00",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1JBMnZHdTNrWkhsQ3hqZ1d3Zm82NDRWeWhQWFJWVjF1NHNZaTEzaXN3WTFlMGt4OHVnMWF2U0VXR0g1cHUwZUJPSmpZcHRaYl9EZzl0X1ItTWFUcUpjMkRBMl9sNndEWDNOMklzcjVtRmh1STd3eW5JVkZfVHhFSGhCX0k0eXpNeTRubVlsV3hGeFBfODNUNGdickF0ckFkNnhnTXdIcw?oc=5"
-      },
-      {
-       "titel": "Schattenflotte: Paris lädt am Freitag zur Russland-Tanker-Konferenz – was bedeutet das für den Ölpreis bei 93,84 Dollar?",
+       "titel": "RWE Aktie DAX Gewinner des Tages: Zweiter Plustag über 60 Euro – der Energieriese hält dem Ölpreis-Rücksetzer stand",
        "quelle": "AktienCheck.de",
-       "zeit": "2026-12-03T14:25+01:00",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUVVOEZmeG1SOGFNbWY0cHR5VWd3UmFWMERyNmhQbW1jOEY3TlR6OUJ6dm9VTVN2X0N5WjdUMHREMm9oXzREZnVwLXJOMFdGWFRVdTZhem5fVTBOOU45N2ZoVm9MRjZIX29lQUdaMEgxMzBIOHlZMS13STlmQ2FYOXctQmY1RWc4U2NMLXlEczVYWFh0UmdoTnhlNnFBMkZtVnRFMXRQSDVnREluT0haMg?oc=5"
+       "zeit": "2026-12-03T18:03+01:00",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUxkQ2RHamEyZnZfdTZoZ0xZVXpKc0ViX3V3aDB4eGVrOS16d3FGQVJ5ZlA2d3ZCMVZTVlRGdk5abzktUnM0TV9jRW0tVHBISFp4d1EtVTk2UXBHUW4yaERrRnFSc2J4WUJDd2ZzeVNFbTFGRTJ4RnFVdXJmRXIxWDNLOVJ2MUhYYk9kNjZhQmZxa2p3aS1SV0E5RGlFNUFkVzJubHZmenp6aXkzNGtB?oc=5"
       },
       {
-       "titel": "Preis für Opec-Öl gestiegen",
-       "quelle": "MarketScreener Deutschland",
-       "zeit": "2026-12-03T13:50+01:00",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDJESDI3ZmJ3LUk4UlhPMVN3aTBWRERPZjBWUXp4bTMwQW1YVk9PQnQ1VHI5UHdVNlJRV2ozQ3JxUldmQmRFbm95TE5uNXNHSHZ3ZVNVcTFhdXhZd09oZFQ2WEtfMVgzZnREZkN5SWN0dWpZSExLTU04Q1loSG1nNTVrTzZUUVV0akVzc3JybmU2ZlpXWC1Db0JmWQ?oc=5"
+       "titel": "Ölpreis: Brent fällt um 2,3 % – US-Lagerdaten und Rekordförderung drücken die Preise",
+       "quelle": "XTB.com",
+       "zeit": "2026-12-03T17:53+01:00",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnhFa21VeXg4NFQ1LWczN0lTYlUxZ2hzTFZlTDNqNEdfWHlVeXJKQk43aERzcDFSQkpOR29lcTQ4NXJlQlc1eXAzb2Y2NklDdnVUYU5wVUg4NlVZVXlzcW54M1c3MGRLOGI1ek4teUJXbUM5VFc2V3huTmRNOVRIcmlnbEdnWFBpelg3eHRic3lrZGVtaEhDb29JQzdxaHNGdmpWWnE3U0RwOTBwNnNwdEE4ZFBTZkUzVURfdTFJb1BOb0h4aU1QeUN6cmltZw?oc=5"
+      },
+      {
+       "titel": "Tourmaline Aktie: Ölpreis rutscht, Gasriese leidet mit – Tourmaline Oil unter den S&P/TSX 60 Verlierern",
+       "quelle": "AktienCheck.de",
+       "zeit": "2026-12-03T16:50+01:00",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGJEWmlJQkJ5MmktMG5NM0ZMdXRWOTR6MXgzNlZwd013amtQU3lESjh1VlEtTHpfUVQ2LU43NnQtdG1zQkpqeUxzZ0pKWU5NVUtvVk1oZ0lSd2NBVWx0S1E1SkFwTkZNclpIRzVmUnFJUVViNXdrY1A0bk55RVVZSEh4Y1Y0dU50LTJPd0RNZHhzT3hURk4yb1VocmthNWFhLTVqSUxmZnE3QXFwdmc?oc=5"
       }
      ]
     }
