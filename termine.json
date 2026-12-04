@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T11:58:48+01:00",
+ "stand": "2026-12-04T06:41:58+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -1320,6 +1320,30 @@
    "kalender": true
   },
   {
+   "id": "td-332733",
+   "datum": "2026-12-09",
+   "zeit": "18:00",
+   "zeitart": "",
+   "titel": "Vorstandsmitglied Mauderer der BBk spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "Deutschland",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/germany/bbk-vice-president-mauderer-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/germany/bbk-vice-president-mauderer-speech"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-237387",
    "datum": "2026-12-09",
    "zeit": "20:00",
@@ -1649,6 +1673,64 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/baker-hughes-us-oil-rig-count"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332705",
+   "datum": "2026-12-11",
+   "zeit": "20:00",
+   "zeitart": "",
+   "titel": "Fed Präsident Waller spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-waller-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-waller-speech"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332706",
+   "datum": "2026-12-11",
+   "zeit": "20:15",
+   "zeitart": "",
+   "titel": "Fed Gouverneur Cook spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-cook-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-cook-speech"
     }
    ],
    "kalender": true
