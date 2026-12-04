@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T06:18:39+00:00",
+ "stand": "2026-12-04T06:19:01+00:00",
  "quelle_url": {
   "Dukascopy": "https://www.dukascopy.com/swiss/english/marketwatch/historical/",
   "Coinbase": "https://www.coinbase.com/"
@@ -164,7 +164,7 @@
    "quelle": "Dukascopy Dow Jones (CFD, Bid)",
    "nk": 1,
    "von": 1420156800,
-   "bis": 1796252400,
+   "bis": 1796338800,
    "dateien": [
     "2015",
     "2016",
