@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T06:14:42+00:00",
+ "stand": "2026-12-05T06:15:19+00:00",
  "quelle_url": {
   "Dukascopy": "https://www.dukascopy.com/swiss/english/marketwatch/historical/",
   "Coinbase": "https://www.coinbase.com/"
@@ -102,7 +102,7 @@
    "quelle": "Dukascopy S&P 500 (CFD, Bid)",
    "nk": 1,
    "von": 1420156800,
-   "bis": 1796338800,
+   "bis": 1796418000,
    "dateien": [
     "2015",
     "2016",
