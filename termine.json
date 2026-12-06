@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T06:41:58+01:00",
+ "stand": "2026-12-06T17:27:49+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -30,30 +30,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/germany/retail-sales-mm"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "ff-2026-11-30-0829-169",
-   "datum": "2026-11-30",
-   "zeit": "08:29",
-   "zeitart": "",
-   "titel": "German Prelim CPI m/m",
-   "weitere": [],
-   "ff": [],
-   "land": "Deutschland",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "ForexFactory",
-   "url": "https://www.forexfactory.com/calendar/169-ge-prelim-cpi-mm",
-   "links": [
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/169-ge-prelim-cpi-mm"
     }
    ],
    "kalender": true
@@ -91,12 +67,7 @@
    "zeitart": "",
    "titel": "EZB Präsident Lagarde spricht",
    "weitere": [],
-   "ff": [
-    {
-     "titel": "ECB President Lagarde Speaks",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "Eurozone",
    "maerkte": [
     "GOLD",
@@ -109,10 +80,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks"
     }
    ],
    "kalender": true
@@ -153,12 +120,7 @@
    "zeitart": "",
    "titel": "EZB Präsident Lagarde spricht",
    "weitere": [],
-   "ff": [
-    {
-     "titel": "ECB President Lagarde Speaks",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "Eurozone",
    "maerkte": [
     "GOLD",
@@ -171,10 +133,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks"
     }
    ],
    "kalender": true
@@ -292,16 +250,7 @@
     "Kern CPI y/y",
     "Kern VPI"
    ],
-   "ff": [
-    {
-     "titel": "Core CPI Flash Estimate y/y",
-     "wichtig": "mittel"
-    },
-    {
-     "titel": "CPI Flash Estimate y/y",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "Eurozone",
    "maerkte": [
     "GOLD",
@@ -314,10 +263,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-index-yy"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/593-ez-core-cpi-flash-estimate-yy"
     }
    ],
    "kalender": true
@@ -364,16 +309,7 @@
     "ISM Verarbeitendes Gewerbe, Beschäftigung",
     "Fed Governor Bowman spricht"
    ],
-   "ff": [
-    {
-     "titel": "ISM Manufacturing PMI",
-     "wichtig": "mittel"
-    },
-    {
-     "titel": "JOLTS Job Openings",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -391,10 +327,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/jolts-job-openings"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/252-us-ism-manufacturing-pmi"
     }
    ],
    "kalender": true
@@ -454,12 +386,7 @@
    "zeitart": "",
    "titel": "EZB Präsident Lagarde spricht",
    "weitere": [],
-   "ff": [
-    {
-     "titel": "ECB President Lagarde Speaks",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "Eurozone",
    "maerkte": [
     "GOLD",
@@ -472,10 +399,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks"
     }
    ],
    "kalender": true
@@ -664,12 +587,7 @@
     "S&P Global PMI der Dienstleister",
     "S&P Global zusammengesetzter Einkaufsmanagerindex (PMI)"
    ],
-   "ff": [
-    {
-     "titel": "ECB President Lagarde Speaks",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "Eurozone",
    "maerkte": [
     "GOLD",
@@ -682,10 +600,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks"
     }
    ],
    "kalender": true
@@ -732,12 +646,7 @@
     "Auftragseingänge der Hersteller m/m",
     "ISM Nicht-verarbeitendes Gewerbe, Beschäftigung"
    ],
-   "ff": [
-    {
-     "titel": "ISM Services PMI",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -755,10 +664,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/ism-non-manufacturing-pmi"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/253-us-ism-services-pmi"
     }
    ],
    "kalender": true
@@ -824,20 +729,7 @@
     "Durchschnittlicher Wochenverdienst y/y",
     "U6 Arbeitslosenrate"
    ],
-   "ff": [
-    {
-     "titel": "Average Hourly Earnings m/m",
-     "wichtig": "hoch"
-    },
-    {
-     "titel": "Non-Farm Employment Change",
-     "wichtig": "hoch"
-    },
-    {
-     "titel": "Unemployment Rate",
-     "wichtig": "hoch"
-    }
-   ],
+   "ff": [],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -855,10 +747,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/unemployment-rate"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/159-us-average-hourly-earnings-mm"
     }
    ],
    "kalender": true
@@ -874,16 +762,7 @@
     "Michigan, Inflationserwartungen",
     "Michigan, 5-jährige Inflationserwartungen"
    ],
-   "ff": [
-    {
-     "titel": "Prelim UoM Consumer Sentiment",
-     "wichtig": "mittel"
-    },
-    {
-     "titel": "Prelim UoM Inflation Expectations",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -901,10 +780,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/michigan-consumer-sentiment"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/53-us-prelim-uom-consumer-sentiment"
     }
    ],
    "kalender": true
@@ -1061,6 +936,30 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/gross-domestic-product-qq"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "ff-2026-12-07-1430-935",
+   "datum": "2026-12-07",
+   "zeit": "14:30",
+   "zeitart": "",
+   "titel": "ECB President-Designate Hernandez de Cos Speaks",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "hoch",
+   "quelle": "ForexFactory",
+   "url": "https://www.forexfactory.com/calendar/935-ez-ecb-president-designate-hernandez-de-cos-speaks",
+   "links": [
+    {
+     "text": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar/935-ez-ecb-president-designate-hernandez-de-cos-speaks"
     }
    ],
    "kalender": true
@@ -1264,6 +1163,63 @@
    "kalender": true
   },
   {
+   "id": "td-332863",
+   "datum": "2026-12-09",
+   "zeit": "10:10",
+   "zeitart": "",
+   "titel": "EZB Präsident Lagarde spricht",
+   "weitere": [],
+   "ff": [
+    {
+     "titel": "ECB President Lagarde Speaks",
+     "wichtig": "mittel"
+    }
+   ],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
+    },
+    {
+     "text": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332862",
+   "datum": "2026-12-09",
+   "zeit": "13:55",
+   "zeitart": "",
+   "titel": "ECB Vorstandsmitglied Lane spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-287289",
    "datum": "2026-12-09",
    "zeit": "16:00",
@@ -1339,6 +1295,30 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/germany/bbk-vice-president-mauderer-speech"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332864",
+   "datum": "2026-12-09",
+   "zeit": "19:00",
+   "zeitart": "",
+   "titel": "EZB Direktoriumsmitglied Elderson spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-elderson-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-elderson-speech"
     }
    ],
    "kalender": true
@@ -1519,6 +1499,30 @@
    "kalender": true
   },
   {
+   "id": "td-332865",
+   "datum": "2026-12-10",
+   "zeit": "15:00",
+   "zeitart": "",
+   "titel": "EZB Direktoriumsmitglied Elderson spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-elderson-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-elderson-speech"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-293062",
    "datum": "2026-12-10",
    "zeit": "18:00",
@@ -1684,7 +1688,12 @@
    "zeitart": "",
    "titel": "Fed Präsident Waller spricht",
    "weitere": [],
-   "ff": [],
+   "ff": [
+    {
+     "titel": "FOMC Member Waller Speaks",
+     "wichtig": "mittel"
+    }
+   ],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -1702,6 +1711,10 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-waller-speech"
+    },
+    {
+     "text": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar/839-us-fomc-member-waller-speaks"
     }
    ],
    "kalender": true
@@ -3037,6 +3050,83 @@
    "kalender": true
   },
   {
+   "id": "td-332852",
+   "datum": "2027-01-04",
+   "zeit": "09:55",
+   "zeitart": "",
+   "titel": "S&P Global PMI der Hersteller",
+   "weitere": [],
+   "ff": [],
+   "land": "Deutschland",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/germany/markit-manufacturing-pmi",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/germany/markit-manufacturing-pmi"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332861",
+   "datum": "2027-01-04",
+   "zeit": "10:00",
+   "zeitart": "",
+   "titel": "S&P Global PMI der Hersteller",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-manufacturing-pmi",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-manufacturing-pmi"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332860",
+   "datum": "2027-01-04",
+   "zeit": "15:45",
+   "zeitart": "",
+   "titel": "S&P Global PMI der Hersteller",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/markit-manufacturing-pmi",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/markit-manufacturing-pmi"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-322534",
    "datum": "2027-01-04",
    "zeit": "16:00",
@@ -3148,6 +3238,34 @@
    "kalender": true
   },
   {
+   "id": "td-332873",
+   "datum": "2027-01-06",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "CPI y/y",
+   "weitere": [
+    "CPI m/m",
+    "Kern CPI y/y",
+    "Kern VPI"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-index-yy",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-index-yy"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-326313",
    "datum": "2027-01-06",
    "zeit": "16:30",
@@ -3203,6 +3321,7 @@
    "zeitart": "",
    "titel": "Verbraucherpreiserwartung",
    "weitere": [
+    "Arbeitslosenrate",
     "Indikator der wirtschaftlichen Einschätzung"
    ],
    "ff": [],
