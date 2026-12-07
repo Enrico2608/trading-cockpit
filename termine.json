@@ -1,892 +1,15 @@
 {
- "stand": "2026-12-06T17:27:49+01:00",
+ "stand": "2026-12-07T06:50:21+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
   "forexfactory": true
  },
  "hinweis": "Wichtige Termine (hoch und mittel) aus den Wirtschaftskalendern von Tradays und ForexFactory für USA, Eurozone und Deutschland, Uhrzeiten in deutscher Zeit, mit den betroffenen Märkten. ForexFactory: laufende und nächste Woche. Wird werktags alle 2 Stunden automatisch aktualisiert.",
- "ff_wochen": 2,
- "von": "2026-11-30",
- "bis": "2027-01-17",
+ "ff_wochen": 1,
+ "von": "2026-12-07",
+ "bis": "2027-01-24",
  "termine": [
-  {
-   "id": "td-319674",
-   "datum": "2026-11-30",
-   "zeit": "08:00",
-   "zeitart": "",
-   "titel": "Einzelhandelsumsatz m/m",
-   "weitere": [],
-   "ff": [],
-   "land": "Deutschland",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/germany/retail-sales-mm",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/germany/retail-sales-mm"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-319691",
-   "datum": "2026-11-30",
-   "zeit": "14:00",
-   "zeitart": "",
-   "titel": "CPI m/m",
-   "weitere": [
-    "CPI y/y"
-   ],
-   "ff": [],
-   "land": "Deutschland",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/germany/cpi-mm",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/germany/cpi-mm"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-330952",
-   "datum": "2026-11-30",
-   "zeit": "15:30",
-   "zeitart": "",
-   "titel": "EZB Präsident Lagarde spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-321905",
-   "datum": "2026-11-30",
-   "zeit": "15:45",
-   "zeitart": "",
-   "titel": "MNI Chicago, Geschäftsklima",
-   "weitere": [],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/chicago-pmi",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/chicago-pmi"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-330953",
-   "datum": "2026-11-30",
-   "zeit": "17:30",
-   "zeitart": "",
-   "titel": "EZB Präsident Lagarde spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-287893",
-   "datum": "2026-11-30",
-   "zeit": "21:30",
-   "zeitart": "",
-   "titel": "CFTC Gold, nichtkommerzielle Nettopositionen",
-   "weitere": [
-    "CFTC Rohöl, nichtkommerzielle Nettopositionen",
-    "CFTC S&P 500, nichtkommerzielle Nettopositionen",
-    "CFTC Nasdaq 100, Nichtkommerzielle Nettopositionen"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "USOIL",
-    "NASDAQ",
-    "SP500"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/cftc-gold-non-commercial-net-positions",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/cftc-gold-non-commercial-net-positions"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-288316",
-   "datum": "2026-11-30",
-   "zeit": "21:30",
-   "zeitart": "",
-   "titel": "CFTC EUR, nichtkommerzielle Nettopositionen",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/cftc-eur-non-commercial-net-positions",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/cftc-eur-non-commercial-net-positions"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-326344",
-   "datum": "2026-12-01",
-   "zeit": "09:55",
-   "zeitart": "",
-   "titel": "S&P Global PMI der Hersteller",
-   "weitere": [],
-   "ff": [],
-   "land": "Deutschland",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/germany/markit-manufacturing-pmi",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/germany/markit-manufacturing-pmi"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-326390",
-   "datum": "2026-12-01",
-   "zeit": "10:00",
-   "zeitart": "",
-   "titel": "S&P Global PMI der Hersteller",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-manufacturing-pmi",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-manufacturing-pmi"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-325568",
-   "datum": "2026-12-01",
-   "zeit": "11:00",
-   "zeitart": "",
-   "titel": "CPI y/y",
-   "weitere": [
-    "CPI m/m",
-    "Kern CPI y/y",
-    "Kern VPI"
-   ],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-index-yy",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-index-yy"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-326384",
-   "datum": "2026-12-01",
-   "zeit": "15:45",
-   "zeitart": "",
-   "titel": "S&P Global PMI der Hersteller",
-   "weitere": [],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/markit-manufacturing-pmi",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/markit-manufacturing-pmi"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-289572",
-   "datum": "2026-12-01",
-   "zeit": "16:00",
-   "zeitart": "",
-   "titel": "JOLTS Stellenangebote",
-   "weitere": [
-    "ISM Einkaufsmanagerindex Hersteller PMI",
-    "ISM, bezahlte Herstellerpreise",
-    "Bauinvestitionen m/m",
-    "ISM Verarbeitendes Gewerbe, Beschäftigung",
-    "Fed Governor Bowman spricht"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/jolts-job-openings",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/jolts-job-openings"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-330947",
-   "datum": "2026-12-01",
-   "zeit": "16:45",
-   "zeitart": "",
-   "titel": "ECB Vorstandsmitglied Lane spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-330948",
-   "datum": "2026-12-01",
-   "zeit": "19:00",
-   "zeitart": "",
-   "titel": "ECB Vorstandsmitglied Lane spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-330954",
-   "datum": "2026-12-02",
-   "zeit": "09:40",
-   "zeitart": "",
-   "titel": "EZB Präsident Lagarde spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-325571",
-   "datum": "2026-12-02",
-   "zeit": "11:00",
-   "zeitart": "",
-   "titel": "Arbeitslosenrate",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/unemployment-rate",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/unemployment-rate"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-330957",
-   "datum": "2026-12-02",
-   "zeit": "11:20",
-   "zeitart": "",
-   "titel": "Das EZB-Aufsichtsratsmitglied Tuominen spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-supervisory-board-member-tuominen-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-supervisory-board-member-tuominen-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-274880",
-   "datum": "2026-12-02",
-   "zeit": "14:15",
-   "zeitart": "",
-   "titel": "ADP Änderung der außerlandwirtschaftliche Beschäftigung",
-   "weitere": [],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/adp-nonfarm-employment-change",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/adp-nonfarm-employment-change"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-330949",
-   "datum": "2026-12-02",
-   "zeit": "16:00",
-   "zeitart": "",
-   "titel": "ECB Vorstandsmitglied Lane spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-321726",
-   "datum": "2026-12-02",
-   "zeit": "16:30",
-   "zeitart": "",
-   "titel": "EIA Rohöl, Änderung der Speichermenge",
-   "weitere": [
-    "EIA Rohöl, Änderung der Speichermengen in Cushing, Oklahoma"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "USOIL"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/eia-crude-oil-stocks-change",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/eia-crude-oil-stocks-change"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-330956",
-   "datum": "2026-12-02",
-   "zeit": "17:30",
-   "zeitart": "",
-   "titel": "Das EZB-Direktoriumsmitglied Schnabel spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-schnabel-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-schnabel-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-326346",
-   "datum": "2026-12-03",
-   "zeit": "09:55",
-   "zeitart": "",
-   "titel": "S&P Global PMI der Dienstleister",
-   "weitere": [],
-   "ff": [],
-   "land": "Deutschland",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/germany/markit-services-pmi",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/germany/markit-services-pmi"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-330955",
-   "datum": "2026-12-03",
-   "zeit": "10:00",
-   "zeitart": "",
-   "titel": "EZB Präsident Lagarde spricht",
-   "weitere": [
-    "S&P Global PMI der Dienstleister",
-    "S&P Global zusammengesetzter Einkaufsmanagerindex (PMI)"
-   ],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-326386",
-   "datum": "2026-12-03",
-   "zeit": "15:45",
-   "zeitart": "",
-   "titel": "S&P Global PMI der Dienstleister",
-   "weitere": [
-    "S&P Global zusammengesetzter Einkaufsmanagerindex (PMI)"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/markit-services-pmi",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/markit-services-pmi"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-237166",
-   "datum": "2026-12-03",
-   "zeit": "16:00",
-   "zeitart": "",
-   "titel": "ISM, Dienstleistungen PMI",
-   "weitere": [
-    "ISM Nicht-verarbeitendes Gewerbe, bezahlte Preise",
-    "Auftragseingänge der Hersteller m/m",
-    "ISM Nicht-verarbeitendes Gewerbe, Beschäftigung"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/ism-non-manufacturing-pmi",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/ism-non-manufacturing-pmi"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-326396",
-   "datum": "2026-12-04",
-   "zeit": "09:30",
-   "zeitart": "",
-   "titel": "S&P Global PMI des Baugewerbes",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-construction-pmi",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-construction-pmi"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-330950",
-   "datum": "2026-12-04",
-   "zeit": "14:00",
-   "zeitart": "",
-   "titel": "ECB Vorstandsmitglied Lane spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-277614",
-   "datum": "2026-12-04",
-   "zeit": "14:30",
-   "zeitart": "",
-   "titel": "Arbeitslosenrate",
-   "weitere": [
-    "Beschäftigung außerhalb der Landwirtschaft",
-    "Durchschnittliche Stundenlöhne m/m",
-    "Erwerbsquote",
-    "Durchschnittlicher Wochenverdienst y/y",
-    "U6 Arbeitslosenrate"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/unemployment-rate",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/unemployment-rate"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-268719",
-   "datum": "2026-12-04",
-   "zeit": "16:00",
-   "zeitart": "",
-   "titel": "Michigan, Konsumklima",
-   "weitere": [
-    "Michigan, Konsumentenerwartungen",
-    "Michigan, Inflationserwartungen",
-    "Michigan, 5-jährige Inflationserwartungen"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/michigan-consumer-sentiment",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/michigan-consumer-sentiment"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-323836",
-   "datum": "2026-12-04",
-   "zeit": "19:00",
-   "zeitart": "",
-   "titel": "Baker Hughes Ölplattformzählung",
-   "weitere": [
-    "Baker Hughes US, Gesamtzahl der Ölförderanlagen"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "USOIL"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/baker-hughes-us-oil-rig-count",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/baker-hughes-us-oil-rig-count"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-287894",
-   "datum": "2026-12-04",
-   "zeit": "21:30",
-   "zeitart": "",
-   "titel": "CFTC Gold, nichtkommerzielle Nettopositionen",
-   "weitere": [
-    "CFTC Rohöl, nichtkommerzielle Nettopositionen",
-    "CFTC S&P 500, nichtkommerzielle Nettopositionen",
-    "CFTC Nasdaq 100, Nichtkommerzielle Nettopositionen"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "USOIL",
-    "NASDAQ",
-    "SP500"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/cftc-gold-non-commercial-net-positions",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/cftc-gold-non-commercial-net-positions"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-288317",
-   "datum": "2026-12-04",
-   "zeit": "21:30",
-   "zeitart": "",
-   "titel": "CFTC EUR, nichtkommerzielle Nettopositionen",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/cftc-eur-non-commercial-net-positions",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/cftc-eur-non-commercial-net-positions"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-330951",
-   "datum": "2026-12-05",
-   "zeit": "17:00",
-   "zeitart": "",
-   "titel": "ECB Vorstandsmitglied Lane spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
-    }
-   ],
-   "kalender": true
-  },
   {
    "id": "td-319679",
    "datum": "2026-12-07",
@@ -1467,10 +590,6 @@
     {
      "titel": "CPI y/y",
      "wichtig": "hoch"
-    },
-    {
-     "titel": "Unemployment Claims",
-     "wichtig": "mittel"
     }
    ],
    "land": "USA",
@@ -3238,6 +2357,56 @@
    "kalender": true
   },
   {
+   "id": "td-333050",
+   "datum": "2027-01-06",
+   "zeit": "09:55",
+   "zeitart": "",
+   "titel": "S&P Global PMI der Dienstleister",
+   "weitere": [],
+   "ff": [],
+   "land": "Deutschland",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/germany/markit-services-pmi",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/germany/markit-services-pmi"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-333067",
+   "datum": "2027-01-06",
+   "zeit": "10:00",
+   "zeitart": "",
+   "titel": "S&P Global PMI der Dienstleister",
+   "weitere": [
+    "S&P Global zusammengesetzter Einkaufsmanagerindex (PMI)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-services-pmi",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-services-pmi"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-332873",
    "datum": "2027-01-06",
    "zeit": "11:00",
@@ -3261,6 +2430,37 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-index-yy"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-333065",
+   "datum": "2027-01-06",
+   "zeit": "15:45",
+   "zeitart": "",
+   "titel": "S&P Global PMI der Dienstleister",
+   "weitere": [
+    "S&P Global zusammengesetzter Einkaufsmanagerindex (PMI)"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/markit-services-pmi",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/markit-services-pmi"
     }
    ],
    "kalender": true
@@ -3926,203 +3126,423 @@
     }
    ],
    "kalender": true
+  },
+  {
+   "id": "td-327317",
+   "datum": "2027-01-19",
+   "zeit": null,
+   "zeitart": "ganztägig",
+   "titel": "Tagung der Eurogruppe",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/eurogroup-meeting",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/eurogroup-meeting"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-316424",
+   "datum": "2027-01-19",
+   "zeit": "11:05",
+   "zeitart": "",
+   "titel": "ZEW Konjunkturerwartungen",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/zew-indicator-of-economic-sentiment",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/zew-indicator-of-economic-sentiment"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-316398",
+   "datum": "2027-01-19",
+   "zeit": "11:05",
+   "zeitart": "",
+   "titel": "ZEW Konjunkturerwartungen",
+   "weitere": [
+    "ZEW Konjunktursituation"
+   ],
+   "ff": [],
+   "land": "Deutschland",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/germany/zew-economic-sentiment-indicator",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/germany/zew-economic-sentiment-indicator"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332509",
+   "datum": "2027-01-19",
+   "zeit": "16:00",
+   "zeitart": "",
+   "titel": "Schwebende Hausverkäufe m/m",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/pending-home-sales-mm",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/pending-home-sales-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-311031",
+   "datum": "2027-01-19",
+   "zeit": "22:00",
+   "zeitart": "",
+   "titel": "TIC Langfristige Nettotransaktionen",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/tic-net-long-term-transactions",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/tic-net-long-term-transactions"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-319668",
+   "datum": "2027-01-20",
+   "zeit": "08:00",
+   "zeitart": "",
+   "titel": "PPI m/m",
+   "weitere": [],
+   "ff": [],
+   "land": "Deutschland",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/germany/ppi-mm",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/germany/ppi-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-322557",
+   "datum": "2027-01-20",
+   "zeit": "14:30",
+   "zeitart": "",
+   "titel": "Baubeginne",
+   "weitere": [
+    "Baugenehmigungen",
+    "Baubeginne m/m"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/housing-starts",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/housing-starts"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-314172",
+   "datum": "2027-01-20",
+   "zeit": "19:00",
+   "zeitart": "",
+   "titel": "Auktion für 20-Jahres-Anleihen",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/20-year-bond-auction",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/20-year-bond-auction"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-330862",
+   "datum": "2027-01-21",
+   "zeit": "13:30",
+   "zeitart": "",
+   "titel": "ECB, Geldpolitische Sitzung",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-monetary-policy-meeting-accounts",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-monetary-policy-meeting-accounts"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-330288",
+   "datum": "2027-01-21",
+   "zeit": "14:30",
+   "zeitart": "",
+   "titel": "Philadelphia Fed Index der Unternehmer",
+   "weitere": [
+    "Philadelphia Fed, Beschäftigung"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/philadelphia-fed-manufacturing-index",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/philadelphia-fed-manufacturing-index"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332707",
+   "datum": "2027-01-21",
+   "zeit": "16:00",
+   "zeitart": "",
+   "titel": "CB wirtschaftlicher Frühindikator m/m",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/leading-economic-index",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/leading-economic-index"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-328611",
+   "datum": "2027-01-21",
+   "zeit": "18:00",
+   "zeitart": "",
+   "titel": "EIA Rohöl, Änderung der Speichermenge",
+   "weitere": [
+    "EIA Rohöl, Änderung der Speichermengen in Cushing, Oklahoma"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "USOIL"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/eia-crude-oil-stocks-change",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/eia-crude-oil-stocks-change"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-314169",
+   "datum": "2027-01-21",
+   "zeit": "19:00",
+   "zeitart": "",
+   "titel": "10-jährige TIPS Auktion",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/10-year-tips-auction",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/10-year-tips-auction"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-314664",
+   "datum": "2027-01-22",
+   "zeit": "16:00",
+   "zeitart": "",
+   "titel": "Michigan, Konsumklima",
+   "weitere": [
+    "Michigan, Konsumentenerwartungen",
+    "Michigan, Inflationserwartungen",
+    "Michigan, 5-jährige Inflationserwartungen"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/michigan-consumer-sentiment",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/michigan-consumer-sentiment"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332846",
+   "datum": "2027-01-22",
+   "zeit": "19:00",
+   "zeitart": "",
+   "titel": "Baker Hughes Ölplattformzählung",
+   "weitere": [
+    "Baker Hughes US, Gesamtzahl der Ölförderanlagen"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "USOIL"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/baker-hughes-us-oil-rig-count",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/baker-hughes-us-oil-rig-count"
+    }
+   ],
+   "kalender": true
   }
  ],
  "ff_naechste": {
-  "stand": "2026-12-02T07:46:08+01:00",
-  "meldungen": [
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-09",
-    "zeit": "20:00",
-    "modus": "",
-    "land": "USA",
-    "titel": "Federal Funds Rate",
-    "wichtig": "hoch",
-    "url": "https://www.forexfactory.com/calendar/1-us-federal-funds-rate",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "USOIL",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-09-2000-146501",
-    "n": 1008
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-09",
-    "zeit": "20:00",
-    "modus": "",
-    "land": "USA",
-    "titel": "FOMC Economic Projections",
-    "wichtig": "hoch",
-    "url": "https://www.forexfactory.com/calendar/527-us-fomc-economic-projections",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-09-2000-146513",
-    "n": 1009
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-09",
-    "zeit": "20:00",
-    "modus": "",
-    "land": "USA",
-    "titel": "FOMC Statement",
-    "wichtig": "hoch",
-    "url": "https://www.forexfactory.com/calendar/4-us-fomc-statement",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "USOIL",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-09-2000-146509",
-    "n": 1010
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-09",
-    "zeit": "20:30",
-    "modus": "",
-    "land": "USA",
-    "titel": "FOMC Press Conference",
-    "wichtig": "hoch",
-    "url": "https://www.forexfactory.com/calendar/512-us-fomc-press-conference",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "USOIL",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-09-2030-146521",
-    "n": 1011
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-10",
-    "zeit": "14:30",
-    "modus": "",
-    "land": "USA",
-    "titel": "Core CPI m/m",
-    "wichtig": "hoch",
-    "url": "https://www.forexfactory.com/calendar/79-us-core-cpi-mm",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-10-1430-148370",
-    "n": 1008
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-10",
-    "zeit": "14:30",
-    "modus": "",
-    "land": "USA",
-    "titel": "Core CPI y/y",
-    "wichtig": "hoch",
-    "url": "https://www.forexfactory.com/calendar/933-us-core-cpi-yy",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-10-1430-153059",
-    "n": 1009
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-10",
-    "zeit": "14:30",
-    "modus": "",
-    "land": "USA",
-    "titel": "CPI m/m",
-    "wichtig": "hoch",
-    "url": "https://www.forexfactory.com/calendar/78-us-cpi-mm",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-10-1430-148341",
-    "n": 1010
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-10",
-    "zeit": "14:30",
-    "modus": "",
-    "land": "USA",
-    "titel": "CPI y/y",
-    "wichtig": "hoch",
-    "url": "https://www.forexfactory.com/calendar/884-us-cpi-yy",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-10-1430-148355",
-    "n": 1011
-   },
-   {
-    "quelle": "ForexFactory",
-    "datum": "2026-12-10",
-    "zeit": "14:30",
-    "modus": "",
-    "land": "USA",
-    "titel": "Unemployment Claims",
-    "wichtig": "mittel",
-    "url": "https://www.forexfactory.com/calendar/11-us-unemployment-claims",
-    "maerkte": [
-     "GOLD",
-     "SILBER",
-     "BTC",
-     "HYPE",
-     "NASDAQ",
-     "SP500",
-     "DOW"
-    ],
-    "id": "ff-2026-12-10-1430-147027",
-    "n": 1012
-   }
-  ]
+  "stand": "",
+  "meldungen": []
  }
 }
