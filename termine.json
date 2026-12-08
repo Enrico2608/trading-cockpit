@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T06:50:21+01:00",
+ "stand": "2026-12-08T06:35:01+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -2510,6 +2510,30 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/germany/retail-sales-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-333127",
+   "datum": "2027-01-07",
+   "zeit": "09:30",
+   "zeitart": "",
+   "titel": "S&P Global PMI des Baugewerbes",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-construction-pmi",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-construction-pmi"
     }
    ],
    "kalender": true
