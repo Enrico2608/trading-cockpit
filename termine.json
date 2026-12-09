@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T16:39:32+01:00",
+ "stand": "2026-12-09T07:16:11+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -423,30 +423,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/eia-crude-oil-stocks-change"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-332733",
-   "datum": "2026-12-09",
-   "zeit": "18:00",
-   "zeitart": "",
-   "titel": "Vorstandsmitglied Mauderer der BBk spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "Deutschland",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/germany/bbk-vice-president-mauderer-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/germany/bbk-vice-president-mauderer-speech"
     }
    ],
    "kalender": true
