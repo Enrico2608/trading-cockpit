@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T07:15:47+01:00",
+ "stand": "2026-12-11T09:34:29+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -1120,6 +1120,30 @@
    "kalender": true
   },
   {
+   "id": "td-333563",
+   "datum": "2026-12-16",
+   "zeit": null,
+   "zeitart": "ganztägig",
+   "titel": "EU Gipfeltreffen",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/eu-leaders-summit",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/eu-leaders-summit"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-327838",
    "datum": "2026-12-16",
    "zeit": "09:30",
@@ -1348,30 +1372,6 @@
    "kalender": true
   },
   {
-   "id": "td-325109",
-   "datum": "2026-12-17",
-   "zeit": null,
-   "zeitart": "ganztägig",
-   "titel": "EU Gipfeltreffen",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/eu-leaders-summit",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/eu-leaders-summit"
-    }
-   ],
-   "kalender": true
-  },
-  {
    "id": "td-312996",
    "datum": "2026-12-17",
    "zeit": "10:30",
@@ -1540,30 +1540,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/pending-home-sales-mm"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-325110",
-   "datum": "2026-12-18",
-   "zeit": null,
-   "zeitart": "ganztägig",
-   "titel": "EU Gipfeltreffen",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/eu-leaders-summit",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/eu-leaders-summit"
     }
    ],
    "kalender": true
