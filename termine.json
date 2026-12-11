@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T07:16:11+01:00",
+ "stand": "2026-12-11T07:15:47+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -1001,6 +1001,35 @@
    "kalender": true
   },
   {
+   "id": "td-333440",
+   "datum": "2026-12-15",
+   "zeit": "13:00",
+   "zeitart": "",
+   "titel": "Fed Governor Bowman spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-277446",
    "datum": "2026-12-15",
    "zeit": "14:30",
@@ -1028,6 +1057,35 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/producer-price-index-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-333441",
+   "datum": "2026-12-15",
+   "zeit": "16:00",
+   "zeitart": "",
+   "titel": "Fed Governor Bowman spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech"
     }
    ],
    "kalender": true
@@ -1168,6 +1226,35 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/retail-sales-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-333442",
+   "datum": "2026-12-16",
+   "zeit": "15:00",
+   "zeitart": "",
+   "titel": "Fed Governor Bowman spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech"
     }
    ],
    "kalender": true
