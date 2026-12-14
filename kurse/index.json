@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T07:23:44+00:00",
+ "stand": "2026-12-14T07:33:10+00:00",
  "quelle_url": {
   "Dukascopy": "https://www.dukascopy.com/swiss/english/marketwatch/historical/",
   "Coinbase": "https://www.coinbase.com/"
@@ -133,7 +133,7 @@
    "quelle": "Dukascopy Nasdaq 100 (CFD, Bid)",
    "nk": 1,
    "von": 1420156800,
-   "bis": 1797022800,
+   "bis": 1797202800,
    "dateien": [
     "2015",
     "2016",
