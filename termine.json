@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T07:42:09+01:00",
+ "stand": "2026-12-16T03:37:08+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -718,6 +718,30 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/pending-home-sales-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334546",
+   "datum": "2026-12-17",
+   "zeit": "16:15",
+   "zeitart": "",
+   "titel": "EZB Präsident Lagarde spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
     }
    ],
    "kalender": true
