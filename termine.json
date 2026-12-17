@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T19:01:45+01:00",
+ "stand": "2026-12-17T23:26:53+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -868,6 +868,35 @@
     {
      "text": "ForexFactory",
      "url": "https://www.forexfactory.com/calendar/54-us-revised-uom-consumer-sentiment"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334774",
+   "datum": "2026-12-18",
+   "zeit": "17:00",
+   "zeitart": "",
+   "titel": "Fed Governor Bowman spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech"
     }
    ],
    "kalender": true
