@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T00:14:18+01:00",
+ "stand": "2026-12-17T19:01:45+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -2427,7 +2427,8 @@
     "Kern-Einzelhandelsumsatz (ohne Autos) m/m",
     "Einzelhandel Kontrollgruppe m/m",
     "Import Preisindex m/m",
-    "Export Preisindex m/m"
+    "Export Preisindex m/m",
+    "NY Empire-State-Index des verarbeitenden Gewerbes"
    ],
    "ff": [],
    "land": "USA",
