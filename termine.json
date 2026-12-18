@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T11:46:07+01:00",
+ "stand": "2026-12-18T18:52:23+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -11,7 +11,7 @@
  "bis": "2027-01-31",
  "termine": [
   {
-   "id": "td-334955",
+   "id": "td-335666",
    "datum": "2026-12-14",
    "zeit": "11:00",
    "zeitart": "",
@@ -40,7 +40,7 @@
    "kalender": true
   },
   {
-   "id": "td-335260",
+   "id": "td-335726",
    "datum": "2026-12-14",
    "zeit": "12:00",
    "zeitart": "",
@@ -1222,7 +1222,7 @@
    "kalender": true
   },
   {
-   "id": "td-334960",
+   "id": "td-335667",
    "datum": "2026-12-21",
    "zeit": "11:00",
    "zeitart": "",
@@ -1251,7 +1251,7 @@
    "kalender": true
   },
   {
-   "id": "td-335265",
+   "id": "td-335727",
    "datum": "2026-12-21",
    "zeit": "12:00",
    "zeitart": "",
@@ -1279,6 +1279,30 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335529",
+   "datum": "2026-12-21",
+   "zeit": "12:30",
+   "zeitart": "",
+   "titel": "ECB Vorstandsmitglied Lane spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-executive-board-member-lane-speech"
     }
    ],
    "kalender": true
@@ -1716,7 +1740,7 @@
    "kalender": true
   },
   {
-   "id": "td-334964",
+   "id": "td-335668",
    "datum": "2026-12-28",
    "zeit": "11:00",
    "zeitart": "",
@@ -1745,7 +1769,7 @@
    "kalender": true
   },
   {
-   "id": "td-335269",
+   "id": "td-335728",
    "datum": "2026-12-28",
    "zeit": "12:00",
    "zeitart": "",
@@ -2352,7 +2376,7 @@
    "kalender": true
   },
   {
-   "id": "td-334968",
+   "id": "td-335669",
    "datum": "2027-01-04",
    "zeit": "11:00",
    "zeitart": "",
@@ -2381,7 +2405,7 @@
    "kalender": true
   },
   {
-   "id": "td-335273",
+   "id": "td-335729",
    "datum": "2027-01-04",
    "zeit": "12:00",
    "zeitart": "",
@@ -3139,7 +3163,7 @@
    "kalender": true
   },
   {
-   "id": "td-334973",
+   "id": "td-335670",
    "datum": "2027-01-11",
    "zeit": "11:00",
    "zeitart": "",
@@ -3168,7 +3192,7 @@
    "kalender": true
   },
   {
-   "id": "td-335278",
+   "id": "td-335730",
    "datum": "2027-01-11",
    "zeit": "12:00",
    "zeitart": "",
@@ -3863,7 +3887,7 @@
    "kalender": true
   },
   {
-   "id": "td-334978",
+   "id": "td-335671",
    "datum": "2027-01-18",
    "zeit": "11:00",
    "zeitart": "",
@@ -3999,7 +4023,7 @@
    "kalender": true
   },
   {
-   "id": "td-335283",
+   "id": "td-335731",
    "datum": "2027-01-19",
    "zeit": "12:00",
    "zeitart": "",
@@ -4584,7 +4608,7 @@
    "kalender": true
   },
   {
-   "id": "td-334983",
+   "id": "td-335672",
    "datum": "2027-01-25",
    "zeit": "11:00",
    "zeitart": "",
@@ -4613,7 +4637,7 @@
    "kalender": true
   },
   {
-   "id": "td-335287",
+   "id": "td-335732",
    "datum": "2027-01-25",
    "zeit": "12:00",
    "zeitart": "",
