@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T23:26:53+01:00",
+ "stand": "2026-12-18T11:46:07+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -11,12 +11,80 @@
  "bis": "2027-01-31",
  "termine": [
   {
+   "id": "td-334955",
+   "datum": "2026-12-14",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335260",
+   "datum": "2026-12-14",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-327637",
    "datum": "2026-12-15",
    "zeit": "11:00",
    "zeitart": "",
    "titel": "Industrieproduktion m/m",
-   "weitere": [],
+   "weitere": [
+    "Euribor (1 Woche)",
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
    "ff": [],
    "land": "Eurozone",
    "maerkte": [
@@ -80,6 +148,39 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/germany/zew-economic-sentiment-indicator"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335261",
+   "datum": "2026-12-15",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -313,7 +414,12 @@
    "zeitart": "",
    "titel": "Handelsbilanz",
    "weitere": [
-    "Handelsbilanz n.s.a."
+    "Handelsbilanz n.s.a.",
+    "Euribor (1 Woche)",
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
    ],
    "ff": [],
    "land": "Eurozone",
@@ -328,6 +434,39 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/trade-balance"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335262",
+   "datum": "2026-12-16",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -531,7 +670,12 @@
     "CPI m/m",
     "Kern CPI y/y",
     "Lohnkosten y/y",
-    "Kern VPI"
+    "Kern VPI",
+    "Euribor (1 Woche)",
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
    ],
    "ff": [],
    "land": "Eurozone",
@@ -546,6 +690,39 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-index-yy"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335263",
+   "datum": "2026-12-17",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -622,12 +799,14 @@
    "zeitart": "",
    "titel": "Philadelphia Fed Index der Unternehmer",
    "weitere": [
+    "Erstanträge auf Arbeitslosenhilfe",
     "Baubeginne",
     "Baugenehmigungen",
     "Baubeginne m/m",
     "Import Preisindex m/m",
     "Export Preisindex m/m",
-    "Philadelphia Fed, Beschäftigung"
+    "Philadelphia Fed, Beschäftigung",
+    "Folgeanträge auf Arbeitslosenhilfe"
    ],
    "ff": [
     {
@@ -768,6 +947,68 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/germany/ppi-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334959",
+   "datum": "2026-12-18",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335264",
+   "datum": "2026-12-18",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -981,6 +1222,130 @@
    "kalender": true
   },
   {
+   "id": "td-334960",
+   "datum": "2026-12-21",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335265",
+   "datum": "2026-12-21",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334961",
+   "datum": "2026-12-22",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335266",
+   "datum": "2026-12-22",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-312899",
    "datum": "2026-12-22",
    "zeit": "14:15",
@@ -1063,6 +1428,68 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/5-year-tips-auction"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334962",
+   "datum": "2026-12-23",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335267",
+   "datum": "2026-12-23",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -1196,6 +1623,161 @@
    "kalender": true
   },
   {
+   "id": "td-334963",
+   "datum": "2026-12-24",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335268",
+   "datum": "2026-12-24",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334830",
+   "datum": "2026-12-24",
+   "zeit": "14:30",
+   "zeitart": "",
+   "titel": "Erstanträge auf Arbeitslosenhilfe",
+   "weitere": [
+    "Folgeanträge auf Arbeitslosenhilfe"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/initial-jobless-claims",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/initial-jobless-claims"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334964",
+   "datum": "2026-12-28",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335269",
+   "datum": "2026-12-28",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-270394",
    "datum": "2026-12-28",
    "zeit": "14:30",
@@ -1313,6 +1895,68 @@
    "kalender": true
   },
   {
+   "id": "td-334965",
+   "datum": "2026-12-29",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335270",
+   "datum": "2026-12-29",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-325365",
    "datum": "2026-12-29",
    "zeit": "15:00",
@@ -1392,6 +2036,68 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-households-loans-yy"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334966",
+   "datum": "2026-12-30",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335271",
+   "datum": "2026-12-30",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -1505,6 +2211,99 @@
    "kalender": true
   },
   {
+   "id": "td-334967",
+   "datum": "2026-12-31",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335272",
+   "datum": "2026-12-31",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334831",
+   "datum": "2026-12-31",
+   "zeit": "14:30",
+   "zeitart": "",
+   "titel": "Erstanträge auf Arbeitslosenhilfe",
+   "weitere": [
+    "Folgeanträge auf Arbeitslosenhilfe"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/initial-jobless-claims",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/initial-jobless-claims"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-332852",
    "datum": "2027-01-04",
    "zeit": "09:55",
@@ -1548,6 +2347,68 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-manufacturing-pmi"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334968",
+   "datum": "2027-01-04",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335273",
+   "datum": "2027-01-04",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -1633,6 +2494,68 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/germany/unemployment-change"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334969",
+   "datum": "2027-01-05",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335274",
+   "datum": "2027-01-05",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -1751,7 +2674,12 @@
    "weitere": [
     "CPI m/m",
     "Kern CPI y/y",
-    "Kern VPI"
+    "Kern VPI",
+    "Euribor (1 Woche)",
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
    ],
    "ff": [],
    "land": "Eurozone",
@@ -1766,6 +2694,39 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-index-yy"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335275",
+   "datum": "2027-01-06",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -1882,7 +2843,12 @@
    "titel": "Verbraucherpreiserwartung",
    "weitere": [
     "Arbeitslosenrate",
-    "Indikator der wirtschaftlichen Einschätzung"
+    "Indikator der wirtschaftlichen Einschätzung",
+    "Euribor (1 Woche)",
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
    ],
    "ff": [],
    "land": "Eurozone",
@@ -1897,6 +2863,39 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-expectations"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335276",
+   "datum": "2027-01-07",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -1956,6 +2955,68 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/germany/trade-balance"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334972",
+   "datum": "2027-01-08",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335277",
+   "datum": "2027-01-08",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -2078,6 +3139,68 @@
    "kalender": true
   },
   {
+   "id": "td-334973",
+   "datum": "2027-01-11",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335278",
+   "datum": "2027-01-11",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-314154",
    "datum": "2027-01-11",
    "zeit": "19:00",
@@ -2102,6 +3225,68 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/3-year-note-auction"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334974",
+   "datum": "2027-01-12",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335279",
+   "datum": "2027-01-12",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -2193,6 +3378,68 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/10-year-note-auction"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334975",
+   "datum": "2027-01-13",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335280",
+   "datum": "2027-01-13",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -2345,7 +3592,13 @@
    "zeit": "11:00",
    "zeitart": "",
    "titel": "Industrieproduktion m/m",
-   "weitere": [],
+   "weitere": [
+    "Euribor (1 Woche)",
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
    "ff": [],
    "land": "Eurozone",
    "maerkte": [
@@ -2359,6 +3612,39 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/industrial-production-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335281",
+   "datum": "2027-01-14",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -2427,7 +3713,12 @@
    "zeitart": "",
    "titel": "Handelsbilanz",
    "weitere": [
-    "Handelsbilanz n.s.a."
+    "Handelsbilanz n.s.a.",
+    "Euribor (1 Woche)",
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
    ],
    "ff": [],
    "land": "Eurozone",
@@ -2442,6 +3733,39 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/trade-balance"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335282",
+   "datum": "2027-01-15",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -2539,6 +3863,35 @@
    "kalender": true
   },
   {
+   "id": "td-334978",
+   "datum": "2027-01-18",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-327317",
    "datum": "2027-01-19",
    "zeit": null,
@@ -2558,6 +3911,39 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/eurogroup-meeting"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334848",
+   "datum": "2027-01-19",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "CPI y/y",
+   "weitere": [
+    "CPI m/m",
+    "Kern CPI y/y",
+    "Kern VPI",
+    "Euribor (1 Woche)",
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-index-yy",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-index-yy"
     }
    ],
    "kalender": true
@@ -2608,6 +3994,39 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/germany/zew-economic-sentiment-indicator"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335283",
+   "datum": "2027-01-19",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -2695,6 +4114,68 @@
    "kalender": true
   },
   {
+   "id": "td-334980",
+   "datum": "2027-01-20",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335284",
+   "datum": "2027-01-20",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-322557",
    "datum": "2027-01-20",
    "zeit": "14:30",
@@ -2751,6 +4232,68 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/20-year-bond-auction"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334981",
+   "datum": "2027-01-21",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335285",
+   "datum": "2027-01-21",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -2894,6 +4437,68 @@
    "kalender": true
   },
   {
+   "id": "td-334982",
+   "datum": "2027-01-22",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335286",
+   "datum": "2027-01-22",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-314664",
    "datum": "2027-01-22",
    "zeit": "16:00",
@@ -2979,6 +4584,68 @@
    "kalender": true
   },
   {
+   "id": "td-334983",
+   "datum": "2027-01-25",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335287",
+   "datum": "2027-01-25",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-314151",
    "datum": "2027-01-25",
    "zeit": "19:00",
@@ -3003,6 +4670,68 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/2-year-note-auction"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334984",
+   "datum": "2027-01-26",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335288",
+   "datum": "2027-01-26",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -3092,6 +4821,68 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/5-year-note-auction"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334985",
+   "datum": "2027-01-27",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335289",
+   "datum": "2027-01-27",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -3279,7 +5070,12 @@
    "zeitart": "",
    "titel": "Verbraucherpreiserwartung",
    "weitere": [
-    "Indikator der wirtschaftlichen Einschätzung"
+    "Indikator der wirtschaftlichen Einschätzung",
+    "Euribor (1 Woche)",
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
    ],
    "ff": [],
    "land": "Eurozone",
@@ -3294,6 +5090,39 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-expectations"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335290",
+   "datum": "2027-01-28",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
@@ -3400,6 +5229,68 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-households-loans-yy"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334987",
+   "datum": "2027-01-29",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335291",
+   "datum": "2027-01-29",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
     }
    ],
    "kalender": true
