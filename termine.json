@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T18:52:23+01:00",
+ "stand": "2026-12-20T20:35:32+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -224,16 +224,7 @@
     "Kern PPI m/m",
     "NY Empire-State-Index des verarbeitenden Gewerbes"
    ],
-   "ff": [
-    {
-     "titel": "Core PPI m/m",
-     "wichtig": "hoch"
-    },
-    {
-     "titel": "PPI m/m",
-     "wichtig": "hoch"
-    }
-   ],
+   "ff": [],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -251,10 +242,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/producer-price-index-mm"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/87-us-core-ppi-mm"
     }
    ],
    "kalender": true
@@ -350,16 +337,7 @@
    "weitere": [
     "S&P Global PMI der Dienstleister"
    ],
-   "ff": [
-    {
-     "titel": "German Flash Manufacturing PMI",
-     "wichtig": "mittel"
-    },
-    {
-     "titel": "German Flash Services PMI",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "Deutschland",
    "maerkte": [
     "GOLD",
@@ -372,10 +350,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/germany/markit-manufacturing-pmi"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/266-ge-flash-manufacturing-pmi"
     }
    ],
    "kalender": true
@@ -481,16 +455,7 @@
     "Kern-Einzelhandelsumsatz (ohne Autos) m/m",
     "Einzelhandel Kontrollgruppe m/m"
    ],
-   "ff": [
-    {
-     "titel": "Core Retail Sales m/m",
-     "wichtig": "hoch"
-    },
-    {
-     "titel": "Retail Sales m/m",
-     "wichtig": "hoch"
-    }
-   ],
+   "ff": [],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -508,10 +473,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/retail-sales-mm"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/112-us-core-retail-sales-mm"
     }
    ],
    "kalender": true
@@ -728,30 +689,6 @@
    "kalender": true
   },
   {
-   "id": "ff-2026-12-17-1215-369",
-   "datum": "2026-12-17",
-   "zeit": "12:15",
-   "zeitart": "",
-   "titel": "EU Economic Summit",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "ForexFactory",
-   "url": "https://www.forexfactory.com/calendar/369-ez-eu-economic-summit",
-   "links": [
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/369-ez-eu-economic-summit"
-    }
-   ],
-   "kalender": true
-  },
-  {
    "id": "td-204754",
    "datum": "2026-12-17",
    "zeit": "14:15",
@@ -762,16 +699,7 @@
     "EZB Entscheid zur Spitzenrefinanzierungsfazilität",
     "EZB, Geldpolitische Stellungnahme"
    ],
-   "ff": [
-    {
-     "titel": "Main Refinancing Rate",
-     "wichtig": "hoch"
-    },
-    {
-     "titel": "Monetary Policy Statement",
-     "wichtig": "hoch"
-    }
-   ],
+   "ff": [],
    "land": "Eurozone",
    "maerkte": [
     "GOLD",
@@ -784,10 +712,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-deposit-rate-decision"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/12-ez-main-refinancing-rate"
     }
    ],
    "kalender": true
@@ -808,12 +732,7 @@
     "Philadelphia Fed, Beschäftigung",
     "Folgeanträge auf Arbeitslosenhilfe"
    ],
-   "ff": [
-    {
-     "titel": "Philly Fed Manufacturing Index",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -831,10 +750,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/philadelphia-fed-manufacturing-index"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/325-us-philly-fed-manufacturing-index"
     }
    ],
    "kalender": true
@@ -846,12 +761,7 @@
    "zeitart": "",
    "titel": "ECB, Geldpolitische Pressekonferenz",
    "weitere": [],
-   "ff": [
-    {
-     "titel": "ECB Press Conference",
-     "wichtig": "hoch"
-    }
-   ],
+   "ff": [],
    "land": "Eurozone",
    "maerkte": [
     "GOLD",
@@ -864,10 +774,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-monetary-policy-press-conference"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/7-ez-ecb-press-conference"
     }
    ],
    "kalender": true
@@ -1014,30 +920,6 @@
    "kalender": true
   },
   {
-   "id": "ff-2026-12-18-1215-369",
-   "datum": "2026-12-18",
-   "zeit": "12:15",
-   "zeitart": "",
-   "titel": "EU Economic Summit",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "ForexFactory",
-   "url": "https://www.forexfactory.com/calendar/369-ez-eu-economic-summit",
-   "links": [
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/369-ez-eu-economic-summit"
-    }
-   ],
-   "kalender": true
-  },
-  {
    "id": "td-287175",
    "datum": "2026-12-18",
    "zeit": "14:30",
@@ -1078,16 +960,7 @@
     "Michigan, Inflationserwartungen",
     "Michigan, 5-jährige Inflationserwartungen"
    ],
-   "ff": [
-    {
-     "titel": "Revised UoM Consumer Sentiment",
-     "wichtig": "mittel"
-    },
-    {
-     "titel": "Revised UoM Inflation Expectations",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -1105,10 +978,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/leading-economic-index"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/54-us-revised-uom-consumer-sentiment"
     }
    ],
    "kalender": true
@@ -1405,7 +1274,12 @@
    "zeitart": "",
    "titel": "CB Verbrauchervertrauensindex",
    "weitere": [],
-   "ff": [],
+   "ff": [
+    {
+     "titel": "CB Consumer Confidence",
+     "wichtig": "mittel"
+    }
+   ],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -1423,6 +1297,10 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/consumer-confidence-index"
+    },
+    {
+     "text": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar/208-us-cb-consumer-confidence"
     }
    ],
    "kalender": true
@@ -1535,7 +1413,20 @@
     "Reale PCE q/q",
     "Kern, Auftragseingänge langlebiger Güter m/m"
    ],
-   "ff": [],
+   "ff": [
+    {
+     "titel": "Core PCE Price Index m/m",
+     "wichtig": "hoch"
+    },
+    {
+     "titel": "Final GDP q/q",
+     "wichtig": "hoch"
+    },
+    {
+     "titel": "Final GDP Price Index q/q",
+     "wichtig": "mittel"
+    }
+   ],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -1553,6 +1444,10 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/core-pce-price-index-mm"
+    },
+    {
+     "text": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm"
     }
    ],
    "kalender": true
