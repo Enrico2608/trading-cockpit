@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T20:35:32+01:00",
+ "stand": "2026-12-21T13:17:36+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -7,1089 +7,9 @@
  },
  "hinweis": "Wichtige Termine (hoch und mittel) aus den Wirtschaftskalendern von Tradays und ForexFactory für USA, Eurozone und Deutschland, Uhrzeiten in deutscher Zeit, mit den betroffenen Märkten. ForexFactory: laufende und nächste Woche. Wird werktags alle 2 Stunden automatisch aktualisiert.",
  "ff_wochen": 1,
- "von": "2026-12-14",
- "bis": "2027-01-31",
+ "von": "2026-12-21",
+ "bis": "2027-02-07",
  "termine": [
-  {
-   "id": "td-335666",
-   "datum": "2026-12-14",
-   "zeit": "11:00",
-   "zeitart": "",
-   "titel": "Euribor (1 Woche)",
-   "weitere": [
-    "Euribor (1 Monat)",
-    "Euribor (3 Monate)",
-    "Euribor (6 Monate)",
-    "Euribor (12 Monate)"
-   ],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-335726",
-   "datum": "2026-12-14",
-   "zeit": "12:00",
-   "zeitart": "",
-   "titel": "CME-Term SOFR 1 Monat",
-   "weitere": [
-    "CME-Term SOFR 3 Monate",
-    "CME-Term SOFR 6 Monate",
-    "CME-Term SOFR 12 Monate"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-327637",
-   "datum": "2026-12-15",
-   "zeit": "11:00",
-   "zeitart": "",
-   "titel": "Industrieproduktion m/m",
-   "weitere": [
-    "Euribor (1 Woche)",
-    "Euribor (1 Monat)",
-    "Euribor (3 Monate)",
-    "Euribor (6 Monate)",
-    "Euribor (12 Monate)"
-   ],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/industrial-production-mm",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/industrial-production-mm"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-316484",
-   "datum": "2026-12-15",
-   "zeit": "11:05",
-   "zeitart": "",
-   "titel": "ZEW Konjunkturerwartungen",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/zew-indicator-of-economic-sentiment",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/zew-indicator-of-economic-sentiment"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-316476",
-   "datum": "2026-12-15",
-   "zeit": "11:05",
-   "zeitart": "",
-   "titel": "ZEW Konjunkturerwartungen",
-   "weitere": [
-    "ZEW Konjunktursituation"
-   ],
-   "ff": [],
-   "land": "Deutschland",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/germany/zew-economic-sentiment-indicator",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/germany/zew-economic-sentiment-indicator"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-335261",
-   "datum": "2026-12-15",
-   "zeit": "12:00",
-   "zeitart": "",
-   "titel": "CME-Term SOFR 1 Monat",
-   "weitere": [
-    "CME-Term SOFR 3 Monate",
-    "CME-Term SOFR 6 Monate",
-    "CME-Term SOFR 12 Monate"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-333440",
-   "datum": "2026-12-15",
-   "zeit": "13:00",
-   "zeitart": "",
-   "titel": "Fed Governor Bowman spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-277446",
-   "datum": "2026-12-15",
-   "zeit": "14:30",
-   "zeitart": "",
-   "titel": "PPI m/m",
-   "weitere": [
-    "Kern PPI m/m",
-    "NY Empire-State-Index des verarbeitenden Gewerbes"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/producer-price-index-mm",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/producer-price-index-mm"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-333441",
-   "datum": "2026-12-15",
-   "zeit": "16:00",
-   "zeitart": "",
-   "titel": "Fed Governor Bowman spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-276712",
-   "datum": "2026-12-15",
-   "zeit": "22:00",
-   "zeitart": "",
-   "titel": "TIC Langfristige Nettotransaktionen",
-   "weitere": [],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/tic-net-long-term-transactions",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/tic-net-long-term-transactions"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-333563",
-   "datum": "2026-12-16",
-   "zeit": null,
-   "zeitart": "ganztägig",
-   "titel": "EU Gipfeltreffen",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/eu-leaders-summit",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/eu-leaders-summit"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-327838",
-   "datum": "2026-12-16",
-   "zeit": "09:30",
-   "zeitart": "",
-   "titel": "S&P Global PMI der Hersteller",
-   "weitere": [
-    "S&P Global PMI der Dienstleister"
-   ],
-   "ff": [],
-   "land": "Deutschland",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/germany/markit-manufacturing-pmi",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/germany/markit-manufacturing-pmi"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-327847",
-   "datum": "2026-12-16",
-   "zeit": "10:00",
-   "zeitart": "",
-   "titel": "S&P Global PMI der Hersteller",
-   "weitere": [
-    "S&P Global PMI der Dienstleister",
-    "S&P Global zusammengesetzter Einkaufsmanagerindex (PMI)"
-   ],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-manufacturing-pmi",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-manufacturing-pmi"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-327646",
-   "datum": "2026-12-16",
-   "zeit": "11:00",
-   "zeitart": "",
-   "titel": "Handelsbilanz",
-   "weitere": [
-    "Handelsbilanz n.s.a.",
-    "Euribor (1 Woche)",
-    "Euribor (1 Monat)",
-    "Euribor (3 Monate)",
-    "Euribor (6 Monate)",
-    "Euribor (12 Monate)"
-   ],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/trade-balance",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/trade-balance"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-335262",
-   "datum": "2026-12-16",
-   "zeit": "12:00",
-   "zeitart": "",
-   "titel": "CME-Term SOFR 1 Monat",
-   "weitere": [
-    "CME-Term SOFR 3 Monate",
-    "CME-Term SOFR 6 Monate",
-    "CME-Term SOFR 12 Monate"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-270286",
-   "datum": "2026-12-16",
-   "zeit": "14:30",
-   "zeitart": "",
-   "titel": "Einzelhandelsumsatz m/m",
-   "weitere": [
-    "Kern-Einzelhandelsumsatz (ohne Autos) m/m",
-    "Einzelhandel Kontrollgruppe m/m"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/retail-sales-mm",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/retail-sales-mm"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-333442",
-   "datum": "2026-12-16",
-   "zeit": "15:00",
-   "zeitart": "",
-   "titel": "Fed Governor Bowman spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-280471",
-   "datum": "2026-12-16",
-   "zeit": "15:15",
-   "zeitart": "",
-   "titel": "Fed, Industrieproduktion m/m",
-   "weitere": [
-    "Fed Industrieproduktion y/y"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/industrial-production-mm",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/industrial-production-mm"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-270250",
-   "datum": "2026-12-16",
-   "zeit": "16:00",
-   "zeitart": "",
-   "titel": "Lagerbestände der Hersteller, Einzel- und Großhändler m/m",
-   "weitere": [
-    "Lagerbestände der Einzelhändler m/m",
-    "Lagerbestände der Einzelhändler exkl. Autos m/m"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/business-inventories-mm",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/business-inventories-mm"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-323638",
-   "datum": "2026-12-16",
-   "zeit": "16:30",
-   "zeitart": "",
-   "titel": "EIA Rohöl, Änderung der Speichermenge",
-   "weitere": [
-    "EIA Rohöl, Änderung der Speichermengen in Cushing, Oklahoma"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "USOIL"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/eia-crude-oil-stocks-change",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/eia-crude-oil-stocks-change"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-312996",
-   "datum": "2026-12-17",
-   "zeit": "10:30",
-   "zeitart": "",
-   "titel": "Ifo Konjunkturperspektiven",
-   "weitere": [
-    "Ifo aktuelles Geschäftsklima",
-    "Ifo Geschäftsklima"
-   ],
-   "ff": [],
-   "land": "Deutschland",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/germany/ifo-business-expectations",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/germany/ifo-business-expectations"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-327643",
-   "datum": "2026-12-17",
-   "zeit": "11:00",
-   "zeitart": "",
-   "titel": "CPI y/y",
-   "weitere": [
-    "CPI m/m",
-    "Kern CPI y/y",
-    "Lohnkosten y/y",
-    "Kern VPI",
-    "Euribor (1 Woche)",
-    "Euribor (1 Monat)",
-    "Euribor (3 Monate)",
-    "Euribor (6 Monate)",
-    "Euribor (12 Monate)"
-   ],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-index-yy",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/consumer-price-index-yy"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-335263",
-   "datum": "2026-12-17",
-   "zeit": "12:00",
-   "zeitart": "",
-   "titel": "CME-Term SOFR 1 Monat",
-   "weitere": [
-    "CME-Term SOFR 3 Monate",
-    "CME-Term SOFR 6 Monate",
-    "CME-Term SOFR 12 Monate"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-204754",
-   "datum": "2026-12-17",
-   "zeit": "14:15",
-   "zeitart": "",
-   "titel": "ECB Einlagenzinsentscheid",
-   "weitere": [
-    "ECB Zinsentscheid",
-    "EZB Entscheid zur Spitzenrefinanzierungsfazilität",
-    "EZB, Geldpolitische Stellungnahme"
-   ],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-deposit-rate-decision",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-deposit-rate-decision"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-287218",
-   "datum": "2026-12-17",
-   "zeit": "14:30",
-   "zeitart": "",
-   "titel": "Philadelphia Fed Index der Unternehmer",
-   "weitere": [
-    "Erstanträge auf Arbeitslosenhilfe",
-    "Baubeginne",
-    "Baugenehmigungen",
-    "Baubeginne m/m",
-    "Import Preisindex m/m",
-    "Export Preisindex m/m",
-    "Philadelphia Fed, Beschäftigung",
-    "Folgeanträge auf Arbeitslosenhilfe"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/philadelphia-fed-manufacturing-index",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/philadelphia-fed-manufacturing-index"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-204738",
-   "datum": "2026-12-17",
-   "zeit": "14:45",
-   "zeitart": "",
-   "titel": "ECB, Geldpolitische Pressekonferenz",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-monetary-policy-press-conference",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-monetary-policy-press-conference"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-287311",
-   "datum": "2026-12-17",
-   "zeit": "16:00",
-   "zeitart": "",
-   "titel": "Schwebende Hausverkäufe m/m",
-   "weitere": [],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/pending-home-sales-mm",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/pending-home-sales-mm"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-334546",
-   "datum": "2026-12-17",
-   "zeit": "16:15",
-   "zeitart": "",
-   "titel": "EZB Präsident Lagarde spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "hoch",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-president-lagarde-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-319667",
-   "datum": "2026-12-18",
-   "zeit": "08:00",
-   "zeitart": "",
-   "titel": "PPI m/m",
-   "weitere": [
-    "GfK Konsumentenklima"
-   ],
-   "ff": [],
-   "land": "Deutschland",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/germany/ppi-mm",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/germany/ppi-mm"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-334959",
-   "datum": "2026-12-18",
-   "zeit": "11:00",
-   "zeitart": "",
-   "titel": "Euribor (1 Woche)",
-   "weitere": [
-    "Euribor (1 Monat)",
-    "Euribor (3 Monate)",
-    "Euribor (6 Monate)",
-    "Euribor (12 Monate)"
-   ],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-335264",
-   "datum": "2026-12-18",
-   "zeit": "12:00",
-   "zeitart": "",
-   "titel": "CME-Term SOFR 1 Monat",
-   "weitere": [
-    "CME-Term SOFR 3 Monate",
-    "CME-Term SOFR 6 Monate",
-    "CME-Term SOFR 12 Monate"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-287175",
-   "datum": "2026-12-18",
-   "zeit": "14:30",
-   "zeitart": "",
-   "titel": "Leistungsbilanz",
-   "weitere": [],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/current-account",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/current-account"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-284698",
-   "datum": "2026-12-18",
-   "zeit": "16:00",
-   "zeitart": "",
-   "titel": "CB wirtschaftlicher Frühindikator m/m",
-   "weitere": [
-    "Michigan, Konsumklima",
-    "Michigan, Konsumentenerwartungen",
-    "Michigan, Inflationserwartungen",
-    "Michigan, 5-jährige Inflationserwartungen"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/leading-economic-index",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/leading-economic-index"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-334774",
-   "datum": "2026-12-18",
-   "zeit": "17:00",
-   "zeitart": "",
-   "titel": "Fed Governor Bowman spricht",
-   "weitere": [],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "SILBER",
-    "BTC",
-    "HYPE",
-    "NASDAQ",
-    "SP500",
-    "DOW"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-325551",
-   "datum": "2026-12-18",
-   "zeit": "19:00",
-   "zeitart": "",
-   "titel": "Baker Hughes Ölplattformzählung",
-   "weitere": [
-    "Baker Hughes US, Gesamtzahl der Ölförderanlagen"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "USOIL"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/baker-hughes-us-oil-rig-count",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/baker-hughes-us-oil-rig-count"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-287896",
-   "datum": "2026-12-18",
-   "zeit": "21:30",
-   "zeitart": "",
-   "titel": "CFTC Gold, nichtkommerzielle Nettopositionen",
-   "weitere": [
-    "CFTC Rohöl, nichtkommerzielle Nettopositionen",
-    "CFTC S&P 500, nichtkommerzielle Nettopositionen",
-    "CFTC Nasdaq 100, Nichtkommerzielle Nettopositionen"
-   ],
-   "ff": [],
-   "land": "USA",
-   "maerkte": [
-    "GOLD",
-    "USOIL",
-    "NASDAQ",
-    "SP500"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/cftc-gold-non-commercial-net-positions",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/cftc-gold-non-commercial-net-positions"
-    }
-   ],
-   "kalender": true
-  },
-  {
-   "id": "td-288319",
-   "datum": "2026-12-18",
-   "zeit": "21:30",
-   "zeitart": "",
-   "titel": "CFTC EUR, nichtkommerzielle Nettopositionen",
-   "weitere": [],
-   "ff": [],
-   "land": "Eurozone",
-   "maerkte": [
-    "GOLD",
-    "SILBER"
-   ],
-   "wichtig": "mittel",
-   "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/cftc-eur-non-commercial-net-positions",
-   "links": [
-    {
-     "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/cftc-eur-non-commercial-net-positions"
-    }
-   ],
-   "kalender": true
-  },
   {
    "id": "td-335667",
    "datum": "2026-12-21",
@@ -5301,6 +4221,653 @@
   {
    "id": "td-333612",
    "datum": "2027-01-29",
+   "zeit": "19:00",
+   "zeitart": "",
+   "titel": "Baker Hughes Ölplattformzählung",
+   "weitere": [
+    "Baker Hughes US, Gesamtzahl der Ölförderanlagen"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "USOIL"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/baker-hughes-us-oil-rig-count",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/baker-hughes-us-oil-rig-count"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-327477",
+   "datum": "2027-02-01",
+   "zeit": "08:00",
+   "zeitart": "",
+   "titel": "Einzelhandelsumsatz m/m",
+   "weitere": [],
+   "ff": [],
+   "land": "Deutschland",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/germany/retail-sales-mm",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/germany/retail-sales-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335673",
+   "datum": "2027-02-01",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335733",
+   "datum": "2027-02-01",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-322535",
+   "datum": "2027-02-01",
+   "zeit": "16:00",
+   "zeitart": "",
+   "titel": "Bauinvestitionen m/m",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/construction-spending-mm",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/construction-spending-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334989",
+   "datum": "2027-02-02",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335293",
+   "datum": "2027-02-02",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332171",
+   "datum": "2027-02-02",
+   "zeit": "16:00",
+   "zeitart": "",
+   "titel": "JOLTS Stellenangebote",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/jolts-job-openings",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/jolts-job-openings"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334990",
+   "datum": "2027-02-03",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335294",
+   "datum": "2027-02-03",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-326302",
+   "datum": "2027-02-03",
+   "zeit": "14:15",
+   "zeitart": "",
+   "titel": "ADP Änderung der außerlandwirtschaftliche Beschäftigung",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/adp-nonfarm-employment-change",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/adp-nonfarm-employment-change"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-322546",
+   "datum": "2027-02-03",
+   "zeit": "16:00",
+   "zeitart": "",
+   "titel": "Auftragseingänge der Hersteller m/m",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/factory-orders",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/factory-orders"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332645",
+   "datum": "2027-02-03",
+   "zeit": "16:30",
+   "zeitart": "",
+   "titel": "EIA Rohöl, Änderung der Speichermenge",
+   "weitere": [
+    "EIA Rohöl, Änderung der Speichermengen in Cushing, Oklahoma"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "USOIL"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/eia-crude-oil-stocks-change",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/eia-crude-oil-stocks-change"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334991",
+   "datum": "2027-02-04",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335295",
+   "datum": "2027-02-04",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-298892",
+   "datum": "2027-02-04",
+   "zeit": "14:15",
+   "zeitart": "",
+   "titel": "ECB Einlagenzinsentscheid",
+   "weitere": [
+    "ECB Zinsentscheid",
+    "EZB Entscheid zur Spitzenrefinanzierungsfazilität",
+    "EZB, Geldpolitische Stellungnahme"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-deposit-rate-decision",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-deposit-rate-decision"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-322523",
+   "datum": "2027-02-04",
+   "zeit": "14:30",
+   "zeitart": "",
+   "titel": "Handelsbilanz",
+   "weitere": [
+    "Exporte",
+    "Importe",
+    "Außerlandwirtschaftliche Produktivität q/q",
+    "Lohnstückkosten q/q"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/trade-balance",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/trade-balance"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-298876",
+   "datum": "2027-02-04",
+   "zeit": "14:45",
+   "zeitart": "",
+   "titel": "ECB, Geldpolitische Pressekonferenz",
+   "weitere": [],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-monetary-policy-press-conference",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/ecb-monetary-policy-press-conference"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-319681",
+   "datum": "2027-02-05",
+   "zeit": "08:00",
+   "zeitart": "",
+   "titel": "Auftragseingänge der Hersteller m/m",
+   "weitere": [
+    "Auftragseingänge y/y"
+   ],
+   "ff": [],
+   "land": "Deutschland",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/germany/factory-orders-mm",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/germany/factory-orders-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334992",
+   "datum": "2027-02-05",
+   "zeit": "11:00",
+   "zeitart": "",
+   "titel": "Euribor (1 Woche)",
+   "weitere": [
+    "Euribor (1 Monat)",
+    "Euribor (3 Monate)",
+    "Euribor (6 Monate)",
+    "Euribor (12 Monate)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335296",
+   "datum": "2027-02-05",
+   "zeit": "12:00",
+   "zeitart": "",
+   "titel": "CME-Term SOFR 1 Monat",
+   "weitere": [
+    "CME-Term SOFR 3 Monate",
+    "CME-Term SOFR 6 Monate",
+    "CME-Term SOFR 12 Monate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-332099",
+   "datum": "2027-02-05",
+   "zeit": "14:30",
+   "zeitart": "",
+   "titel": "Arbeitslosenrate",
+   "weitere": [
+    "Beschäftigung außerhalb der Landwirtschaft",
+    "Durchschnittliche Stundenlöhne m/m",
+    "Erwerbsquote",
+    "Durchschnittlicher Wochenverdienst y/y",
+    "U6 Arbeitslosenrate"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/unemployment-rate",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/unemployment-rate"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-334838",
+   "datum": "2027-02-05",
    "zeit": "19:00",
    "zeitart": "",
    "titel": "Baker Hughes Ölplattformzählung",
