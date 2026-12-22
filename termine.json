@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21T13:17:36+01:00",
+ "stand": "2026-12-22T13:01:53+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -1954,6 +1954,35 @@
    "kalender": true
   },
   {
+   "id": "td-336003",
+   "datum": "2027-01-08",
+   "zeit": "21:00",
+   "zeitart": "",
+   "titel": "Fed, Verbraucherkredite",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/consumer-credit-mm",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/consumer-credit-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-319652",
    "datum": "2027-01-11",
    "zeit": "08:00",
@@ -2640,6 +2669,37 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/retail-sales-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-335981",
+   "datum": "2027-01-15",
+   "zeit": "15:15",
+   "zeitart": "",
+   "titel": "Fed, Industrieproduktion m/m",
+   "weitere": [
+    "Fed Industrieproduktion y/y"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/industrial-production-mm",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/industrial-production-mm"
     }
    ],
    "kalender": true
@@ -4886,6 +4946,35 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/baker-hughes-us-oil-rig-count"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-336004",
+   "datum": "2027-02-05",
+   "zeit": "21:00",
+   "zeitart": "",
+   "titel": "Fed, Verbraucherkredite",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/consumer-credit-mm",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/consumer-credit-mm"
     }
    ],
    "kalender": true
