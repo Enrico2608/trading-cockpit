@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T13:01:53+01:00",
+ "stand": "2026-12-23T01:43:48+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -3331,6 +3331,59 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/10-year-tips-auction"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-336113",
+   "datum": "2027-01-22",
+   "zeit": "09:30",
+   "zeitart": "",
+   "titel": "S&P Global PMI der Hersteller",
+   "weitere": [
+    "S&P Global PMI der Dienstleister"
+   ],
+   "ff": [],
+   "land": "Deutschland",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/germany/markit-manufacturing-pmi",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/germany/markit-manufacturing-pmi"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-336122",
+   "datum": "2027-01-22",
+   "zeit": "10:00",
+   "zeitart": "",
+   "titel": "S&P Global PMI der Hersteller",
+   "weitere": [
+    "S&P Global PMI der Dienstleister",
+    "S&P Global zusammengesetzter Einkaufsmanagerindex (PMI)"
+   ],
+   "ff": [],
+   "land": "Eurozone",
+   "maerkte": [
+    "GOLD",
+    "SILBER"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-manufacturing-pmi",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/markit-manufacturing-pmi"
     }
    ],
    "kalender": true
