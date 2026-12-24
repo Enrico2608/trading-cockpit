@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T12:56:04+01:00",
+ "stand": "2026-12-24T20:13:51+01:00",
  "quelle": "Google News",
  "hinweis": "Schlagzeilen der letzten 48 Stunden aus Google News (deutsch) je Markt – nur Überschrift, Quelle und Link. Wird werktags alle 2 Stunden automatisch aktualisiert.",
  "gruppen": [
@@ -17,28 +17,28 @@
      ],
      "meldungen": [
       {
-       "titel": "Über 64 Millionen Pakete bis Weihnachten: US-Bahnriese Norfolk Southern setzt auf künstliche Intelligenz",
-       "quelle": "wallstreetONLINE",
-       "zeit": "2026-12-24T12:31+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLU1rZHV6OEtTY1A3bGE1OXpCaC1QaEthVFZKZmJsTmZlOVhiU3JJb3E4VTRNRFNCVzBiV2hlbVJzSWVNT2JuWkI0VGVZdnZXZjRHbERKbE85U0JUV2E1THZYaWFaWWdBSjJFemw2UjQ2QzYwWFFFeWozY2d1d3hHa2Nib0lnTGZGWkdpcXFHWTRicVVxeWk4VXFsaTdGVXZLenQ2LTVBcTU4Rk1MUkVQb25ZcTljQlZLQ1I5cUV1S1h0QkxaZmJQYlg5ckp0QzRjQ0ZkOG5kVDYyaGs?oc=5"
+       "titel": "Verkürzter Handel an Wall Street - Indizes steigen knapp ein Prozent",
+       "quelle": "TradingView",
+       "zeit": "2026-12-24T19:57+01:00",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KMWRZdTBsSlRoSDEyVlBLaWNlYmMyZzFMMVQ1TEZUc1MtaXRaYUlWVEJxYUdLYkhWLW5Zb2FsczItZXJWMWstR1JHQUVxclBnczQzMWRUNHJSMU9WX1hScTF1N3hYRDdfd2ZQQndVY1hQdV9yaVQ4?oc=5"
       },
       {
-       "titel": "Handel mit China und Ölausblick treiben Wall Street vorbörslich; Asien und Europa im Plus",
+       "titel": "Wall Street Schluss: Breite Santa-Rally – Dow verteidigt 50.000 Punkte",
+       "quelle": "NTG24",
+       "zeit": "2026-12-24T19:27+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQlN6OG1EYkdxNmVCQ0pIczVKRWtJLXhaN2ZmWWZibXprYTl1eUthMmw5T0xWSkhWWmJNUzVRN2hlWjBPZ3l5X2kyNFgyRFNrWHQzM3MxZHhWQzRybXkwLXNxMGlXZFFiaHhyTHBWdVNiSU1iQ0N2Sm1VSjBnc2RXbjNzR1g0MkxhUkV1ZmkzVkFnTVR2TmI3ZDZjOFV1OG5yU3c?oc=5"
+      },
+      {
+       "titel": "Bayer schließt Milliarden-Deal für neue Herzmedikamente – wo Roche und Mesoblast ansetzen",
+       "quelle": "wallstreetONLINE",
+       "zeit": "2026-12-24T19:16+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2xsQ19Ha2lSSVBLZ0hFN2F1VHdvQThlaGdBOUJ4VzRDRGtFaEN3UjhlNnBaQVBBVXhSNldhc3ZBOXhWanhOSDZsb2tVbHd0VEJFazgyQUhwYVVodFRkaHhCV2RUbWVhVm01eDNXeUNMd1NpMVFkMG4xd0UzaHVhbndydW5ud1V2WE04amdTbk85TzV2SWM0UkFnTDNXcVBsV191a0U4dm1KT0psdzZNNFc2R21iY3huZWZkX0ZnZmluQQ?oc=5"
+      },
+      {
+       "titel": "Wall Street beendet Heiligabend dank Handelsoptimismus und Kursgewinnen der Megacaps fester",
        "quelle": "MarketScreener Schweiz",
-       "zeit": "2026-12-24T12:14+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUzFqM2FtcUtDN0h2Q3B1SUJaYUhOU0NRWjVOd2pnd3N5OWhHa3p5SmtmeHZkQzZHcUVMc0ZLaEtUR3NjQkw2bDZLbVlZc0l6RW84NUx6cXJYeHRKNDFTTEpjZVhZQXVpM0pDVWFneFNKZjRmSkRvVVhfcGVLcV9kZGJpaTRZRzJtcFV4Mk1jcGo2XzdSOTJWblZmazF5YXNkalc1Y01icHpnRlBSTUFDeUg5SWtBaTlfUVVZNFYxNTlrN18tOWJfUTRGUnAwQ3BfNUNhSUhjN3B0RkNzNi1FcElZaFdFdkhHbmVGOQ?oc=5"
-      },
-      {
-       "titel": "Pentagon verschärft Rohstoffregeln ab Januar – Kanada mobilisiert Milliarden und setzt auch auf Focus Graphite",
-       "quelle": "wallstreetONLINE",
-       "zeit": "2026-12-24T12:11+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYVFtVmpZNjNTZkI1NHZSVUtvLW5UM1U5UW9ZVTRZVnY1VjlZNmRGM0dITmhEZWF3alN2cmRhX3VKYXI0SXYxSmJJa3c2b0RtS1c1Vkl0dWNON091MUhuMUt1amYwU3AwZlltV1V0WDF6R3BRempRcU5NaTlHN0MzSnd3d0lyZlg3RTRXTEdLbTZCQjJSR01ycWRVRlRaLTBJS1VaTFFhZWxjUVY0TkEzeUVWRktpcmU0R0J4RzVYUlFVXzZabWN1V3lGUzItd0g4blAwWDln?oc=5"
-      },
-      {
-       "titel": "Insolvenzantrag bei GBK-Portfoliounternehmen Hansa Meyer Global",
-       "quelle": "wallstreetONLINE",
-       "zeit": "2026-12-24T12:10+01:00",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2k5QWJRUEdKSll6bjMtZGJEb29iQ1I3YV9VdzNVUGJlR3dVTkQ4QmxZU0U1NXJybTdWMHpveEVLZl9OZ0xhZ1RBVlk1dFUtOHctTFd6cnBlYlBuMkNDNmstRGYyY1lLZnBNcTg3LUJDX2JQRFdMN29TbWRHLTNHdEVQUjUyblBZRllDRjBpRnBNTkRfUmI3Vm1URl9DV3Q0M1FIMDNHdnNpa3ltN0RjTg?oc=5"
+       "zeit": "2026-12-24T19:02+01:00",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMjl6MnlkOGY2WHFtb0NYQ3R4LUZucDRPbmhvZmtJcUJ3dEozNjNUV2JOQWFZYS12ZWFCWXV3b0podFE1ZVhja2M2UHI1UmdrWDVjcWZHSDFnUHI2aTVKMmF5Q1V3emx0ekpqOUpMVTVncS0zQTlRaWZjSDRZVDJjODRnNEJMemxydFhZOHlmREtpOGNYYVVJWWRnTWxURTFIWUhFSFBkY0NhVC1zSnc5VVQ1eEJnWWJpUmJYM002TldEWndIcWtvc0l6LWQzNXJrSU5wVTgxdklHem1PVU51RmREbWRmZlY1ZHI4bjFR?oc=5"
       }
      ]
     },
@@ -50,28 +50,28 @@
      ],
      "meldungen": [
       {
-       "titel": "Social Buzz : Wallstreetbets-Aktien am Donnerstag vor Handelsbeginn uneinheitlich; Nvidia unter Druck, SpaceX im Plus",
-       "quelle": "MarketScreener Deutschland",
-       "zeit": "2026-12-24T12:35+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeTNjS2xKX2l2b3ZhbVYxMzJ3b0RrREs1YWx1ajkwQ0tBbGFoek4xajJSU0F3a2FXNXNYS3pCWUxxOVFoTjMyQ0U0MElnTFN1N0FKUllRU3BNcVR0NWFtMlhtM0NyaVpqaFM5V3BxMDkwbDF0aUY5UmlDRVYyWHhybG5veE1HRkUwUzFsaTM4T3dqazZBampUd3hHc04zLUJzSlBJekduQklaT1I5VUNKYjJHSlEwZzFLRFZBWG92TUdkOWJGaUE4NWVNTmFLbHNCU3lyamxKdEYyZzFBb0d5Vk1hb25HM3N5VVhBYjladDdkVVNjYlE?oc=5"
+       "titel": "Trump will Paket zu China-Exportkontrollen unterzeichnen",
+       "quelle": "Finanzen.net",
+       "zeit": "2026-12-24T20:10+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYW9ySlhtS1QwNG00UWhjOWVQY0YtdHZTLUZFNGFWT3JkdnA0NEpXNEVnNF90QjdrSDdjUkN1WmhKRkoyWTNwM0pTWThhejVLcHV5NnZxZEpveEMyNGQ2S2ViZVl5ZmxVb3dvMTFTenFRakNRNk1ldXVQTGtZRHBKOFpMUjBrQW00LXY4Q1ZaYTlVNWZsWlRMaFIyd01Sdk9DRGVuQ2s1aEw4Rzg?oc=5"
       },
       {
-       "titel": "Trotz US-Sanktionen: Iranische Kampfdrohnen nutzten Nvidia-KI-Chips",
-       "quelle": "WinFuture",
-       "zeit": "2026-12-24T12:26+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84cVhkdmNudUd2SW5KM1pDbXB0Tm9TLVFNUEgwVlRMR3YzX1RVbVd1VnlJWkExZkFLUFhtaGJaT1pLN0VaVzdqWERtaUs2dw?oc=5"
+       "titel": "Nvidia Aktie: SpaceX-Order bleibt unbestätigt",
+       "quelle": "AktienCheck.de",
+       "zeit": "2026-12-24T20:05+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0RTZ2lmQTd6ZEExZTFTODB0ak5zWnhGWDBkbVYzQTJPMFJ3bldobjlNYmtDSjZpS2VxdGFGODZJOTlhdHA0dGttRmlFVlFPRU9SWW9qOWVCQllCZGV2NlBDbGJyX1ZUT01wcGFjb0swVUZHNzNSZjNGaExveUR0MUNn?oc=5"
       },
       {
-       "titel": "Nvidia Aktie: Die 390-Milliarden-Wette läuft!",
-       "quelle": "Börse Global",
-       "zeit": "2026-12-24T12:18+01:00",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNFVPT3F2UUhtanJ6bGtfbWt2YlZXd2I4c05xQ3hMdmh5VDFCYnR6TjRfWGltSF9VX3lZek8xdG9GTU1FQ2MtYjJxX2FzNzh6dXBvaWx4VHc1czZ2V0JRQWJ0dGNNc29YcG1pVFB4TUlkTzZGcHlqYkQ2cWRRY0t6bEtLUzZjSGs?oc=5"
+       "titel": "NVIDIA Nemotron Labs Dory 2.0 4B: 4 Schleifen, die AIME auf 94,6 heben",
+       "quelle": "OrcaRouter",
+       "zeit": "2026-12-24T19:54+01:00",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10N0p1bE56OVVuUDMzeVhTN2F2M2d0a3dRWW5ybkZnQ05adFVEM1ZJb0tVOGlhT3NJWDJVWEl3Tk5IZ0JTZHExMjBWNkx6eGhfb1pER0lBeXNmb2FtcUxIaC1yc2gwLVNRU2NieFRDcnFwYkR6Y0h3bHBuVDhPQQ?oc=5"
       },
       {
-       "titel": "Nvidia-Aktie: Warum Analysten jetzt eine gewaltige Kurschance sehen",
-       "quelle": "sharedeals.de",
-       "zeit": "2026-12-24T11:53+01:00",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcHFhZlRaUFJGOE5mU3lNOUpLMHFqMVQ4d0J2ak52N1IwMGdGdWdOVzBxWDZmVkdKT09RbThhd25ldGhJN1Mtd3VYS0ZSS3dGbUhyNUxJZF9FWWxrOTEza0VNY0txYUhXNUFFaHhFeVM1aXlEMW1VVUFKRkpXYWU4WmxuWGhfUmFiM2ZhRjRHdTFNNk1MdW9FTA?oc=5"
+       "titel": "Nvidia Aktie: Singapur zieht Megaspeed vor Gericht",
+       "quelle": "AktienCheck.de",
+       "zeit": "2026-12-24T18:56+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YMUZ2MTRlb0E4SFkydEs4bDRxcWVjckR0M1lEWU5LVFNEUElDWUJhQVM0RDlGbnNJT1dhN3JxUmVTR2xDUE1vaXFkczdkUE1QSkhJNDY0MUtPSmRQcEtWQjJJdlljWG1QX2lHQ2F0SmtFU01zMmZINGdR?oc=5"
       }
      ]
     }
@@ -89,28 +89,28 @@
      ],
      "meldungen": [
       {
-       "titel": "Bitcoin steigt über $48K, da US-China-Handelsfrieden verlängert wird",
-       "quelle": "Cryptopolitan",
-       "zeit": "2026-12-24T12:45+01:00",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tWTVuLUFEaEhtc1ZKUF9CS21QaEJjTi10YUl4aUI0dFFUMUVxSDVwLVA3LUNBLVA2Y0hmQkhLWHFkVEF3NWM5N21tN0RKdkg2UnZ4cTYybFZhNEl2anhzY0NQaFY3Vy1HT1o1cUlGbHVYcDZKNUVzVlZRRTAzUQ?oc=5"
+       "titel": "Morgan Stanley: Hat Bitcoin ein gefährliches Sicherheitsproblem?",
+       "quelle": "CoinPro.ch",
+       "zeit": "2026-12-24T19:30+01:00",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsOFctYV9Ta2NPR2JNVDh6Y01JeU9IdV9YZ1ZZbUlnckFXRWtvNTh0enVCeFdqdWdmbjRxQW9ZWDJBMzVKUDJLOHFDRzRzeTgzQVBEUWpSWjRhUHFRZFFMSVdYbjBGSkF1bUNnZC04UkNDc3lvX0FDdnVxZw?oc=5"
       },
       {
-       "titel": "Bitcoin, Ethereum, Ripple: Kursentwicklungen am Mittag",
-       "quelle": "Finanzen.net",
-       "zeit": "2026-12-24T12:43+01:00",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX2hMMm4xcjVJc0I3NTBpaU8tamppUmFoZW16WFlBSWFkVmpnUXpHa1d2RDdLV1RDTE9na3Y5STVSSzhQOUdDeXZGUXh6TjRhY1EwSS10bzgwNlVMc0N0X25TY3hXenZxR1JRem9YdEllaWJSYUwwVm16eUo2RXZ3cWQ2MW9weElwRjliWEF3aFY2U0g1NUJ5bjNDb0VWQXM4ZnZrUVdaNjFXS0J1TVlBN2taR2ZPdi0yZjdzelYxc0N6V0E4?oc=5"
+       "titel": "Bitcoin: Optionsverfall treibt Rally",
+       "quelle": "Börse Express",
+       "zeit": "2026-12-24T19:26+01:00",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcFAydTdwWm11VzQydjlCOHFiVU1WcWNMSVM1OGJ1azVTZTNjVlhLNmJ3OXNOc1otQVFWRmtTc1laYklhUEVUZWFLYVBidHVYdnJHcXpsc0VVZXd2ZGpzQXFXVU1zVmdpUXI4WE1reVJJY21sVXBpdlNUV2ZfbHowUXJkMlphczNyQk1fU0RsZ3Y?oc=5"
       },
       {
-       "titel": "Bitcoin-Mining ohne China? Was das Verbot für Miner weltweit bedeutet",
-       "quelle": "BTC-ECHO",
-       "zeit": "2026-12-24T12:22+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU1U2YzYxaHhzNmpCb2gwbGJhU1MzZTJnSi05Q1NHQkVYSmFjakwyZmJQWlNSX19oNV9nNVZIOC1EVGlIVDQ2cUdwTVJpS2FULTZkTmJBa3A0YUZWWU5QM0VSaXlFSXVmQnNYZEZ6Uzh3MnI5UEZoNFBGQ3ZWcTBHUkpDQlAxS195N3Bld1RRX2xWRU43eWxiM3V1VmNIZTE5VEE5UnRpVUtwdw?oc=5"
+       "titel": "Bitcoin-Rallye treibt Kurse von Coinbase, Strategy und Robinhood nach oben",
+       "quelle": "aktien.news",
+       "zeit": "2026-12-24T19:12+01:00",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUXlWQjJFTF92cnQydHRHVmwyZGJkaEhZZEJoMGRIeXZtX09BLURxM0Y2VXBnakItZ0VVR3pUUjN2NEtGWEZKa2RpMnhpV0s3Y0dnaUdjN3RqQjFST3cxNGZNNHdyQTc0MXpmaW1yd1QtMmxNR3hjSmFqWU0yc3hpQ04tLUsxZll6THJ3Zmg5RlRfdi11N2dUbi1Fdmpvdw?oc=5"
       },
       {
-       "titel": "Bitcoin Kurs: 48.000 Dollar zurück, Bitcoin-ETFs melden nach drei Tagen wieder Zuflüsse von 19,8 Millionen Dollar – kehren die Großen zurück?",
-       "quelle": "AktienCheck.de",
-       "zeit": "2026-12-24T12:20+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNanFmaUNaSGVkVFBvdDhheV9kSTEzbjJjbnBiR3hjZG12aGxHZnJ2Z253c3JyWl9fZVJZalNVcjFTYkJZcHFhUnNNZE1mZ0RtMnBZNDZWblN1Z05DMGsxbGtqTnFBVElxemRVMDV6ek1ncDlQcG55TFU0T3NqN213SG5ra25NamM4NkRMN1JUZzdIbXFEcThqN3lpVEE3WEVKbWdF?oc=5"
+       "titel": "Top-Kryptowährungen legen zu; Bitcoin über 49.000 USD",
+       "quelle": "MarketScreener Schweiz",
+       "zeit": "2026-12-24T19:04+01:00",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYnVUUHRFeWtjR0tDRFBEVFFTNXNHaTRqSWtBS3lMMV9zLUhtaERXa096QnRTT0NwY1lSWmNWODBHVGU3SUk5NVlrd0IxSlJaYzBOZnU3c0w1cm1PQ083VmhkWUdCcXJZVlVHdWFraTRFQl9qZ0dsYld2ZFFhdUtOTXJrWEtCbWgzTFNEbEo5WFR1Z3hvbFZjVGpNRW0xWFZ1QWxweXhBbXhGY056d1N1NjJSdGFoUjhaYzhYVw?oc=5"
       }
      ]
     },
@@ -122,28 +122,28 @@
      ],
      "meldungen": [
       {
+       "titel": "Hyperliquid-Kurs: Treasury zieht 903.736 HYPE aus dem Staking ab",
+       "quelle": "AD HOC NEWS",
+       "zeit": "2026-12-24T18:40+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGhNWnpRMHU5ZWdYaW5tYmoxa2xIMU5rLU93RGNTWHhFSURka2NvRGNfd0NYWUE2bGN4T3cyWnl4SVhJVzJleWtHbThYbTVrMG9oVEtuM2lJcjBDTTV0dV9uRFNJZlM0alA0NmZXa0JTcS1kR296b0ZIZ2pjSjc1eWJjWHhudzZKMGdkMDJTWTJ1LUVNQ3pKMnh6b1FjODZMWmdjdUNEZ0FKSml2VG1HQjFYa0tySGVrQTlLdkFTenZZSDA?oc=5"
+      },
+      {
+       "titel": "Hyperliquid-Kurs: Hyperliquid Labs entsperrt 226.376 HYPE für Teamverteilung",
+       "quelle": "AD HOC NEWS",
+       "zeit": "2026-12-24T13:07+01:00",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPamYwTlVCUm83bEZUQndEU2otbWFKcE9maVdUOFNlV1hNc1UxMWpldWJXTV9QNmNYUTExTnVFZlNBWWpnUmxHeGFYSzVRRV9jNmFzUWZUdXBOME1XOFR6ZjBtazVzZGotdVo2SllTLXhhcTh6REJaTVpaN3dvc2cyMXZnVUpFeXhocXJPNndzWHFXSWY2ZzBEMWxXbTNvbC0ybmd1ZmtsbUxpdlhDZURVWTFWT0dNTTV2RWRFMll2bDRnZ0NwWVlxWXZyR2FsVXBzVE1PNQ?oc=5"
+      },
+      {
+       "titel": "Hongkongs SFC verpflichtet Krypto-Broker auf neue Schutzvorgaben bei Abhebungen, sonst müssen sie den Dienst...",
+       "quelle": "Coinspeaker",
+       "zeit": "2026-12-24T10:11+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeGZYMzhIdUxiVzFtU0REWXlRNnN0ejF0MVF1QVBKOTVSRFoyakZ4dk5qOXJzY2RnWnNtRHdncnpQTXU1N2VOc2RqY21VNGtvbDVzTkpMdXQ2dHRkT3RyYXhRSGstd2NHeTVLbGdyZnd5OURQbjg0UmttRHhyaWxwOE1tb2s2YllJODRKczNEazNwaGtXUGJRWWxKdG9KR0hJY0HSAaoBQVVfeXFMTnFyNjJ3N1VJT1dEbjNwMWlVVFhYR3U4NUlZMmZ0Yk12TUZGc1Q0eFdYazZNYU9LT1ZzOXBWaFBrTXhuWWxrVU55N0dodjV5Z1EzSmhHQ1VuNzFwZVEyNWxRQ2NCZndzNlZkbEhfbXlVajhYT1RxYjd3OGZkNHZQT0VJal9SM2pOS1Jlak1LRHFDLTd4SVAzUW53aVhGX2p0VWZ1UVl4Si16Mmc?oc=5"
+      },
+      {
        "titel": "Hyperliquid Strategies Inc-Aktie über 200-Tage-Linie",
        "quelle": "boerse.de",
        "zeit": "2026-12-24T07:50+01:00",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaWQ0dDBPd252WWFSXzYybDBfbzJBZHhKMEhqNnl2R2NjM2dZdXpfMUltQmhjSXNubDRXVXhPbjhfQ1BfTjFrMFhyVmd3bGQtQl92bHl3UlVwYWxTNzY1anJWMm5ka2haQjJPTnFNblAxVG03WFpEMllzRjhReXU5bW9GN3JGQlF2c2FQdGtEUXUxYkZjUUI0RFRHaDQ?oc=5"
-      },
-      {
-       "titel": "Hyperliquid-Kurs: Testnetz-Beispiel unterstützt HyperEVM-Transaktionen mit doppelter Signatur",
-       "quelle": "AD HOC NEWS",
-       "zeit": "2026-12-24T07:40+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWHFfZmNFc3Fad2NEdXFrcGltYlo0aFZoUm9nVUpBYkhSeElBZjZTamFLTndIVk5xWExoeEJzS3htaDRaRnlUeGNjTHlGNWZKN1Z1QloxazJkbWNRUy04ZnhxeWxiMXkxNDVHczc0YzlYMHVwUnRtQkdwWU9nRkNhcnpwUXc3QzBBXzNjNndiRkQ3ZFR4aXFfNW5naTJ5cVJBTlg0NWVJMW5mVmVQSVdkb1RRVkFyWnZVZzZfTTlXSTlTMHFlcVcyMzMyZ0h3MDZLTGtmRUxDTGFVTVBMN1VOdDFSM3ViVEN3NXdz?oc=5"
-      },
-      {
-       "titel": "Bei Hyperliquid-ETFs: So viele aufeinanderfolgende Käufe gab es seit der Einführungsphase nicht",
-       "quelle": "BeInCrypto",
-       "zeit": "2026-12-24T03:41+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZMGctd3ZTN2VWekZTdHdzN2sxNUp6d25kaTV6b2dSeXNSLXFUTWpWVUxlam9zUGxOQzRCZF8tbWhFS3B3YzRIYWlsblp6Y2FSUEx1M05oWEhUYnZYc2pjSjd5WUhQekhzbHVrZVYwRmNRM2NrSmNyY1hn?oc=5"
-      },
-      {
-       "titel": "BNB Chain will für seine neue Layer 1 den State Trie von Ethereum durch Lattice Hash ersetzen",
-       "quelle": "Coinspeaker",
-       "zeit": "2026-12-24T00:12+01:00",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakh4STZSRW9LSGItQzV6SjB1ckhsUm1Yd2hxSUt5bThuRXB6OUhycy0yQ1RGemVDY0dMNllhY095ZTE4MVFhN0F3ZERScFNxLXB0bzhRUi1zLTFaREEyTExWZF9KMWE0ZWJMSEVjc3VoekdwMDlDWVZEMzJPMG1tRmJpZW96eS1ja1BKZy1COWx4ejhUaEJPbnVxMDlYNHZfQWFRck5LZ9IBrwFBVV95cUxPVi1ubTRXVjctUS1ZNEJXZXdjYXNTek9tX3YwcjZySkJSVjlFeVdKalU0a21FbGFzNG14eFlLcGwxTWJyYVgyNF9vNnRxQXNjcldtN3c2d2tYVTFhZnZnM3pwZFdfaUpuSGs5ODFXTG9yNXA5R2djVlFZUnI1QXNBeXBOOHFBUDJGc29Ga3lnZThrQ0RmOXpzM2ktWUFhNmgwbEp6bFljVGktRXNIQjZV?oc=5"
       }
      ]
     },
@@ -153,28 +153,28 @@
      "maerkte": [],
      "meldungen": [
       {
-       "titel": "Coinbase Aktie: Kredit über 250 Millionen Dollar an Trump Media gegen Bitcoin als Pfand, Aktie vorbörslich +2,8 Prozent – wie sicher ist dieses Geschäft?",
+       "titel": "Bitcoin: Coinbase Institutional sieht 2027 kaum Rückenwind",
        "quelle": "AktienCheck.de",
-       "zeit": "2026-12-24T12:20+01:00",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNHFXcEwxT0ZNM2h6WFQ5SVdCaUV6X2ExT0dVTFFWUW9yNnNEZTM3UFZtcXhKYUhQSzEzeUtuTThFS3dNekxyVEZwYjhiU1FUU3JjV0dzbG5FNmtxd2d3d1E4bTZVcE9kdDBxUDZOTXNrTkROVUc4VWdvWjlWZ0NERlhSZVhBRzJNdW82aDdjUjVoTkkwY0xPV1hlcWJKXzllNXg3eDJiU2dUdWdiTGpJ?oc=5"
+       "zeit": "2026-12-24T18:51+01:00",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcjNtcnlpeERydEJFa0plX1pkRFhqcjRGLVZVLVNyUUhsSVlUa3hZNGpCbGJDR242WVo1eTM1M3dxb005d2s1cGVOem9HMWVxQnlQcUlYdTBiSGt5N0x4UEtWckh3Z1ZoeEFvS1BUXzNoODFMN0ZiZ29xQTQ3Q3FqVmY2dGw1TTJrQ0tUS1gybVBtak0?oc=5"
       },
       {
-       "titel": "BNB Kurs: 456 Dollar, Binance setzt acht Altcoins auf die Warnliste – wie ernst ist das Monitoring Tag?",
-       "quelle": "AktienCheck.de",
-       "zeit": "2026-12-24T12:20+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnc4Sjh1ckc2dUpWcUh6d251bklqWkNXcy1CSWU3NUFDV2FpQ0FrSjVyRGJUODh6dEJLR2E2VmczUDJWVGkzbjhpLVFxcDdZVl8wSHlVeWsxSERaYUdDSDVjTlJ2bW51WHZheXE1UnJTemlHMUhzcmlXbWF1WGNLeUlGTjRTNzJVVWNCVE82NG9NOElQTzNETzd4QTBzeFpndFZxTzlPMmI?oc=5"
+       "titel": "Binance Wallet soll neue Freigaben für Router V3 sperren",
+       "quelle": "NeoTeo",
+       "zeit": "2026-12-24T17:31+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWlk5N1ZncG1FTkxxb1VUNFgwcE9aYjdPME5VUXZ5Ry0xcXgtLXRvZExTQTZLVnd5MEpUb1NhT1N3NlJSYjBFQi05VzREb3ZLbEJTbzJpb3ZqbXJTZlNzQnVPWlMtd2VMeVBmYndCRW9OVnhVeFVjUDVaT19wRTFQMTgyd01SdXcwR3c?oc=5"
       },
       {
-       "titel": "S&P 500 Vorbörse: Bitcoin zündet Coinbase und Robinhood",
+       "titel": "Coinbase Aktie: CFTC-Chef Selig will Regeln für Krypto-Perpetuals – Rückenwind für die Derivate-Pläne?",
        "quelle": "AktienCheck.de",
-       "zeit": "2026-12-24T11:52+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHZWpWck5rVHpBM2UzZFpRd2hBX0R0WXAwWDdMYmZEclYwQTlOS1dtWUhQbjFXUmRIM2xfT1AzUWJ6Rl8xN1d3LXp4RnlKYldPTmNiakZnd01wdkp3MWxYVXpjZXZjYlFic0E?oc=5"
+       "zeit": "2026-12-24T16:36+01:00",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZVV5anJ0S0EzWnNtSFg5bDFkUG9ldXBJUW9XNmlvNmxCZkxwNE43QnZ2ZHlRT0ZnZG94M3Fwa2lVLVVHVHpzZk1JVk1XQnM4WHNaSUx5aWlfUVdDT1B5RndaczRSaXZfZ3BfZ2dHZTR4bHZxMHRjSmFNc0Z2a09fZ2tyOU02b1hwZEhpb1ZlNlR1djhfeERPLWplSTFmZ21r?oc=5"
       },
       {
-       "titel": "Binance.US bringt CFTC-Anträge für Derivate in substanzielle Prüfung",
-       "quelle": "aktien.news",
-       "zeit": "2026-12-24T10:12+01:00",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVTY4RlIzNWJ6ZDZCbW4ybWZzSlNXOVlma0ItTlFyU3NEYzZ0YlpsbTQxOVdsQmxZTWg3MHlPZWNyNjlyRTllay14a0RoRW9wd1JOVzF4aDN4dnI1dHF4OEtSc1ZSR20zU3hkbGhqTGh3ZkY5eUhNM003Y0haLUJpdVdPYlYyZVVHNUNUTDJMVjNZRGo0SWc?oc=5"
+       "titel": "Binance erweitert den Handel mit Aktien und ETFs durch tokenisierte Wertpapiere",
+       "quelle": "blockchain.news",
+       "zeit": "2026-12-24T16:35+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOazVQOE5nZGg1Nk9iMmFHRmNKRnJaaHZVVXlsT1dMdDNWOVlVSEZKY0J4a0piSmdZMU5RazZSVmdpbGpabjNPV19QeGlhMVpyZDBrdXBfYUdHcmlRTVRBUHZCa1NFOV9SaGt2SUtaQnpWSUhWRzFaMXVWV1FaeGZPVDY0RjdsQmNN?oc=5"
       }
      ]
     }
@@ -192,28 +192,28 @@
      ],
      "meldungen": [
       {
-       "titel": "Goldpreis Prognose: Erholung trotz Zinsangst - hält sie?",
-       "quelle": "DE.COM",
-       "zeit": "2026-12-24T10:46+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUkxrSWNWeVRCOWpUbm82eUk5XzVLMHJRQy1UV2lGQ2R4dmYtTDJWTnZTVjNrRVRSNVFUSXA3WDV2NHIxVTIxU1Z2ay1OdGJOZmZ5YXN3SG9RSVdOSUxIREllRTRLdlAtUm1JWFBqb0gwbFRMd01YUDFIVjJsUnUtWl9UTVFZWGNZc3VMWjk4V29RZjdmZlluOU5ubThYZno0WHMtSWNCZENsMk5vc0NDaGZYUDJMUmp4XzVNQ1RqcHg?oc=5"
+       "titel": "Goldpreis, Silberpreis, Ölpreis aktuell – Rohstoffe am 24.12.2026",
+       "quelle": "wallstreetONLINE",
+       "zeit": "2026-12-24T17:30+01:00",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0I1SmR5WFVNT1lmSGVFV1hkRXRwV3A0ODRNLTdNS2RFakp4NmJXOVJnTlR2czd2X0NTR0ZYc2NMOXhVR1h0MzZfVVY0S2RRMDdJT0RaZ24xeWdHLVZoczFyUzJGYmF6aFJrTFJnbmo3X0FmbHZIZ0VfUXdGejVuQTRJRWgxYlRhTnRXSGQxakZtQUFWQXJZNm9wTTJwWDVHTWJYc3MyNDZLY0dicVkzZDZpUFFSQW9GUnQxR0tkSnY0WWxGYTZlVk1NeC1QWFNhNVFR?oc=5"
       },
       {
-       "titel": "Goldpreis am 24. Dezember 2026: XAU/USD steigt auf 3.657 $",
+       "titel": "Goldpreis sinkt angesichts wachsender Erwartungen auf US-Zinserhöhungen",
+       "quelle": "وكالة سبأ",
+       "zeit": "2026-12-24T16:42+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oQjM1TTlfaENnQ1lYcnRTSmJkakxlSTNDQ2E2MF9zVERBN3NOZzEwcGZYVlZyaDBWVV9ULThKU0lfOTR0d0RHN2ZDWXZSbFE?oc=5"
+      },
+      {
+       "titel": "Goldpreis Prognose Januar 2027: 4 Termine, die zählen",
        "quelle": "Admirals",
-       "zeit": "2026-12-24T10:42+01:00",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0NtbHQ5Q29RbDY1cHhFc3dZWEthNEs2eEVBQmNIUzNZcjdTbVZkWmxyOXVlc2ZIenVpbUNUTGJMNlJxVjRBSUpzVXBraDMwODBKdzlPWTZqaUNERWJfa3VfS25LOGN0M3pEX2t6TENYeU1fUlhFTVFXdGtpMTNQeFFhR1V4VlZjek1JRg?oc=5"
+       "zeit": "2026-12-24T14:45+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGR1OEVyRHF3Ulk1dHMxVmctZXoyS2dDV3RQNlFHbTBsWHkzSW9KYUdoNHlkcDUzZ1M5MDRtckVBN1ZyU2NTaGNRbzEzOXFHSlRUODR6dmpheEkxQnpkRVQ0Zldtc3JBNURCLUxuQ3h5d29LdWpEaWhOQmVSTHQ1UFZYNXZZTU1KUEE?oc=5"
       },
       {
-       "titel": "Goldpreis: Zentralbanken kaufen 675 Tonnen, ETFs halten Rekordbestand – warum fällt Gold trotzdem um 15 Prozent?",
-       "quelle": "AktienCheck.de",
-       "zeit": "2026-12-24T10:13+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1NzYVBvTzh6VEZvekY1al92QXJpRWIxVHRhZFJDeFJrY05NS3E5Yjc1OWlGcW1uWWNZSzBXcmRZS3B4WWdGek52Y1F5Tzk0ekE0Y2VId3Z3RDNZYml2YV9neEE4b3dUMldVUVNRVDlSQjVUVlJ2SXFYa1hNN2hfR3dCVHdmLXY4UDZlVGsxUlpJcE9hQmNyc0t4STNSOWoxOWpr?oc=5"
-      },
-      {
-       "titel": "Goldpreis aktuell: Gelingt der Ausbruch über 3.650 Dollar?",
-       "quelle": "DE.COM",
-       "zeit": "2026-12-24T09:41+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSTg4MktzRWZnQkx5cVRNRXJ0cmNhdDl6QjMtemVLY1F4MzJOTnhPVWxvRzAyMWNlSkVlN1NycmpmdjlEUzBOS1F5aVpuRU1IMV83UTA2d2pmdFBSbi1XWWZJY1JsQ2N0MjYzSTh5ZGVIQUtmbXA1a3dPR0Y1dmxpQ3ZYM1gtQVhPLWJTVWJuLWlleWZEbE1UUDYwQ2JadGtqdm9uSmlQUnNUTkVmSk41WHVHUW4wR2hVQkRRVTB4d0hSX3cxckZLMWU1TVBYMmhiaFM3NkdGWmpOYkh1WDJsek10QzRNdFExUnZZWUkzTVhDMWF6V3pRU2R2ZmpXaDg?oc=5"
+       "titel": "Goldpreis-Prognose: Verkäufer bremsen Erholung nahe 3.660 $",
+       "quelle": "Traders Union",
+       "zeit": "2026-12-24T14:35+01:00",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQUVISmNVQV9MS1JzYkRsWWVnVDRsQXpJdl91QzlqaGhycnZTaFBfaFMwTGZWU29DWG9SSWR6SW00YmFiT2k5ZW92SjNON2tZdXhzRE5yTWU5S0M4eG9qTG5XRG5CY05HNWFKaWUxZG1vUzBrRTB5TjVlSF9lQlU2UDNhdlhuRk9BeUhTTE5xVnZFdXpL?oc=5"
       }
      ]
     },
@@ -225,6 +225,18 @@
      ],
      "meldungen": [
       {
+       "titel": "Silber Preis: Weihnachtsgeschäft mit Dollar-Rückenwind",
+       "quelle": "Börse Express",
+       "zeit": "2026-12-24T18:04+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQekEwR0lILWZFOVp5N19yaW1Ma1dJZGI0YlpnQ1k3V0dCYkNsNEt0RWZRazFaYUd1WHlacXJkd2tSUUc0WURpd0djMUM3c2pKZXctNGh6eXhlY1dDSEJuTjdOTHlvS25Xb2Y2Ui1YMC0tMnI1M0ZCdVgzMzl0T0xOS2tnQlc2M0FCbVNXX0VPYnFRNWVDaEZRNHhtaDBLMFZRaEFsQUZCMWdWOTQ?oc=5"
+      },
+      {
+       "titel": "Silberpreis: 42,54 Dollar, Shanghai zahlt rund 11 Prozent Aufschlag, COMEX verliert 25 Millionen Unzen – wo steckt das physische Silber",
+       "quelle": "AktienCheck.de",
+       "zeit": "2026-12-24T14:13+01:00",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGgwOGxqRXI0NkxYcExCZWNaRC1HcFJmSzV2UU53UHdjdl9RWEY5YTJkQXhXTmVPMkt5V0Z2OWc1c1FHejYwbUF0VUowaENCck5vdjloaVJWNGdOc3JVbDhLenBEeEFuMEMtd19wMUJFNDcyQ0twWU8zcm1IeU5NenNORTZVclV5TDlrTjRZdw?oc=5"
+      },
+      {
        "titel": "Silber Preis: Der Preis stemmt sich gegen den Zinsdruck",
        "quelle": "Börse Express",
        "zeit": "2026-12-24T11:58+01:00",
@@ -235,18 +247,6 @@
        "quelle": "www.tmgm.com",
        "zeit": "2026-12-24T10:38+01:00",
        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX3Y1MG8tajMyczd4MG9zcnBPZ21hSk5LajlnRm93NE1KU1FrQXZscTM0djRZVmFzcFFxQ2FXN1Vtc2hBaE42ejliR0FxNDYtX2hsNXBqUE9FaVlxd3BPVDVWeFlkSl9qdFltVEpIbERZTm1aazNRMWZVLXNKR3d4Yk1IRUFlR1JqQS16TmtzaU5sME4tMnQ4aTZIR0d6S2duVnBIa2ZjQm50YWFiTzY5eU8tV0tGTy1OQnJmT3hHR1Rvdw?oc=5"
-      },
-      {
-       "titel": "Silberpreis heute: Silber steigt laut FXStreet-Daten",
-       "quelle": "TradingView",
-       "zeit": "2026-12-24T10:30+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBaVBoNENpT2hfa2hBY3BiQnpZTFJwMG1DZEhka3pKeWd5d0V6V3R6elp5SjNQaU85ajcyNFhDNTFOY29Ed3pIQjEycFFab2ZNTHgyVzRwaWkxbUljdjRmRGNsTXNIamta?oc=5"
-      },
-      {
-       "titel": "Silberpreis aktuell: Plus 1,71 Prozent auf 42,70 Dollar",
-       "quelle": "DE.COM",
-       "zeit": "2026-12-24T10:30+01:00",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUEMwdUdPN01fMFNLd19qOWtRa3pRLWg3OVkySUdyZ29iUUwtbzMxT25PeXUwMWMyVGswN2ZLODd4U2lvb2ZiQnBVeWZEMWNGWDRJN1BzOFNYSFlBSHZ4bXpZUUxUR3FDWkxydGJnWFV2c2NzenlwVTlzUzRMZUhGU3N4TnZka0duUXkxVERDcWdQZGJ4ZmxQcnRQcWhZQQ?oc=5"
       }
      ]
     },
@@ -258,28 +258,28 @@
      ],
      "meldungen": [
       {
-       "titel": "Die Preise für Brent-Rohöl fielen unter 90 Dollar pro Barrel.",
-       "quelle": "Vietnam.vn",
-       "zeit": "2026-12-24T11:06+01:00",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xRHdXSmFqV09vXzdZT25jSXQ4dE9yTWlTcDhGUDYzTk1uNXBKMGROQmNHNE9VbGxyNGRHTGItNUtUNGIwY2xJaE5fWm1TTUZjLUwzQzNQd1JLLWVoS3ZLZWdSc1poRUZOOHoyX0VuR0ZxYmNJeERDakFrX08?oc=5"
+       "titel": "Ölpreis: Brent leicht schwächer trotz anhaltender Angriffe auf Handelsschiffe",
+       "quelle": "Finanzen.net",
+       "zeit": "2026-12-24T18:54+01:00",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUWV5YmprcDJmazNqQ1luWGVYOEVmak56RzgwX3JQMFdhVkZ2YmhkdHNNMlQza2J4NDBuVmxpbDBPU1JmdW1Wc043TmtodnJ3cGZBSTNieEtlVGlfUHlSR1NGMVo4SXJZYnR0dnhsdTBjVm1yOFRfWmpuLWJjTDIyYlF2TzAzMTFDcjRpUzlpNGdXYV8zajhKZDg2eVdtVFVjTUZnZnZUQXFzSmoxUmkwVDFkdWkzV1QwcFlkMzNTYmtnRy00cDdDM2VrYWpMQk90ZGJqa2M4Ymk?oc=5"
       },
       {
-       "titel": "Ölpreis an Heiligabend: Brent bei 88 Dollar, Trump „keine Eile“ bei Iran – was bedeutet das für Shell Aktie und Exxon Aktie",
-       "quelle": "AktienCheck.de",
-       "zeit": "2026-12-24T10:13+01:00",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNclpiV1ZYVEVzRnByYWdIdmREVWFQY1BGZjRrNUlXdzZNYlZ3djNjX0dNTlpNbHBvUEtWOXMtVDdhSlZDVDIwSmNpT25QRjhTTTVrQ1I2MFpPbldLTno3Sm1qS3lEU3JRVkZfRm91cDlvczNRVnRRT2hJZDNySGxuNGN2RTdUcXFsOUhSTFJ2aXUwTXZIN2RKbDYzaGpTUDV6T0FaQQ?oc=5"
+       "titel": "Trotz Iran-Attacken: Ölpreis bewegt sich kaum",
+       "quelle": "finanzen.at",
+       "zeit": "2026-12-24T18:54+01:00",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTkNyMGNnZ0drX0JNTFFLdHlYbmFQckxHSDljT3pDYVhXVHo1TlNwTFUwcHM3bVhrNUR0TF9BbDBKQmNWRW5tMGtIOGRwWFBoWk9TUXc5akQ5OWtOUXpSbWhhd2tZWl9XUWhKUXMycEdabFA4Ym1zeVVEeTdnY1p3OW9PcTVUcU5jM011d3UwQUY5ZjdvSjRMcWhZcVlIdnJINm93Zw?oc=5"
       },
       {
-       "titel": "Ölpreis: Brent sinkt vor Weihnachten auf 90 Dollar, Wochenplus nur 0,3 Prozent – wie viel Kriegsprämie steckt noch im Ölpreis?",
+       "titel": "TotalEnergies Aktie: Drei Tage bleiben für die Dividende",
        "quelle": "AktienCheck.de",
-       "zeit": "2026-12-24T10:13+01:00",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORjNmcU1NZzNYQ3BCVHBkSV9sazVNLURSdVJyUzFUUGl4ZkhUMXAtVXdOQks3RzgxNmlpUXo3bEFZNnl4X1J6RG51V045LTU3d3RfMkpmbGhrUi1uSkJvVlJEaUI3UG81VXk5U0o2TnBlT2trSUViRUlGNmpYaUVIcGJJYjRpdDg5ZDZrMWxYeXlDclFsRXFfcDRRbUdVeWszcnhva0h3NWxxVjJk?oc=5"
+       "zeit": "2026-12-24T18:30+01:00",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnNqbGxOVFhUTDRHNGN4ZnFVeWpQOFQtenNHSGdrcjFaYWtGR2NxZUJWODNVeGE2Ui1qd0w4NWlaaVJJZlhURDRyeUd6S0NEUm5IRW5jRUUzNENMVFZ1aVBVc01QVnFZa3Z5RkdHbDFtUW43RFBvMEpYM2Vxb2xKX01FU2I5ZlNzaVVBcjRudw?oc=5"
       },
       {
-       "titel": "Repsol Aktie: Billigeres Öl bremst nach sechs Gewinntagen",
-       "quelle": "AktienCheck.de",
-       "zeit": "2026-12-24T10:00+01:00",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM29FcWVHNG9BME14djVQLTFhSlJ2eF9ncC1VaERFSWxPVmdFRF9SeHFVRVRHTXRITWFBWFdqbUxkWGlmam80VXVoU0UzRGFETTc2VVNMMW5YZ2F4YV9yZl81d256ajRKMWEzZlUzT1pqWnpOSmUycnVZQUFReW03dFBXOGh1Zw?oc=5"
+       "titel": "Kraftstoffpreise in Deutschland bleiben trotz steigendem Ölpreis stabil",
+       "quelle": "Motorrad & Reisen",
+       "zeit": "2026-12-24T16:12+01:00",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGhlSmM4LVNRS1IxeXBuMnoyWjdIc2t6aGtGMWZlb1NzN1FycGQ2cnZzTS13d1pNWUx3QUduMzBGUjNfY0h6ZDFQQjhUYmlFMG9nZG54VTQ0NFBNNXFGX004ZkJVMUl3RVNSeVFKNHBtZmNIRmFhWFE3WXdOZGxwdFE0Z0tpRldPYVVCempOZ011cWx0eXZydkwtcXB5LS15VTdMb1NTV1hhREpBMUM5anJWQW45dw?oc=5"
       }
      ]
     }
