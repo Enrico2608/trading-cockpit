@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T12:21:51+00:00",
+ "stand": "2026-12-25T12:23:27+00:00",
  "quelle_url": {
   "Dukascopy": "https://www.dukascopy.com/swiss/english/marketwatch/historical/",
   "Coinbase": "https://www.coinbase.com/"
@@ -71,7 +71,7 @@
    "quelle": "Dukascopy WTI Light Crude (CFD, Bid)",
    "nk": 2,
    "von": 1420156800,
-   "bis": 1798066800,
+   "bis": 1798135200,
    "dateien": [
     "2015",
     "2016",
