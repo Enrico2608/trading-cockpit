@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T01:43:48+01:00",
+ "stand": "2026-12-26T01:31:53+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -4186,12 +4186,14 @@
    "kalender": true
   },
   {
-   "id": "td-334987",
+   "id": "td-336460",
    "datum": "2027-01-29",
    "zeit": "11:00",
    "zeitart": "",
-   "titel": "Euribor (1 Woche)",
+   "titel": "Bruttoinlandsprodukt q/q",
    "weitere": [
+    "Bruttoinlandsprodukt y/y",
+    "Euribor (1 Woche)",
     "Euribor (1 Monat)",
     "Euribor (3 Monate)",
     "Euribor (6 Monate)",
@@ -4205,11 +4207,11 @@
    ],
    "wichtig": "mittel",
    "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/gross-domestic-product-qq",
    "links": [
     {
      "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/gross-domestic-product-qq"
     }
    ],
    "kalender": true
@@ -4381,12 +4383,13 @@
    "kalender": true
   },
   {
-   "id": "td-335673",
+   "id": "td-336462",
    "datum": "2027-02-01",
    "zeit": "11:00",
    "zeitart": "",
-   "titel": "Euribor (1 Woche)",
+   "titel": "Arbeitslosenrate",
    "weitere": [
+    "Euribor (1 Woche)",
     "Euribor (1 Monat)",
     "Euribor (3 Monate)",
     "Euribor (6 Monate)",
@@ -4400,11 +4403,11 @@
    ],
    "wichtig": "mittel",
    "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week",
+   "url": "https://www.tradays.com/de/economic-calendar/european-union/unemployment-rate",
    "links": [
     {
      "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/european-union/euribor-1-week"
+     "url": "https://www.tradays.com/de/economic-calendar/european-union/unemployment-rate"
     }
    ],
    "kalender": true

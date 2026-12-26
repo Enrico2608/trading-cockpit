@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T19:59:03+01:00",
+ "stand": "2026-12-26T01:32:54+01:00",
  "quelle": "Google News",
  "hinweis": "Schlagzeilen der letzten 48 Stunden aus Google News (deutsch) je Markt – nur Überschrift, Quelle und Link. Wird werktags alle 2 Stunden automatisch aktualisiert.",
  "gruppen": [
@@ -17,16 +17,16 @@
      ],
      "meldungen": [
       {
-       "titel": "Bitcoin über 50.000 Dollar am Weihnachtstag: Strategy-Aktie hebelt das Plus auf 65,90 Dollar",
-       "quelle": "wallstreetONLINE",
-       "zeit": "2026-12-25T18:34+01:00",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVlIxTlAwT2gtamNTZDhVb0dxTG1rRjlybjFLR0hPaUFpTkxPaWFjdW42VjFTVkdWQU5oSXNWVnZNc3A4eGRoUlJxZHJocUdmbE92cG13ODhVOWNkaG40bXh5T0lrRzAxeU1VWXpEN0U1bk9rWXNVRHlTaFZsWDRFLTkzQWJNbVFsaElQMTE3RjA5UFc1TVQyNlpSMUxpOHQ0d3JyRkt4elZzZ2hCZlFCN2UtNHdYdjJEYk5fNWp3ZkxBZ25FWGc?oc=5"
+       "titel": "Warum Wall Street für SpaceX-Aktien im Jahr 2027 eine Kursrallye von 56% prognostiziert",
+       "quelle": "Yahoo! Finanzen Deutschland",
+       "zeit": "2026-12-25T22:04+01:00",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHBaNEptYWc3V3hoTl9GMXNBYld5QlJvT3ptSDB3NkVCN0YwTlZXTG1Ld0RISkV2M1B2Tk5PZFFGc29tR0lfczI4RzFidGNmOGdOLUV0aVpzVkV2dllBRHkzZ1E5Q3BBQjFWN1NRdlRGNXNYR2Y4TFlMZC13Q0hGYjJQNzQ1VlBpOUlkWFNFb2g5dVlx?oc=5"
       },
       {
-       "titel": "Patrizia fällt weiter, doch weder Unternehmensmeldung noch Analystenupdate liefern einen Grund für den Abschlag",
-       "quelle": "wallstreetONLINE",
-       "zeit": "2026-12-25T18:34+01:00",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNak9qTXlENVFzTDZXQllybXFWMjZHaGh1VFl0cE1aQ1VZei1qOUE3NVA2MDhpVkFxaFl3ckIxVDZrLWZYbWRCR2xhZVE1Zk1ZTGxYenBkNGM4Tk02OUhmZllOdzNydEV6YzBiZngtNHNEWDBrUkN0VTYyS25pa0lvT2dPYnFtWXdWMG9jRzNHbFg2LTIxT05NZUNIaEVKR0doTmRYdlB4bmk0QnkyM3UzWGFpalFWTFRoZndCcTNGaXd2NEU4NVNxakI5Qk1Bdw?oc=5"
+       "titel": "S&P 500 könnte um 15% bis zum Märztief fallen, warnt Wall-Street-Strategin",
+       "quelle": "BeInCrypto",
+       "zeit": "2026-12-25T22:04+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JR05tcjZVd0k1TlozYjdJcmJlSC1vcXBTdUVGa3lqb0Q2c1FfNkFnODVkQ0Q0X3duWmg1Q2NoakxGY2NweHlXNXFKUHp0cHMtR2RfS2QybEVCczlWZmhz?oc=5"
       },
       {
        "titel": "Rheinmetall gewinnt 3,6 Prozent an Heiligabend, doch für den 25. Dezember liefert keine Quelle einen eigenen Anlass",
@@ -50,28 +50,28 @@
      ],
      "meldungen": [
       {
-       "titel": "SpaceX könnte laut Insiderbericht 2027 Nvidia-Chips für 250 Milliarden Dollar kaufen",
-       "quelle": "Pasquale Pillitteri",
-       "zeit": "2026-12-25T19:54+01:00",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX1EtOGx1ZDVzdjBfSFVHLVdiQWphb2RVaklCWUlPZEQtUUZIQWVGOUFyeGR6aUZSd0NwU1BqSmtGUUlKZGd1UUxuNzlJNVpXV3JnTFp0aDJsbGlyX1BKYU11cGZhMVo2TlgtY3FNeFdUWmlmV3E4dGtUVmRLTW00b1FXODc0Y2UwU0kycEZjRFRKY0NndXc?oc=5"
+       "titel": "Elon Musk und Jensen Huang: Hinter ihrer besonderen Beziehung",
+       "quelle": "Vietnam.vn",
+       "zeit": "2026-12-26T01:24+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdzRhU2Y1NV9rdENJNHJIMTJmZ1pOZTF4aXU4NURucjRxM0d3bXNEZW1DbUdVeWJITVdZWXh5U2s2ZGFzNmJ5V3A5aG00WnB6M1MtRFAwcFl0ZWxDSmZCUXdHelJ2c0NwNFVnQ0EtU3VwVWlXdkM3SDhHWHM4dGxPbXJOdXRiN0ZP?oc=5"
       },
       {
-       "titel": "vLLM 0.36.0 führt Qwen4 MoE auf GPUs von NVIDIA, AMD und Intel ein",
-       "quelle": "Pasquale Pillitteri",
-       "zeit": "2026-12-25T19:52+01:00",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mQjFnZ2ktZVdOSzVtcWp3b2dBQThfQnRtbUhkRm5HdUVReGMzd3pZWGFlRWJWb0lpb1RwTlhGbFBleUZrMk9mb0syRjNOaU9nR0YtY0JUVzU2ekM3bzZmNVJLSFBFNnMyNFdWRG1aYkR2NVVKMkE?oc=5"
+       "titel": "SteamOS 3.10: GeForce RTX 4060 läuft ohne proprietären NVIDIA-Treiber",
+       "quelle": "BornCity",
+       "zeit": "2026-12-25T23:19+01:00",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVTdhdndRM0lxYkMzVDg4eWdDZlhKOVFpdGlUU3pHQ1o4emRDNUs5NDRqRE5OUmEzLTZVUk1sdTFuVk9UUWszRVNXVlpEREZvdHVrV0ZvMlVNQ21rS05rQjQzbkNnMmpoV182Mzc3bjB6MWQ2bUpsTW9KbUM0ckpuMW1HZS0wOGk4cmNWX1JhTkFzeXFESEFNdEpOQTM0QQ?oc=5"
       },
       {
-       "titel": "Fortinet bei KGV 72,9, NVIDIA bei KGV 16,4: Welche Zahl täuscht hier mehr?",
-       "quelle": "wallstreetONLINE",
-       "zeit": "2026-12-25T18:33+01:00",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZUxSM1hvWTlJRE5rSUNhUlA2Tm9TWHdZSFZXTVo1WjMySWpNOHRqU2ZFcjJUNkxtdFBTQ29faV9mX3NlLUMxOU5yallKS2JtTHZnNTFoSDhVTzBGZVhzSnhmYjRrdFBNSEtLUHhvWEh0RnM5azBtV25WVE5zbVRudEZzSUluYkNFUVhsZ0J0Q2ZNckc0SW1VclBseV93UW9IT2FVUTV5UQ?oc=5"
+       "titel": "Grand Theft Auto IV erhält mit dem RTX Remix Mod NVIDIA DLSS 5-Rendering mit neuronalen Netzen.",
+       "quelle": "GameGPU",
+       "zeit": "2026-12-25T21:52+01:00",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNWpYMkpHVzJSV3MyWUhhUHl4QnY1WmlnM2FmcDlNd1RYdVMzbmtYc1pRd2FSelc1dVVwT2hPT1JwVHJjcGlvZU5FZGo4ZjNZZmZvc2gwOGlPMks3SzNDSkFQNjBEcXFMUzhMZF9mdC1SaXlodTB6OFlKTmdjai1uY3F1MWF0WXRaa3dmbVNsamlsM1dNczgtazZNVkYwMXVzTE4zX3VvMFR0eXFlSVJJd1FWbWhmdTRLdkN4aDZBQTlUVzRjbVZZWWRoanIwc1Na?oc=5"
       },
       {
-       "titel": "NVIDIA-Aktie: China droht mit Gegenmaßnahmen bei KI-Chip-Exportgesetz",
-       "quelle": "Finanzen.net",
-       "zeit": "2026-12-25T17:08+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM0dndVVGQUZXNDlmMlZEYndSZFQ4ZzFobHY5N1ZnOElhbmxNczAyejRLWnJoUlA1cDRseEN4TUtJQXhYN1ZGVS1wdl9KenFSc3lQY2loYTh5U0J0Rjk1TXVFQVFmU25GZnFIUm9HdV9DVmhzVk5pQ1AtS0YzcHFzUHZuSllCMlk3NHJfSWVQMk56MTJfSFlVN1ZwYnM5Q1ZBUEpGU0d4cjREVi12MVlTRDkweUVGWWZTcE9IWHVYVXZxQ1NDTHVWX3ROLXkzQnc0TjdQSWc4WQ?oc=5"
+       "titel": "Nvidia Aktie: Bewertung auf Zehnjahrestief",
+       "quelle": "Börse Express",
+       "zeit": "2026-12-25T21:50+01:00",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDJNdTMydTJlWTdUQkRqWFpnOTk0MlN4X0VNYnF1Y1BDR3J5TDJRYTREM25RYm5mMHIzTGlwZGwteUlpRHlvT0R5SzR2TUxRQ09CaFZuaW15WWZfbVZ4YlZzQXN2WllnVnUzTlZ2NThDbkJISHhlTGtlbG1YcEpuTWt6MTlyQlB6S09xTzZ5dWZqV0hRaUpWWg?oc=5"
       }
      ]
     }
@@ -89,28 +89,28 @@
      ],
      "meldungen": [
       {
+       "titel": "Bitcoin-ETFs beenden Feiertagswoche im Plus nach 282 Mio. Dollar Zufluss",
+       "quelle": "Cryptopolitan",
+       "zeit": "2026-12-26T00:08+01:00",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVi1Nb0ZFZFd2NDFpMl84SFJDb25rSkZBVGNpV2lWVmQwREJXZ05lVHJ1MXQ2Z1h4SHJhOHZyczd1MTRROXJjZkhYb0RUT0JpR1o2NU9ubmRsOTkxQnI0SlVQZ1lqVzBzT05pTWtzQThJM3N1eXowVG1kY1FZNnJFR25ucw?oc=5"
+      },
+      {
+       "titel": "Ist Krypto tot? Börsen bauten 2026 ihr Geschäft darüber hinaus aus",
+       "quelle": "CoinMarketCap",
+       "zeit": "2026-12-25T22:00+01:00",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT0VyaVFrUU5BLWdXOGNqSXB0WnppSUx3ZUxtLWk3NkRjUEpLTWEtcnVqcE1MSDl6SU9sVUs4NldzZ0xmdWRGVlNMY18zTTNBMUJ1ZFh5LUtvSU56VlUwaERfQldqTFItZnJHWjlVamZKMTMwNTY0MUhKd1NNSkt6aS05WQ?oc=5"
+      },
+      {
+       "titel": "Erholt sich der Kryptomarkt 2027? Matt Hougan sieht den Weg klar vorgezeichnet",
+       "quelle": "CoinMarketCap",
+       "zeit": "2026-12-25T20:00+01:00",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFVPZ084enZwUE9WX1NkN1dTRDVGSFdIYko4VWdObjBxNzhPeFdHSWhqRUlreFJDSzZKbXlPVHI4ekh0ZEdHbkJPUWJmN2M0OF8xN04xOXczZVBFQnF1cTA1WDV4dG5KOVNhZ1hjdVF5YkcxNGpUb2NiTkRQUm4yaTVYTFpERXNyVG10S3Jpd0dwYTg?oc=5"
+      },
+      {
        "titel": "Cathie Wood räumt Fehler ein: ARK hätte diese Aktien halbieren sollen",
        "quelle": "Börse Online",
        "zeit": "2026-12-25T19:00+01:00",
        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSk1oRWsxMEdGTzdhOEU0WW8xS24zYXlaSzM1MEg5V1pfWHhuY3E0R1JDOEllc2NvTE9iV0VrRGR1RUN4V1ZDWFVsX2NXeVF0VlB3NWYzZTFMSmMxZ2V6SXU3cHhSd0NmR0tkc3FZTk1Zc3RCWTdTMzRJZWt6VE95TTFId3c1dzUzQTdqVVZzQVAtQlduVm5UaUtscXB0aHktcXZLcnVWRjdEMGplb19hcGV1MEFUS2Z1aDlmRzA4T0VrYTRKaWlybF9Yc0g?oc=5"
-      },
-      {
-       "titel": "Krypto-Trends 2027: Wovon Anleger jetzt profitieren",
-       "quelle": "BTC-ECHO",
-       "zeit": "2026-12-25T19:00+01:00",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV1JBZlBJdEdEWXU2QUdoa3pOc1AzUnloeEo3UlBXR0pyTDNlYWswS3J1UTJBRTlVNk5qeE01WkZibk1LSUdkbldTbFk1VXo4RWxIYTBpR1VBMUNEOS1yT2V5UDAtaDhrd1BQWjZ0SGJCUEVIa2JLVV94d3VsOXdXQ2tZN3lpQ0Vld3BSS3VSR3VudWdxSTFOdVI0NA?oc=5"
-      },
-      {
-       "titel": "Bitcoin, Ethereum & Co.: Gewinner und Verlierer - Die Top Flop Kryptowährungen in KW 52/26",
-       "quelle": "Finanzen.net",
-       "zeit": "2026-12-25T18:08+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BaGhoSVFOcnk0MzBUUXplZEVxX1g5cXpzQ0xrTGlhWEVMSDN2QzJCMzZPd1ZVQWdGbEhXMXdGaVhoSW5fcm56R0s0MGZWaTFJNDBR?oc=5"
-      },
-      {
-       "titel": "Bitcoin & Co. Kursupdate: Das geschah am Nachmittag",
-       "quelle": "Finanzen.net",
-       "zeit": "2026-12-25T17:23+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWRna3dzbFIxVEdWWU9JZENCb2NteUZ5dGVLcTYzRFUyZU9nLVFkOVJmZC1fdTluVm5sVkZuOGhCSWdmX2tLWTcyc1BkeGFZTElHQUxsVC0xdHliSnB0YkpNT3NhUUgzYW1rS1lmWGZ3Z1E5WW5ONUxTWHNkeVJMOVRmdUJJb3pkcnJETGd6MjVCNVFPQTFOamVkdC1PbFF4cW9Qbjhaa0Vpbkg5d0Zud3ctaWU5YTEzQUlrcUh4Q044ZlBJWmZLTk9BTW4teFVp?oc=5"
       }
      ]
     },
@@ -128,10 +128,10 @@
        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUFVVb1Y3ejRTTUFWOTM3X3lyb3VGbmdVbF9xZC1DMjJUdWZyQlh3VlFpYWJ5eGNELXRib0ZqOGphUkpweHUzS3FZNWhIOU02UU1rdklXaEFhUFdDQ3IwNkc0bGhuUlZKNTdfZnVuT2cxODdad0FtUmt0dzZRMGh6czctZ1Z5R2ZIWkhTal8tZ2p5LWVMS1ZZSHVYdW4xa2NHRktLOEpfN0JfOFg4UDBrWTdfX1ZNWU0?oc=5"
       },
       {
-       "titel": "ETF-Schock: Diese acht Krypto-Fonds verschwinden im Januar",
-       "quelle": "CoinPro.ch",
-       "zeit": "2026-12-25T16:07+01:00",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcmJnWFRJdmlURzFtaVJ1S2cyOFNLZkYtLS1SWVY2U3F3UktkV2dCUXBMTFNUOUY5QjlaT04ycnU3UEs3V05hSWl6WVFrTFFQakRQYXppV1Q0T1RBSkd6N2RuQ2h0MWR2c1J1TVVONTVPeVNlSFY0bEc1UGNxYzNjUQ?oc=5"
+       "titel": "Venice im Porträt: Die KI-Firma von Bitcoin-Pionier Erik Voorhees mit Fokus auf Privatsphäre und einer Bewertung von 1 Milliarde US-Dollar",
+       "quelle": "CoinDesk",
+       "zeit": "2026-12-25T18:00+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaTlRdC1xcndGTXltOElsQmlzc1U1THZVT2s2cjk5Uy1yV3JuSWhSUEFKb2p1Njd3eGlhWFZ5WnFyTnM3cUI2dF9CVTJYUXlzLUIxUHNDcUNQTTdxRVZPY2VYcUFBNWxjTjlxOVRTTU9BbWR2QU9Ybi1IVDJqcm1xaHA3WFR2VTI2XzY5MXVpazlldVNYN2Y3TGd2V3ZvbDNNaFJtMnl5djBnYlBKR2xmWl9ScFFoRXJkZ3g2T1VSaHQ?oc=5"
       },
       {
        "titel": "Angreifer entdeckt Schwachstelle bei Kryptobörse Coinbase und erbeutet 80 Millionen US-Dollar",
@@ -140,10 +140,10 @@
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXdEeHRvaU1PTWdsZ0NYRmR4RUk5RFdweVpZTlpMU0tFaG5tRXRnV0sxeWdGTXNEU0hkLUhBRHRIcFQ3WWg5RzQ2ZC1icXpRTUpVQUNTb1hNRW1yTmhDZTNfNUpEb1d5c2NCTng2T1dMdjhMZzhaSS1SaXI5Ym1BOG9TXzI1c3liZXI2Rw?oc=5"
       },
       {
-       "titel": "Hyperliquid-Kurs: Kinetiq startet Elysium-Precompiles im Alpha-Testnetz",
-       "quelle": "AD HOC NEWS",
-       "zeit": "2026-12-25T13:01+01:00",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM1dKNFV2S2gyY0RLUW9ENl9xSWstYk5ncUlFZDhSWkt2bEFkMElhRnlpOS1uUTdMcl9pMldJVENSNE9kWTB3NzZDVHB1bm9ncFdObVFsbktBcnVKQTNVWUpVUGVxSTZPQmhuUlhBcC1oNVVuN3RydmNUa0EtWkloZFd0c29wdFlXMkNJV1RuaEYxVlBqRllCZ1lveC1qMEFGTTJibU1aV3dzZHFtV2NJRXRkSjJnMm1mQldpanNhMFJ5ZkdRZGR4Tm5Nejg?oc=5"
+       "titel": "Russlands größte Bank ermöglicht allen Kunden den Handel mit Bitcoin und Ether",
+       "quelle": "CoinDesk",
+       "zeit": "2026-12-25T13:30+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1gyRGE4X1RKMEZFZjJDd194TTczQjRTblZuMjk0RmRUVHJZNHE0VTVEaVplMnVpd184TVVhU3hIWnczWGFMb0JVdnVESXV3Q0Q0TDVjMlRGcTk0UWFTNHhUeVVpa0NocEhjRm5uMHFvYU9CdDBaU1Bfd3N1N1BVbEg1UVdNZnJfODZ1RGJWSlg5UEpoYWlwb18ya3czaHdYaHZPZ2lNSWowN3VZcFdYcmJ4Yk9zMzBKbGdCVjc1QjI2WklObWw3Sg?oc=5"
       }
      ]
     },
@@ -153,28 +153,28 @@
      "maerkte": [],
      "meldungen": [
       {
-       "titel": "Coinbase-Fehler bei Einzahlungen an Weihnachten ausgenutzt, Analysten schätzen den Schaden auf über 80 Millionen Dollar",
-       "quelle": "Pasquale Pillitteri",
-       "zeit": "2026-12-25T19:46+01:00",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOWFHLTdFVmNmZnpsQjhtdEVVNnJtbndnNW83VXRjTlBfRER6TDlMSHVlZHlQRlZfaHB3RnZTaTB6TlVGb09mMG8tdVgwY0Z1S1FoQUxOQ3pUSWkwNk9TUE5YNDlmejVSUWw4clZ6cmJjYklOLWlEd0lWRHJMRFN4Y2VQLTVFbUpJc1hsbldyTkVVaFNSbTh0cXgzb1RDdw?oc=5"
+       "titel": "Über Molson Coors Beverage Company",
+       "quelle": "Coinbase",
+       "zeit": "2026-12-26T00:20+01:00",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkY2cHdiSXZrM0w4YUNGbjJRNzgwZkVya1FJS1BIN0NXMUZ1VWxna0Vva3p4X1Y0SndJTHFka2FNUnJsb215cktwWUJOeGRnZjdXME8yU1JNb1VrSkJKVXlDYXYtV3piT3ZKTHhCVFFhelpBbk92LXlDQjhKdFNlWlRHUjJXYXNOaGdrUk9zZFQwbGtnRC1qNlQ4ZGpGaFdJZVBza09TQmUxWVZhSWhFSg?oc=5"
       },
       {
-       "titel": "Coinbase bestätigt Diebstahl durch Fehler bei Zahlungen",
-       "quelle": "KarloBag.eu",
-       "zeit": "2026-12-25T19:07+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGM3dUU0aG1PclVHd1R1dWgyUktEMVNBZVRqeVJSNUpta2JBNm5KYlJhTTJHYWEyc1JCUEhLNHY2MlJjVGNxWllkemNOOVpHWjZvbWRjUDd2M1R6ZjNZNEFHQjdySHJCelBqMVZnd2NRRkpmNmFQenFiS01BX2NYcVlfZDZLU3ZiSWRyV1VWVGlnNWpab2JnemJDVGNLR2ZDc2tEWV9jZUpNX0Z0YlVOY0lrZGF1SGxjYkE?oc=5"
+       "titel": "Midas Hyperithm Alpha-Preis, MALPHA-Preis, Live-Charts und Marktkapitalisierung - Coinbase Deutschland",
+       "quelle": "Coinbase",
+       "zeit": "2026-12-25T23:47+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdTVOU3JWOXRmODVGOEVVYzByRERlSVBuME8xSnVkU0wtYUlfNDFGTzNlTHlqazRmRnYtQ2VwenVOUllnOEE3eFBYRHRkQ25NRHRjTGwxRExINzZUM2U0aFAtNUh6YzItTFNNczZHUmR3UEQyTzV4ZEstMENtWjZzQlNJelI5b3JUa2ZTcnVOaTRFaUh3Y05XWmdzeEh0d19SV3pwRlY5ODg3TkU?oc=5"
       },
       {
-       "titel": "Coinbase bestätigt Exploit an Weihnachten: Was das für dein Guthaben heißt",
-       "quelle": "CryptoTicker.io",
-       "zeit": "2026-12-25T19:06+01:00",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80VHhJRFpfVHRpbGFxNVMydFVrU0RSNzUwZTkxMjZfNlNzTi1naW1mSzJ3bktYUFllaXAtaFRUUDMwbkRRUUs4M1BqWHY0RmFwMDNEYTVFenNuYkk1SVJxTGhNMnRhcGZVYUdERk9MR1I?oc=5"
+       "titel": "Coinbase: Softwarefehler führt zu Diebstahl geringer Unternehmensmittel",
+       "quelle": "Investing.com Deutsch",
+       "zeit": "2026-12-25T22:16+01:00",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYkluZ3BBU2hTenpfNzFxMUtneENZWFB5blJEOTVXS3ZORlZocWVCS1IwLW1iZFdSN3pfSktsZEd6UzhDWm5wd0hWZEs1Y2R2djZsNXVzTzM4Y0NYR2YybkJjVTNrNGNCcXNLRF84ZEpjZldUcm1nNVhyZWMzZUl1Uk9NRWZ1cHpFRTViRFltZkpGTjBDcUVaNTA3WkpoRzBXR0FEVG50cE9FSFlEUTJaejJuRVBwRGFFSUdXWVJn?oc=5"
       },
       {
-       "titel": "Coinbase: Sicherheitslücke ausgenutzt und behoben",
-       "quelle": "NeoTeo",
-       "zeit": "2026-12-25T17:26+01:00",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeDZQZ0tXaGRqeG1GMjh0LU1MSE91VDZpSjYxcFZKME5OQ1FDTE9ZazhJUGV6YVhWcHhYR2xtaWplQlRCSWxscVIzVXNmcXBXUm1tZTdpenJxdktpOXZPcDFnN215bnFsb204elBoRmFKRUVoLU5nemN1MDFwNko1T2QwQ3V5dndGZkVrNjYtd0lhSjZ0X3c?oc=5"
+       "titel": "Coinbase Aktie: Firmengeld ist gestohlen worden!",
+       "quelle": "Kapitalmarktexperten",
+       "zeit": "2026-12-25T21:50+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORFJ2LWVtdDJ5VXg1eXRmbVVKdWpjWWptWGQwY19nZ2VhSkJrSDJmTTF1a25VMVN2NG5tMm5mMDFhUGI2SC1VcFpubUJmY1gtRmVtZ2l3c2lfQzBhX0pJRUxmU2xOR0hHUExoRk1pd3JMcUlpNnRLQlVJV3Q5LVA1LWNWWWIyc0o1ak9R?oc=5"
       }
      ]
     }
@@ -225,28 +225,28 @@
      ],
      "meldungen": [
       {
-       "titel": "Silber Preis: Spekulanten fahren ihre Kaufwetten zurück",
-       "quelle": "Börse Express",
-       "zeit": "2026-12-25T14:46+01:00",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNEI2XzFXbDlLbEFFdDR2QThXUlpoYnJvY2hBZmNmTk9XMVNYVjBuNDFpOWliRjl4d3BhbkRaUDJmZ0NpR1V6cE9mbG14NFFfRkduRkNrcnpSZWFiX0RJMkU5NVcxM3V3ZGRxUXFkZ3ROWDRVOU4yZUR5bXhHWDE1RVRDU1NPMnJ6akhpSEZLSDY3R1pFbUlwOUVGMExzVU9aODdPQ1l2blNja28?oc=5"
+       "titel": "Silber Preis: Lager-Schwund bei Silber?",
+       "quelle": "Kapitalmarktexperten",
+       "zeit": "2026-12-25T23:10+01:00",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rYVVyc1RDUDZsdmJ5Vkhhbm9Vb0ZpTEgyekxob0plcWhvN05oREctTk9PTkxrTDVOQk9YRXQycTZRZmVkbHB6VlQtUGJRSTlQQU50bW15MmRoeE1BY0IteExKa0xEQmdwb3RRcmExVV9YU1JjV09ZRFZaZENHLVU?oc=5"
       },
       {
-       "titel": "Silberpreis 2027: Edelmetall vor neuer Rallye? Hecla Mining im Fokus",
-       "quelle": "FinanzNachrichten.de",
-       "zeit": "2026-12-25T11:27+01:00",
-       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV0Vkd3VuRUtqd1lEbzJtdDY0V2x1NHF0czkteGtiRW1HVVF2Mmc4VDV5bnRxbXZsbHBIX1NuRE9kX2FiSVhnS29leEJocTJULWpDbTA4VU0wZUNzNDZFOHhXdzlwQ3NBV19XbjdZY1hRai1NUHFqRmlteVJTNzVIM1BzRG1ra21taGtpaDZQWi1sdHlKNlJuSEF0OXNST05uRW9yNUdxcG5HWFUwY3JBNWhQVnJNTlVqbGlGempPYm4yU1BuUlY5WmVENG5lRmhVeUE?oc=5"
+       "titel": "Silberpreis steigt auf 42,79 Dollar je Feinunze bei Umicore",
+       "quelle": "Netz Trends",
+       "zeit": "2026-12-25T23:01+01:00",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iWnNyQTNkT3lDOGRhZnIwVXAxX3ZUaFVFbEdrbzBkVHlMQzd2amNaQXBBVzR4WVUwTG1rZktqa3FiX3M1SHdKVzNGTWRMM3ctRXEzMl83SXpySmxmZnlEWGNxQmVVNThLRUI2dklvM19JUzJEQWVjaXJn?oc=5"
       },
       {
-       "titel": "Silberpreis Prognose Januar 2027: Was kommt nach dem 65-%-Absturz vom Rekord?",
-       "quelle": "Admirals",
-       "zeit": "2026-12-25T11:27+01:00",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFNLcDFOM3BwcGFLdFJDU3A2Q0VEVVYtNVhsZ1hKSnpMT3J5d0VnUEFNS2c4OHhZbHIxNXU5aWJhVjBKdGFuamhtVU9iaVFVSjVUSzJZWWIyd3Y1YmZjc01PVWFSdmdMY3FqV2ZoZks3dHVEa0RhX0tRbnRiWHZrTWdYOFZHdjZ4b3pPNg?oc=5"
+       "titel": "Silberpreis: Londoner Referenzwert pausiert bis Dienstag",
+       "quelle": "Netz Trends",
+       "zeit": "2026-12-25T22:00+01:00",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWRRTzBVdjV2QUJST2xuTTMzSVliZHUyVUV6Tmx0NFAtNlVzSHdjYkxySm4yUGxxcGZBaDVlakptd0VJMzl4UFVsaXRJc2Q0U2xHeXVLMEl5SjA5bmNxVzZodEtTeGxueGVoMU1wem9GN1dVcVVrcEJWaGFJeXczZw?oc=5"
       },
       {
-       "titel": "Nach dem Absturz von 120 auf 42 Dollar: Startet beim Silberpreis 2027 die nächste Preis-Explosion?",
+       "titel": "Silber Preis: Chinas Lager schrumpfen trotz schwacher Nachfrage",
        "quelle": "AktienCheck.de",
-       "zeit": "2026-12-25T10:05+01:00",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4U19LVXNUTzFGSlB2YzB0UDdZSTJzMDA5TG1aa05OYVkyQ2JBQ01zYlExWU9rQmx2QkJRLXRqaWk2NkR2ZjQ5cXhQakZ0SUJudUZFb2dmYmRmQXZaX2plVDl1QlhwTG9OYWNPeno2LTdMR0dPX01FRjZ3dGg?oc=5"
+       "zeit": "2026-12-25T21:11+01:00",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZjFSN2JsbmE5RmtPX21wOW9YczZ3NzRacHNSNEhDUnYyQ2h1blNLMDdRRXU5ejZxOXlJTi1VTHZjVEZ2c0c4MGY0T0o4ZGNGSk5xS2QtNFU3amxtRjZDRGVyQmZ1bjNwc25maHlqZXRCX3lSdFg3QXZ3ancteG54LWFvZHdVN05rYVBxTUNyRmgxRnRZN3FMaQ?oc=5"
       }
      ]
     },
@@ -260,7 +260,7 @@
       {
        "titel": "Heizölpreis heute, 25.12.2026: 153,14 € je 100 L",
        "quelle": "globaloilshock.com",
-       "zeit": "2026-12-25T15:22+01:00",
+       "zeit": "2026-12-25T18:36+01:00",
        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zMXZJSTljbzZIWjBkTFNmbnlVRFFZazFkb1UwZVI0V1lDblo2SHVVRTg2U0JzUnNsUDJvaFlLYWtUMm1IelJrY0pfMW9Ud2pOalI3ckVDWkRuUjJZUjN1aEZjV1VHa3NycWIwSmw3NFVzSHhyVEdGNw?oc=5"
       },
       {
