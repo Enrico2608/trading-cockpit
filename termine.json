@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T01:31:53+01:00",
+ "stand": "2026-12-27T21:01:16+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -194,12 +194,7 @@
    "zeitart": "",
    "titel": "CB Verbrauchervertrauensindex",
    "weitere": [],
-   "ff": [
-    {
-     "titel": "CB Consumer Confidence",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -217,10 +212,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/consumer-confidence-index"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/208-us-cb-consumer-confidence"
     }
    ],
    "kalender": true
@@ -333,20 +324,7 @@
     "Reale PCE q/q",
     "Kern, Auftragseingänge langlebiger Güter m/m"
    ],
-   "ff": [
-    {
-     "titel": "Core PCE Price Index m/m",
-     "wichtig": "hoch"
-    },
-    {
-     "titel": "Final GDP q/q",
-     "wichtig": "hoch"
-    },
-    {
-     "titel": "Final GDP Price Index q/q",
-     "wichtig": "mittel"
-    }
-   ],
+   "ff": [],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -364,10 +342,6 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/core-pce-price-index-mm"
-    },
-    {
-     "text": "ForexFactory",
-     "url": "https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm"
     }
    ],
    "kalender": true
@@ -1027,7 +1001,12 @@
    "zeitart": "",
    "titel": "FOMC Protokoll",
    "weitere": [],
-   "ff": [],
+   "ff": [
+    {
+     "titel": "FOMC Meeting Minutes",
+     "wichtig": "hoch"
+    }
+   ],
    "land": "USA",
    "maerkte": [
     "GOLD",
@@ -1038,13 +1017,17 @@
     "SP500",
     "DOW"
    ],
-   "wichtig": "mittel",
+   "wichtig": "hoch",
    "quelle": "Tradays",
    "url": "https://www.tradays.com/de/economic-calendar/united-states/fomc-minutes",
    "links": [
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/fomc-minutes"
+    },
+    {
+     "text": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar/304-us-fomc-meeting-minutes"
     }
    ],
    "kalender": true
