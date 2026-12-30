@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T00:56:07+01:00",
+ "stand": "2026-12-30T13:14:02+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -1234,14 +1234,16 @@
    "kalender": true
   },
   {
-   "id": "td-322522",
+   "id": "td-337100",
    "datum": "2027-01-07",
    "zeit": "14:30",
    "zeitart": "",
-   "titel": "Handelsbilanz",
+   "titel": "Erstanträge auf Arbeitslosenhilfe",
    "weitere": [
+    "Handelsbilanz",
     "Exporte",
-    "Importe"
+    "Importe",
+    "Folgeanträge auf Arbeitslosenhilfe"
    ],
    "ff": [],
    "land": "USA",
@@ -1254,13 +1256,13 @@
     "SP500",
     "DOW"
    ],
-   "wichtig": "mittel",
+   "wichtig": "hoch",
    "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/trade-balance",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/initial-jobless-claims",
    "links": [
     {
      "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/trade-balance"
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/initial-jobless-claims"
     }
    ],
    "kalender": true
@@ -2018,7 +2020,9 @@
    "zeitart": "",
    "titel": "PPI m/m",
    "weitere": [
-    "Kern PPI m/m"
+    "Erstanträge auf Arbeitslosenhilfe",
+    "Kern PPI m/m",
+    "Folgeanträge auf Arbeitslosenhilfe"
    ],
    "ff": [],
    "land": "USA",
@@ -2722,7 +2726,9 @@
    "zeitart": "",
    "titel": "Philadelphia Fed Index der Unternehmer",
    "weitere": [
-    "Philadelphia Fed, Beschäftigung"
+    "Erstanträge auf Arbeitslosenhilfe",
+    "Philadelphia Fed, Beschäftigung",
+    "Folgeanträge auf Arbeitslosenhilfe"
    ],
    "ff": [],
    "land": "USA",
@@ -3569,6 +3575,37 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/term-sofr-1-month"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-337103",
+   "datum": "2027-01-28",
+   "zeit": "14:30",
+   "zeitart": "",
+   "titel": "Erstanträge auf Arbeitslosenhilfe",
+   "weitere": [
+    "Folgeanträge auf Arbeitslosenhilfe"
+   ],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "hoch",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/initial-jobless-claims",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/initial-jobless-claims"
     }
    ],
    "kalender": true
