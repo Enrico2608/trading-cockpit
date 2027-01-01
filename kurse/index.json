@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T13:34:06+00:00",
+ "stand": "2027-01-01T13:42:54+00:00",
  "quelle_url": {
   "Dukascopy": "https://www.dukascopy.com/swiss/english/marketwatch/historical/",
   "Coinbase": "https://www.coinbase.com/"
@@ -195,7 +195,7 @@
    "quelle": "Coinbase BTC-USD",
    "nk": 2,
    "von": 1437426000,
-   "bis": 1798671600,
+   "bis": 1798758000,
    "dateien": [
     "2015",
     "2016",
