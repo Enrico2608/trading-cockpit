@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T13:14:02+01:00",
+ "stand": "2027-01-01T14:09:11+01:00",
  "quelle": "Tradays und ForexFactory",
  "quellen": {
   "tradays": true,
@@ -747,6 +747,35 @@
    "kalender": true
   },
   {
+   "id": "td-337237",
+   "datum": "2027-01-04",
+   "zeit": "14:00",
+   "zeitart": "",
+   "titel": "Rede des Vizevorsitzenden für Aufsicht der Fed, Barr",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-vice-chair-for-supervision-barr-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-vice-chair-for-supervision-barr-speech"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-332860",
    "datum": "2027-01-04",
    "zeit": "15:45",
@@ -800,6 +829,35 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/construction-spending-mm"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-337234",
+   "datum": "2027-01-04",
+   "zeit": "20:30",
+   "zeitart": "",
+   "titel": "Fed Gouverneur Cook spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-cook-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-cook-speech"
     }
    ],
    "kalender": true
@@ -1065,6 +1123,35 @@
    "kalender": true
   },
   {
+   "id": "td-337235",
+   "datum": "2027-01-06",
+   "zeit": "15:25",
+   "zeitart": "",
+   "titel": "Fed Gouverneur Jefferson spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-jefferson-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-jefferson-speech"
+    }
+   ],
+   "kalender": true
+  },
+  {
    "id": "td-333065",
    "datum": "2027-01-06",
    "zeit": "15:45",
@@ -1116,6 +1203,35 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/eia-crude-oil-stocks-change"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-337233",
+   "datum": "2027-01-06",
+   "zeit": "23:00",
+   "zeitart": "",
+   "titel": "Fed Governor Bowman spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-bowman-speech"
     }
    ],
    "kalender": true
@@ -1263,6 +1379,35 @@
     {
      "text": "Tradays",
      "url": "https://www.tradays.com/de/economic-calendar/united-states/initial-jobless-claims"
+    }
+   ],
+   "kalender": true
+  },
+  {
+   "id": "td-337236",
+   "datum": "2027-01-07",
+   "zeit": "18:00",
+   "zeitart": "",
+   "titel": "Fed Gouverneur Jefferson spricht",
+   "weitere": [],
+   "ff": [],
+   "land": "USA",
+   "maerkte": [
+    "GOLD",
+    "SILBER",
+    "BTC",
+    "HYPE",
+    "NASDAQ",
+    "SP500",
+    "DOW"
+   ],
+   "wichtig": "mittel",
+   "quelle": "Tradays",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-jefferson-speech",
+   "links": [
+    {
+     "text": "Tradays",
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/fed-governor-jefferson-speech"
     }
    ],
    "kalender": true
@@ -4332,16 +4477,18 @@
    "kalender": true
   },
   {
-   "id": "td-322523",
+   "id": "td-337554",
    "datum": "2027-02-04",
    "zeit": "14:30",
    "zeitart": "",
-   "titel": "Handelsbilanz",
+   "titel": "Erstanträge auf Arbeitslosenhilfe",
    "weitere": [
+    "Handelsbilanz",
     "Exporte",
     "Importe",
     "Außerlandwirtschaftliche Produktivität q/q",
-    "Lohnstückkosten q/q"
+    "Lohnstückkosten q/q",
+    "Folgeanträge auf Arbeitslosenhilfe"
    ],
    "ff": [],
    "land": "USA",
@@ -4354,13 +4501,13 @@
     "SP500",
     "DOW"
    ],
-   "wichtig": "mittel",
+   "wichtig": "hoch",
    "quelle": "Tradays",
-   "url": "https://www.tradays.com/de/economic-calendar/united-states/trade-balance",
+   "url": "https://www.tradays.com/de/economic-calendar/united-states/initial-jobless-claims",
    "links": [
     {
      "text": "Tradays",
-     "url": "https://www.tradays.com/de/economic-calendar/united-states/trade-balance"
+     "url": "https://www.tradays.com/de/economic-calendar/united-states/initial-jobless-claims"
     }
    ],
    "kalender": true
@@ -4963,7 +5110,9 @@
     "CPI y/y",
     "Kern-VPI n.s.b. m/m",
     "CPI",
-    "Kern CPI y/y"
+    "Erstanträge auf Arbeitslosenhilfe",
+    "Kern CPI y/y",
+    "Folgeanträge auf Arbeitslosenhilfe"
    ],
    "ff": [],
    "land": "USA",
