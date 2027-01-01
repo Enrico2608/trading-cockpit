@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T13:42:54+00:00",
+ "stand": "2027-01-01T13:43:30+00:00",
  "quelle_url": {
   "Dukascopy": "https://www.dukascopy.com/swiss/english/marketwatch/historical/",
   "Coinbase": "https://www.coinbase.com/"
@@ -9,7 +9,7 @@
    "quelle": "Dukascopy XAU/USD (Spot, Bid)",
    "nk": 2,
    "von": 1420153200,
-   "bis": 1798671600,
+   "bis": 1798750800,
    "dateien": [
     "2015",
     "2016",
